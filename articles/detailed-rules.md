@@ -44,7 +44,7 @@ Each game is played on one of three maps: Dunes (above), Snowmelt, and Tropics.
 
 At the start of each of your turns, you draw a card and your mana refills to what your territory gives. Mana you don't spend is lost when your turn ends. You begin the game owning a single tile, so claiming more land is how you afford bigger cards.
 
-Every card costs mana to play. There are two kinds:
+Every card has a mana cost to play. There are two kinds:
 
 - **Minions** join the board as characters. Play one onto an empty tile in your territory. A minion can't move or battle on the turn you play it.
 - **Spells** have a one-time effect.
@@ -68,7 +68,7 @@ A [[card:Styrian Infantry]] with {speed_3} is dragged along a three-tile route. 
 
 Characters can pass through tiles held by your other characters, but not through enemies, and must end their move on an empty tile.
 
-To **battle**, drag a character onto an enemy next to it. Both deal damage equal to their {power} Power to each other at the same time. A character whose {health} Health reaches 0 is destroyed. If the defender is destroyed, the attacker moves into its tile.
+To **battle**, drag a character onto an enemy next to it. Battling uses 1 of its movement, the same as a step. Both deal damage equal to their {power} Power to each other at the same time. A character whose {health} Health reaches 0 is destroyed. If the defender is destroyed, the attacker moves into its tile.
 
 [[video:battle.mp4|Lorecaller Gazan attacks a Runic Knight. A forecast marks the Knight with a skull, both take damage at once, the Knight dies, and Gazan moves into its tile with 4 Health left]]
 [[card:Lorecaller Gazan]] ({power_7}{health_7}) attacks a [[card:Runic Knight]] ({power_3}{health_4}). Before the drop, a forecast shows the damage each will take and a skull on the Knight. Both deal damage at the same time: the Knight is destroyed, and Gazan, down to {health_4}, moves into its tile.
