@@ -44,6 +44,8 @@ See [ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full system design.
 
 **Card previews**: `site/js/cardpreview.js` is loaded by every page that shows card art. It owns the `#card-preview` hover popup's contents and placement, and pulls `site/data/mentions.json` so a card renders side-by-side with the cards it creates (tokens). Articles get the same treatment server-side via `scripts/build_articles.py`.
 
+**Events**: upcoming playtests/tournaments live in `site/data/events.json`, hand-edited (no script writes it). To add one, append an entry (UTC `starts_at`/`ends_at`, keep the list sorted by `starts_at`, bump `updated`); past entries can stay. The home page's "Upcoming events" section and the game client both read it, so keep the field names exactly as documented in DATA_MODEL.md "events.json".
+
 ## Pipeline Modules
 
 | Module | Purpose |

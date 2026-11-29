@@ -1233,6 +1233,13 @@
    "press.html"
   ]
  },
+ "67d2174e3e6c": {
+  "src": "Live playtests on Discord with the community and the team.",
+  "kind": "html",
+  "where": [
+   "index.html"
+  ]
+ },
  "9bad486d23b0": {
   "src": "Loading assets…",
   "kind": "html",
@@ -1351,6 +1358,13 @@
   "kind": "html",
   "where": [
    "press.html"
+  ]
+ },
+ "af4a9202ec52": {
+  "src": "Play with us",
+  "kind": "html",
+  "where": [
+   "index.html"
   ]
  },
  "9123019816ac": {
@@ -1532,6 +1546,13 @@
    "press.html"
   ]
  },
+ "1d669368227b": {
+  "src": "Upcoming Events",
+  "kind": "html",
+  "where": [
+   "index.html"
+  ]
+ },
  "46791373f8e3": {
   "src": "Using these assets",
   "kind": "html",
@@ -1593,6 +1614,13 @@
   "kind": "html",
   "where": [
    "index.html"
+  ]
+ },
+ "bf5b990386c7": {
+  "src": "(opens in a new tab)",
+  "kind": "js",
+  "where": [
+   "home/main.js"
   ]
  },
  "56488c32a9fb": {
@@ -1679,6 +1707,13 @@
    "js/press.js"
   ]
  },
+ "ad8919ace091": {
+  "src": "Event",
+  "kind": "js",
+  "where": [
+   "home/main.js"
+  ]
+ },
  "c46f77739775": {
   "src": "Gameplay clip",
   "kind": "js",
@@ -1691,6 +1726,20 @@
   "kind": "js",
   "where": [
    "js/press.js"
+  ]
+ },
+ "824d76b124e6": {
+  "src": "Learn more",
+  "kind": "js",
+  "where": [
+   "home/main.js"
+  ]
+ },
+ "6235bfaf9ecc": {
+  "src": "Live now",
+  "kind": "js",
+  "where": [
+   "home/main.js"
   ]
  },
  "79301fcf6367": {
@@ -1714,6 +1763,13 @@
    "home/main.js"
   ]
  },
+ "821474f4c3a4": {
+  "src": "Playtest",
+  "kind": "js",
+  "where": [
+   "home/main.js"
+  ]
+ },
  "7ce2bda52184": {
   "src": "Showing {0} of {1}. Type more of the name to narrow it down.",
   "kind": "js",
@@ -1723,6 +1779,13 @@
  },
  "d1afc2348ae2": {
   "src": "Steam page coming soon. Join the beta on Discord meanwhile.",
+  "kind": "js",
+  "where": [
+   "home/main.js"
+  ]
+ },
+ "a2c1d828e2d3": {
+  "src": "Tournament",
   "kind": "js",
   "where": [
    "home/main.js"

@@ -1,0 +1,25 @@
+{
+  "updated": "2026-11-28",
+  "events": [
+    {
+      "id": "playtest-2026-12-11",
+      "type": "playtest",
+      "title": "Community Playtest",
+      "starts_at": "2026-12-11T00:00:00Z",
+      "ends_at": "2026-12-11T05:00:00Z",
+      "summary": "Join us online for an evening of Atlas Conquest. Hop into Discord voice chat to play, stream and watch games with the community and the team.",
+      "image": "/assets/social/atlas-conquest-og.jpg",
+      "cta": { "label": "Join the Discord", "url": "https://discord.gg/7QaEY4yJH5" }
+    },
+    {
+      "id": "playtest-2026-12-30",
+      "type": "playtest",
+      "title": "Community Playtest",
+      "starts_at": "2026-12-30T00:00:00Z",
+      "ends_at": "2026-12-30T05:00:00Z",
+      "summary": "The last playtest of the year! Join us in Discord voice chat to play, stream and watch games of Atlas Conquest.",
+      "image": "/assets/social/atlas-conquest-og.jpg",
+      "cta": { "label": "Join the Discord", "url": "https://discord.gg/7QaEY4yJH5" }
+    }
+  ]
+}

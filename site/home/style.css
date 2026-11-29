@@ -766,6 +766,36 @@ h2.pitch__lead { font-weight: 400; }
 .glance__note { margin-top: clamp(18px, 2vw, 28px); font-size: clamp(16px, 1.3vw, 19px); color: var(--text); text-shadow: 0 2px 12px rgba(0, 0, 0, .9); }
 .glance + .sec::before { display: none; }
 
+/* ---------- Upcoming events (data/events.json; hidden when none are upcoming) ---------- */
+.sec.events { background: var(--ink-1); }
+.events__list { display: grid; gap: 14px; max-width: 980px; margin: clamp(26px, 3vw, 40px) auto 0; }
+.event {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center;
+  gap: clamp(16px, 2.2vw, 30px);
+  padding: clamp(16px, 1.8vw, 24px) clamp(16px, 2.2vw, 28px);
+  background: linear-gradient(180deg, rgba(28, 36, 51, .78), rgba(19, 25, 36, .78));
+  border: 1px solid var(--line); border-radius: 6px;
+}
+.event__date {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 76px; height: 84px; border: 1px solid var(--line); border-radius: 4px;
+  background: var(--ink-0); line-height: 1;
+}
+.event__month { font-family: var(--sc); font-weight: 700; font-size: 14px; letter-spacing: .18em; padding-left: .18em; text-transform: uppercase; color: var(--gold); }
+.event__day { margin-top: 6px; font-family: var(--display); font-size: 36px; color: var(--gold-hi); }
+.event__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-family: var(--sc); font-weight: 700; font-size: 13px; letter-spacing: .16em; text-transform: lowercase; color: var(--gold); line-height: 1.3; }
+.event__live { padding: 2px 9px; border-radius: 999px; background: var(--gold-hi); color: #1a1004; letter-spacing: .08em; }
+.event__title { margin-top: 4px; font-family: var(--display); font-weight: 400; font-size: clamp(21px, 1.9vw, 27px); line-height: 1.15; color: var(--text); }
+.event__when { margin-top: 6px; font-weight: 500; color: var(--text); }
+.event__summary { margin-top: 4px; max-width: 62ch; font-size: 16px; line-height: 1.5; color: var(--text-2); }
+.event__cta { justify-self: end; }
+@media (max-width: 700px) {
+  .event { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+  .event__date { width: 62px; height: 70px; }
+  .event__day { font-size: 29px; }
+  .event__cta { grid-column: 1 / -1; justify-self: stretch; }
+}
+
 .clip__expand {
   position: absolute; z-index: 3; right: 10px; top: 10px;
   display: grid; place-items: center; width: 36px; height: 36px; padding: 0;

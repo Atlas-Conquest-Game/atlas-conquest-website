@@ -869,6 +869,90 @@ const CONFIG = {
     storyCtl = { stopAll() { if (cur >= 0) stop(beats[cur]); } };
   }
 
+  /* ---------------- Upcoming events ----------------
+     data/events.json is hand-edited (docs/DATA_MODEL.md "events.json"); the game client reads it
+     too. Lists what hasn't ended yet, in the visitor's own time zone. The section stays hidden
+     when nothing is upcoming or the file can't be loaded. */
+  function setupEvents() {
+    const sec = $('[data-events]');
+    const list = $('[data-events-list]', sec || document);
+    if (!sec || !list || !window.fetch) return;
+    const LOCALE = I18N.locale || 'en-US';
+    const TYPES = { playtest: t('Playtest'), tournament: t('Tournament'), other: t('Event') };
+    const dtf = (opts) => { try { return new Intl.DateTimeFormat(LOCALE, opts); } catch (_) { return new Intl.DateTimeFormat('en-US', opts); } };
+    const dayFmt = dtf({ weekday: 'short', month: 'short', day: 'numeric' });
+    const monthFmt = dtf({ month: 'short' });
+    const dateFmt = dtf({ day: 'numeric' });
+    const timeFmt = dtf({ hour: 'numeric', minute: '2-digit' });
+    const timeTzFmt = dtf({ hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    const when = (iso) => { const d = new Date(iso); return isNaN(d) ? null : d; };
+    const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? u : '');
+    const node = (tag, cls, text) => {
+      const n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    };
+    const discordIcon = () => {
+      const NS = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(NS, 'svg');
+      svg.setAttribute('class', 'icon');
+      svg.setAttribute('aria-hidden', 'true');
+      const use = document.createElementNS(NS, 'use');
+      use.setAttribute('href', '#i-discord');
+      svg.appendChild(use);
+      return svg;
+    };
+
+    function card(ev, start, end, now) {
+      const li = node('li', 'event');
+      const badge = node('div', 'event__date');
+      badge.setAttribute('aria-hidden', 'true');
+      badge.append(node('span', 'event__month', monthFmt.format(start)), node('span', 'event__day', dateFmt.format(start)));
+
+      const body = node('div', 'event__body');
+      const meta = node('p', 'event__meta');
+      meta.appendChild(node('span', 'event__type', TYPES[ev.type] || TYPES.other));
+      if (start <= now) meta.appendChild(node('span', 'event__live', t('Live now')));
+      const time = node('time', null, dayFmt.format(start) + ' · ' +
+        (end ? timeFmt.format(start) + ' – ' + timeTzFmt.format(end) : timeTzFmt.format(start)));
+      time.dateTime = ev.starts_at;
+      const whenP = node('p', 'event__when');
+      whenP.appendChild(time);
+      body.append(meta, node('h3', 'event__title', ev.title));
+      body.appendChild(whenP);
+      if (ev.summary) body.appendChild(node('p', 'event__summary', ev.summary));
+      li.append(badge, body);
+
+      const url = ev.cta && safeUrl(ev.cta.url);
+      if (url) {
+        const a = node('a', 'btn btn--discord btn--sm event__cta');
+        a.href = url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        if (/discord\.(gg|com)\//.test(url)) a.appendChild(discordIcon());
+        a.appendChild(node('span', 'btn__label', ev.cta.label || t('Learn more')));
+        a.appendChild(node('span', 'visually-hidden', ' ' + t('(opens in a new tab)')));
+        li.appendChild(a);
+      }
+      return li;
+    }
+
+    fetch(ROOT + 'data/events.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const now = new Date();
+        const upcoming = ((data && data.events) || [])
+          .map((ev) => ({ ev, start: ev && when(ev.starts_at), end: ev && ev.ends_at ? when(ev.ends_at) : null }))
+          .filter((x) => x.start && x.ev.title && (x.end || x.start) > now)
+          .sort((a, b) => a.start - b.start);
+        if (!upcoming.length) return;
+        list.replaceChildren(...upcoming.map((x) => card(x.ev, x.start, x.end, now)));
+        sec.hidden = false;
+      })
+      .catch(() => { /* no events file: the section stays hidden */ });
+  }
+
   /* Review helper: ?art=grutali | dyana | pilot swaps the facts band art (eagle-king by default). */
   function setupArtSwitch() {
     const img = $('[data-glance-art]');
@@ -899,5 +983,6 @@ const CONFIG = {
   setupFlow();
   setupModal();
   setupViewer();
+  setupEvents();
   setupArtSwitch();
 })();
