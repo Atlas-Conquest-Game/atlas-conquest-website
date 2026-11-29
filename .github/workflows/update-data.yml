@@ -88,6 +88,13 @@ jobs:
       - name: Build articles
         run: python scripts/build_articles.py
 
+      # The channel's latest long-form video (Shorts skipped) for the game's
+      # main-menu gallery: site/data/videos.json, committed with the rest of
+      # site/data/. Non-blocking: a YouTube hiccup keeps yesterday's file.
+      - name: Fetch latest YouTube video
+        continue-on-error: true
+        run: python scripts/fetch_latest_video.py
+
       # Press kit card images: the list the Press page searches
       # (site/data/press_cards.json) and the all-cards ZIP on the `press-kit`
       # release. The ZIP is rebuilt only when CardScreenshots/ changed; the
