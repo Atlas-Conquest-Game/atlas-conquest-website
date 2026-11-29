@@ -46,7 +46,7 @@ See [ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full system design.
 
 **Events**: upcoming playtests/tournaments live in `site/data/events.json`, hand-edited (no script writes it). To add one, append an entry (UTC `starts_at`/`ends_at`, keep the list sorted by `starts_at`, bump `updated`); past entries can stay. The home page's "Upcoming events" section and the game client both read it, so keep the field names exactly as documented in DATA_MODEL.md "events.json".
 
-**Latest video**: `site/data/videos.json` holds the channel's newest long-form YouTube video (Shorts skipped), written by `python scripts/fetch_latest_video.py` from the public RSS feed, no key. The daily `update-data.yml` run refreshes it; the game client's main-menu gallery reads it. See DATA_MODEL.md "videos.json".
+**Latest video**: `site/data/videos.json` holds the channel's newest long-form YouTube video (Shorts skipped), written by `python scripts/fetch_latest_video.py` from the public RSS feed, no key. The daily `update-data.yml` run refreshes it; the game client's main-menu gallery and the home page's "Latest Video" section (`setupVideo()` in `home/main.js`, click-to-play nocookie embed) both read it. See DATA_MODEL.md "videos.json".
 
 ## Pipeline Modules
 

@@ -953,6 +953,58 @@ const CONFIG = {
       .catch(() => { /* no events file: the section stays hidden */ });
   }
 
+  /* ---------------- Latest video ----------------
+     data/videos.json is refreshed daily by scripts/fetch_latest_video.py (docs/DATA_MODEL.md
+     "videos.json"); the game client reads it too. The thumbnail is a button: the YouTube player
+     (nocookie) loads only once it is clicked. Hidden when the file or its "latest" is missing. */
+  function setupVideo() {
+    const sec = $('[data-video]');
+    if (!sec || !window.fetch) return;
+    const media = $('[data-video-media]', sec);
+    const play = $('[data-video-play]', sec);
+    const thumb = $('[data-video-thumb]', sec);
+    if (!media || !play || !thumb) return;
+    const LOCALE = I18N.locale || 'en-US';
+    const DATE_OPTS = { year: 'numeric', month: 'long', day: 'numeric' };
+    let dateFmt;
+    try { dateFmt = new Intl.DateTimeFormat(LOCALE, DATE_OPTS); } catch (_) { dateFmt = new Intl.DateTimeFormat('en-US', DATE_OPTS); }
+
+    fetch(ROOT + 'data/videos.json', { cache: 'no-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        const v = data && data.latest;
+        const id = v && typeof v.id === 'string' && /^[\w-]{6,20}$/.test(v.id) ? v.id : '';
+        if (!id || !v.title) return;
+        const thumbUrl = typeof v.thumbnail === 'string' && /^https:\/\/i\.ytimg\.com\//.test(v.thumbnail)
+          ? v.thumbnail : 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+        const watchUrl = typeof v.url === 'string' && /^https:\/\/(www\.)?youtube\.com\//.test(v.url)
+          ? v.url : 'https://www.youtube.com/watch?v=' + id;
+
+        thumb.src = thumbUrl;
+        play.setAttribute('aria-label', t('Play video') + ': ' + v.title);
+        $('[data-video-name]', sec).textContent = v.title;
+        const summary = $('[data-video-summary]', sec);
+        if (v.summary) summary.textContent = v.summary; else summary.remove();
+        const time = $('[data-video-date]', sec);
+        const d = new Date(v.published);
+        if (!isNaN(d)) { time.textContent = dateFmt.format(d); time.dateTime = v.published; } else time.parentNode.remove();
+        $('[data-video-link]', sec).href = watchUrl;
+
+        play.addEventListener('click', () => {
+          const f = document.createElement('iframe');
+          f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1';
+          f.title = v.title;
+          f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+          f.referrerPolicy = 'strict-origin-when-cross-origin';
+          media.replaceChildren(f);
+          media.classList.add('is-playing');
+          f.focus();
+        }, { once: true });
+        sec.hidden = false;
+      })
+      .catch(() => { /* no videos file: the section stays hidden */ });
+  }
+
   /* Review helper: ?art=grutali | dyana | pilot swaps the facts band art (eagle-king by default). */
   function setupArtSwitch() {
     const img = $('[data-glance-art]');
@@ -984,5 +1036,6 @@ const CONFIG = {
   setupModal();
   setupViewer();
   setupEvents();
+  setupVideo();
   setupArtSwitch();
 })();

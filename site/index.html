@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Atlas Conquest homepage (shipped Oct 2026 from concepts/trailer-cut-d, "Layout D").
-     Hero (trailer loop) · pitch + Play/Claim/Attack story · at-a-glance band · upcoming events · Wishlist finale.
+     Hero (trailer loop) · pitch + Play/Claim/Attack story · at-a-glance band · upcoming events · latest video · Wishlist finale.
      Styles/scripts/media live in home/. Only the hero autoplays. -->
 <html lang="en">
 <head>
@@ -278,6 +278,34 @@
           <p class="section-sub">Live playtests on Discord with the community and the team.</p>
         </div>
         <ul class="events__list" data-events-list></ul>
+      </div>
+    </section>
+
+    <!-- ============ LATEST VIDEO ============
+         Filled from data/videos.json by setupVideo() in home/main.js (written daily by
+         scripts/fetch_latest_video.py; the game client reads the same file). Stays hidden without JS,
+         when the file fails to load, and when it has no "latest". The YouTube player loads only on click. -->
+    <section class="sec video" id="video" aria-labelledby="video-title" data-video hidden>
+      <div class="container">
+        <div class="sec__head">
+          <p class="eyebrow">From the developer</p>
+          <h2 id="video-title" class="section-title"><span class="gold">Latest Video</span></h2>
+          <div class="ornament" aria-hidden="true"><i></i></div>
+        </div>
+        <article class="vid">
+          <div class="vid__media" data-video-media>
+            <button type="button" class="vid__play" data-video-play>
+              <img class="vid__thumb" data-video-thumb alt="" width="1280" height="720" loading="lazy" decoding="async">
+              <span class="vid__badge" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            </button>
+          </div>
+          <div class="vid__body">
+            <p class="vid__meta"><time data-video-date></time></p>
+            <h3 class="vid__title" data-video-name></h3>
+            <p class="vid__summary" data-video-summary></p>
+            <a class="btn btn--ghost btn--sm vid__cta" data-video-link href="https://www.youtube.com/@atlasconquest" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg><span class="btn__label">Watch on YouTube</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
