@@ -30,8 +30,6 @@ See you on the battlefield!
 - [[card:Feeblemind]] (a unique mind-blown look for every commander)
 - Stuns now show their source: Frozen, Shocked, Webbed and Stunned looks.
 - [[card:Nevisha Ascendant]]: holy wings and a gold blessing ring.
-- [[card:Feeblemind]]: mind-blown look for every commander.
-- Frozen, Shocked, Webbed and Stunned looks.
 - Effects now follow the unit they're on.
 
 [[video:feeblemind.mp4|Feeblemind hits the enemy commander Milo Sunstone: the camera closes in on his token, purple energy bursts from his head as his stats drop, and his portrait keeps a glowing purple mind-blown look, also shown on his magnified card]]
