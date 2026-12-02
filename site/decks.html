@@ -76,30 +76,6 @@
         <a class="ac-nav__brand" href="/index.html">
           <img src="/assets/media/logo/wordmark-360.webp" srcset="/assets/media/logo/wordmark-360.webp 360w, /assets/media/logo/wordmark-640.webp 640w" sizes="190px" width="190" height="30" alt="Atlas Conquest home">
         </a>
-        <button class="ac-nav__toggle" type="button" aria-expanded="false" aria-controls="ac-nav-menu">
-          <span class="ac-nav__burger" aria-hidden="true"><span></span><span></span><span></span></span>
-          <span class="ac-sr">Menu</span>
-        </button>
-        <div class="ac-nav__menu" id="ac-nav-menu">
-          <ul class="ac-nav__links">
-            <li><a class="nav-link" data-nav="home" href="/index.html">Home</a></li>
-            <li><a class="nav-link" data-nav="articles" href="/articles/">Articles</a></li>
-            <li><a class="nav-link" data-nav="press" href="/press.html">Press</a></li>
-            <li><a class="nav-link" data-nav="decks" aria-current="page" href="/decks.html">Decks</a></li>
-            <li><a class="nav-link" data-nav="analytics" href="/analytics.html">Analytics</a></li>
-          </ul>
-          <div class="ac-nav__extras">
-            <ul class="ac-social" aria-label="Atlas Conquest on social media">
-              <li><a href="https://discord.gg/7QaEY4yJH5" data-ac-href="discord" target="_blank" rel="noopener" aria-label="Discord"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-discord"/></svg></a></li>
-              <li><a href="https://www.youtube.com/@atlasconquest" data-ac-href="youtube" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-youtube"/></svg></a></li>
-              <li><a href="https://www.instagram.com/atlasconquest/" data-ac-href="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-instagram"/></svg></a></li>
-              <li><a href="https://www.facebook.com/atlasconquest" data-ac-href="facebook" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-facebook"/></svg></a></li>
-              <li><a href="https://www.tiktok.com/@atlas.conquest" data-ac-href="tiktok" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-tiktok"/></svg></a></li>
-              <li><a href="https://www.twitch.tv/atlas_conquest" data-ac-href="twitch" target="_blank" rel="noopener" aria-label="Twitch"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-twitch"/></svg></a></li>
-              <li><a href="https://x.com/Atlas_Conquest" data-ac-href="x" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-x"/></svg></a></li>
-            </ul>
-          </div>
-        </div>
         <div class="ac-nav__actions">
         </div>
       </nav>
@@ -118,7 +94,6 @@
     <symbol id="dk-i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
     <symbol id="dk-i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></g></symbol>
     <symbol id="dk-i-paste" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M9 13h6M9 17h4"/></g></symbol>
-    <symbol id="dk-i-install" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></g></symbol>
     <symbol id="dk-i-swap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></g></symbol>
   </svg>
 
@@ -141,11 +116,6 @@
           <li data-deck-hero-count="cards" hidden><strong></strong> playable cards</li>
           <li data-deck-hero-count="commanders" hidden><strong></strong> commanders</li>
           <li class="deck-hero-offline">Works offline</li>
-          <li class="deck-hero-install" id="deck-install-item" hidden>
-            <button type="button" class="deck-install-btn" id="deck-install-btn">
-              <svg class="ac-icon" aria-hidden="true"><use href="#dk-i-install"/></svg>Install as an app
-            </button>
-          </li>
         </ul>
       </div>
     </header>
@@ -444,37 +414,6 @@
           <p class="ac-footer__release"><span data-ac-text="release">Releasing 2027</span></p>
           <p class="ac-footer__press">Press &amp; business<br><a href="mailto:press@atlas-conquest.com" data-ac-href="press">press@atlas-conquest.com</a></p>
         </div>
-        <nav class="ac-footer__col" aria-labelledby="ac-footer-game">
-          <h2 class="ac-footer__heading" id="ac-footer-game">Game</h2>
-          <ul>
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="https://cards.atlas-conquest.com/trailer/web/AtlasConquest_Trailer_v50_en_1080.mp4" data-ac-trailer target="_blank" rel="noopener">Watch the trailer</a></li>
-            <li><a href="/articles/">Articles &amp; guides</a></li>
-            <li><a href="/press.html">Press kit</a></li>
-          </ul>
-        </nav>
-        <nav class="ac-footer__col" aria-labelledby="ac-footer-community">
-          <h2 class="ac-footer__heading" id="ac-footer-community">Community</h2>
-          <ul class="ac-footer__social">
-            <li><a href="https://discord.gg/7QaEY4yJH5" data-ac-href="discord" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-discord"/></svg>Discord</a></li>
-            <li><a href="https://www.youtube.com/@atlasconquest" data-ac-href="youtube" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-youtube"/></svg>YouTube</a></li>
-            <li><a href="https://www.instagram.com/atlasconquest/" data-ac-href="instagram" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-instagram"/></svg>Instagram</a></li>
-            <li><a href="https://www.facebook.com/atlasconquest" data-ac-href="facebook" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-facebook"/></svg>Facebook</a></li>
-            <li><a href="https://www.tiktok.com/@atlas.conquest" data-ac-href="tiktok" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-tiktok"/></svg>TikTok</a></li>
-            <li><a href="https://www.twitch.tv/atlas_conquest" data-ac-href="twitch" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-twitch"/></svg>Twitch</a></li>
-            <li><a href="https://x.com/Atlas_Conquest" data-ac-href="x" target="_blank" rel="noopener"><svg class="ac-icon" aria-hidden="true"><use href="#ac-i-x"/></svg>X <span class="ac-sr">(Twitter)</span></a></li>
-          </ul>
-        </nav>
-        <nav class="ac-footer__col" aria-labelledby="ac-footer-tools">
-          <h2 class="ac-footer__heading" id="ac-footer-tools">Tools</h2>
-          <ul>
-            <li><a href="/analytics.html">Match analytics</a></li>
-            <li><a href="/commanders.html">Commanders</a></li>
-            <li><a href="/cards.html">Cards</a></li>
-            <li><a href="/metagame.html">Metagame</a></li>
-            <li><a href="/decks.html">Deck builder</a></li>
-          </ul>
-        </nav>
       </div>
     </div>
     <div class="ac-footer__bottom">

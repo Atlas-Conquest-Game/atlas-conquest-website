@@ -74,10 +74,12 @@ def test_every_page_in_sync():
 def test_aria_current_marks_the_right_section(rel):
     nav = _region(_read(rel), "NAV")
     current = re.findall(r'data-nav="(\w+)" aria-current="page"', nav)
-    if rel in EXPECTED_SECTION:
+    if sc.section_for(rel) in sc.MINIMAL_CHROME_SECTIONS:
+        expected = None  # deck pages have no site menu (see test_deck_pages_get_the_minimal_chrome)
+    elif rel in EXPECTED_SECTION:
         expected = EXPECTED_SECTION[rel]
     else:
-        expected = rel.split("/")[0]  # decks/<slug>/ → decks, articles/** → articles
+        expected = rel.split("/")[0]  # articles/** → articles
     assert current == ([expected] if expected else []), f"{rel}: aria-current on {current}"
     assert nav.count('aria-current="page"') == len(current)
 
@@ -144,10 +146,10 @@ def test_404_page_uses_only_root_absolute_urls():
 
 def test_apply_chrome_is_idempotent_and_ignores_unmarked_pages():
     page = "<html><head>\n  <!-- AC:HEAD --><!-- /AC:HEAD -->\n</head><body>\n  <!-- AC:NAV --><!-- /AC:NAV -->\n</body></html>"
-    once = sc.apply_chrome(page, "decks/some-commander/index.html")
-    assert sc.apply_chrome(once, "decks/some-commander/index.html") == once
+    once = sc.apply_chrome(page, "articles/some-article/index.html")
+    assert sc.apply_chrome(once, "articles/some-article/index.html") == once
     assert 'href="/css/brand.css"' in once
-    assert 'data-nav="decks" aria-current="page"' in once
+    assert 'data-nav="articles" aria-current="page"' in once
     plain = "<html><body><nav>legacy</nav></body></html>"
     assert sc.apply_chrome(plain, "index.html") == plain
 
@@ -189,20 +191,36 @@ def test_service_worker_precaches_the_chrome():
     assert local <= set(urls), f"not precached: {sorted(local - set(urls))}"
 
 
-# Calls to action a page can carry: the Steam wishlist and Discord join buttons
-# (every size and style) and the "Take Up the Hammer" footer band.
-CTA_MARKERS = ("data-ac-cta=", "ac-footer__cta", "ac-nav__ctas", "AC:CTA")
+# What a deck page must not carry: calls to action (Steam wishlist and Discord join
+# buttons in every size and style, the "Take Up the Hammer" band), social media
+# links, and the site menu and footer link columns.
+SOCIAL_HOSTS = ("discord.gg", "youtube.com", "instagram.com", "facebook.com",
+                "tiktok.com", "twitch.tv", "x.com/")
+NO_DECK_MARKERS = (
+    "data-ac-cta=", "ac-footer__cta", "ac-nav__ctas", "ac-social", "ac-footer__social",
+    "ac-nav__menu", "ac-nav__toggle", "ac-footer__col",
+) + SOCIAL_HOSTS
 
 
 @pytest.mark.parametrize("rel", CHROME_PAGES)
-def test_deck_pages_carry_no_calls_to_action(rel):
-    """The Twitch extension opens deck pages, and Twitch bars calls to action there."""
+def test_deck_pages_get_the_minimal_chrome(rel):
+    """The Twitch extension opens deck pages; Twitch bars calls to action and social links there."""
     html = _read(rel)
     chrome = "".join(_region(html, name) for name in ("NAV", "FOOTER"))
-    found = [m for m in CTA_MARKERS if m in chrome]
+    assert "AC:NO-DECK" not in chrome, f"{rel}: AC:NO-DECK marker leaked into the page"
     if sc.section_for(rel) == "decks":
-        assert not found, f"{rel}: calls to action on a deck page: {found}"
-        assert 'class="ac-social"' in chrome, f"{rel}: the nav lost its social links"
+        found = [m for m in NO_DECK_MARKERS if m in chrome]
+        assert not found, f"{rel}: site chrome on a deck page: {found}"
+        assert "ac-nav__brand" in chrome and "ac-footer__logo" in chrome, f"{rel}: lost its logo"
+        assert "privacy.html" in chrome and "terms.html" in chrome, f"{rel}: lost the legal links"
     else:
-        assert "data-ac-cta=" in chrome and "ac-footer__cta" in chrome, f"{rel}: lost its calls to action"
-        assert "AC:CTA" not in chrome, f"{rel}: AC:CTA marker leaked into the page"
+        for marker in ("data-ac-cta=", "ac-footer__cta", "ac-nav__menu", "ac-footer__col"):
+            assert marker in chrome, f"{rel}: lost {marker}"
+        assert all(host in chrome for host in SOCIAL_HOSTS), f"{rel}: lost social links"
+
+
+def test_deck_pages_have_no_install_prompt():
+    """Twitch counts "download" prompts as calls to action, so the deck builder offers no install link."""
+    pages = ["decks.html"] + [p for p in NESTED_PAGES if p.startswith("decks/")]
+    for rel in pages:
+        assert "deck-install" not in _read(rel), f"{rel}: install prompt on a deck page"

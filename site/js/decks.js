@@ -1715,7 +1715,7 @@ function initImportUx() {
   });
 }
 
-// ─── Hero counts + install prompt ──────────────────────────
+// ─── Hero counts ───────────────────────────────────────────
 
 function fillHeroCounts() {
   const set = (key, n) => {
@@ -1728,34 +1728,11 @@ function fillHeroCounts() {
   set('commanders', commanderList.length);
 }
 
-// Chrome/Edge/Android offer installation via beforeinstallprompt; surface it
-// as a quiet "Install as an app" link in the hero instead of the browser's
-// own mini-infobar. Registered at load (the event can fire before init()).
-let deferredInstallPrompt = null;
-window.addEventListener('beforeinstallprompt', e => {
-  e.preventDefault();
-  deferredInstallPrompt = e;
-  const item = document.getElementById('deck-install-item');
-  if (item) item.hidden = false;
-});
-window.addEventListener('appinstalled', () => {
-  deferredInstallPrompt = null;
-  const item = document.getElementById('deck-install-item');
-  if (item) item.hidden = true;
-});
-
-function initInstallButton() {
-  const btn = document.getElementById('deck-install-btn');
-  if (!btn) return;
-  if (deferredInstallPrompt) document.getElementById('deck-install-item').hidden = false;
-  btn.addEventListener('click', async () => {
-    if (!deferredInstallPrompt) return;
-    deferredInstallPrompt.prompt();
-    try { await deferredInstallPrompt.userChoice; } catch { /* dismissed */ }
-    deferredInstallPrompt = null;
-    document.getElementById('deck-install-item').hidden = true;
-  });
-}
+// No install prompt: the Twitch extension opens this page, and Twitch's review
+// counts "download" prompts as calls to action. Suppress the browser's own
+// install mini-infobar too (Chrome/Edge/Android fire beforeinstallprompt).
+// Installing from the browser menu still works.
+window.addEventListener('beforeinstallprompt', e => e.preventDefault());
 
 async function init() {
   await loadCardlist();
@@ -1767,7 +1744,6 @@ async function init() {
   renderStartTokens();
   fillHeroCounts();
   initImportUx();
-  initInstallButton();
   initOverlayFocusTrap();
   cardTilt.init();
   initCommanderPicker();

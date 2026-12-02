@@ -18,11 +18,14 @@ them replaced with the rendered partial. Rendering does two per-page things:
 * The nav link whose ``data-nav`` matches the page's section gets
   ``aria-current="page"`` (analytics sub-pages → Analytics, decks/<slug>/ → Decks,
   articles/** → Articles).
-* Calls to action (Steam wishlist, Discord join, the "Take Up the Hammer" band) sit
-  between ``<!-- AC:CTA -->`` and ``<!-- /AC:CTA -->`` lines in the partials. Deck
-  pages (decks.html and decks/<slug>/) drop those blocks: the Twitch extension links
-  viewers there, and Twitch doesn't allow calls to action on pages an extension opens.
-  Every other page keeps them, without the marker lines.
+* Deck pages (decks.html and decks/<slug>/) get a minimal chrome: the Twitch
+  extension links viewers there, and Twitch's extension review bars calls to action
+  and social media links on a page an extension opens. Everything between
+  ``<!-- AC:NO-DECK -->`` and ``<!-- /AC:NO-DECK -->`` lines in the partials is left
+  off deck pages: the menu (site links, Steam and Discord buttons, social icons), the
+  top bar's Steam and Discord buttons, the "Take Up the Hammer" band and the
+  footer's link columns. The logos stay. Every other page keeps those blocks, without
+  the marker lines. Blocks don't nest.
 
 Pages without markers are left alone (site/index.html opts in when the homepage
 adopts the shared chrome). The generators (generate_deck_pages.py,
@@ -68,21 +71,21 @@ ANALYTICS_PAGES = {
     "goals.html",
 }
 
-# Pages the Twitch extension opens (the deck view): Twitch's extension guidelines bar
-# calls to action there, so the AC:CTA blocks are dropped. See strip_ctas().
-NO_CTA_SECTIONS = {"decks"}
+# Pages the Twitch extension opens (the deck view) get the minimal chrome: the
+# AC:NO-DECK blocks are dropped there. See strip_no_deck().
+MINIMAL_CHROME_SECTIONS = {"decks"}
 
-_CTA_RE = re.compile(
-    r"^[ \t]*<!-- AC:CTA -->\n(?P<body>.*?)^[ \t]*<!-- /AC:CTA -->\n",
+_NO_DECK_RE = re.compile(
+    r"^[ \t]*<!-- AC:NO-DECK -->\n(?P<body>.*?)^[ \t]*<!-- /AC:NO-DECK -->\n",
     flags=re.DOTALL | re.MULTILINE,
 )
 
 
-def strip_ctas(body: str, page: Path | PurePosixPath | str) -> str:
-    """Drop AC:CTA blocks on pages in NO_CTA_SECTIONS; elsewhere keep them, minus markers."""
-    if section_for(page) in NO_CTA_SECTIONS:
-        return _CTA_RE.sub("", body)
-    return _CTA_RE.sub(lambda m: m.group("body"), body)
+def strip_no_deck(body: str, page: Path | PurePosixPath | str) -> str:
+    """Drop AC:NO-DECK blocks on deck pages; elsewhere keep them, minus the markers."""
+    if section_for(page) in MINIMAL_CHROME_SECTIONS:
+        return _NO_DECK_RE.sub("", body)
+    return _NO_DECK_RE.sub(lambda m: m.group("body"), body)
 
 
 # A partial's leading <!-- PARTIAL … --> comment documents the partial itself and
@@ -147,7 +150,7 @@ def render_region(name: str, page: Path | PurePosixPath | str, indent: str = "  
                   partial: str | None = None) -> str:
     """Render one region (markers included) for ``page``."""
     body = load_partial(name) if partial is None else partial
-    body = strip_ctas(body + "\n", page).rstrip("\n")
+    body = strip_no_deck(body + "\n", page).rstrip("\n")
     body = body.replace("{{ROOT}}", root_prefix(page))
     if name == "NAV":
         section = section_for(page)
