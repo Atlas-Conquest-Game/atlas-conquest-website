@@ -666,7 +666,8 @@
     else Object.assign(state, { power: str(card.attack), speed: str(card.speed), health: str(card.health) });
     els.status.textContent = `Loaded ${card.name}.`;
     syncForm();
-    await artFromSlug(slugify(card.name), card.name);
+    // The art file can keep an old name after a card is renamed; the export says which file it is.
+    await artFromSlug(slugify(card.artwork || card.name), card.name);
     const url = new URL(location.href);
     url.searchParams.set('card', card.name);
     history.replaceState(null, '', url);

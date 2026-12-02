@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from PIL import Image
@@ -50,6 +51,11 @@ FRAME_SPRITES = {
 }
 
 
+def slugify(name: str) -> str:
+    """Same rule as slugify() in site/js/card-creator.js."""
+    return re.sub(r"^-|-$", "", re.sub(r"[^a-z0-9]+", "-", re.sub(r"['’]", "", name.lower())))
+
+
 def _sha(path: Path) -> str:
     return hashlib.sha1(path.read_bytes()).hexdigest()
 
@@ -61,7 +67,7 @@ def build_art() -> None:
     slugs = []
     written = 0
     for src in sorted(ARTWORK_DIR.glob("*.png")):
-        slug = src.stem
+        slug = slugify(src.stem)
         slugs.append(slug)
         out = ART_DIR / f"{slug}.webp"
         digest = _sha(src)

@@ -485,6 +485,8 @@ def load_cards_csv(path=None, token=False):
                 "has_animation": row.get("HasAnimation", "").strip().lower() == "true",
                 "starter_decks": starter_decks,
                 "mentions": parse_mentioned_cards(row),
+                # Artwork file name; a renamed card can keep its old one.
+                "artwork": row.get("Artwork", "").strip() or None,
                 "token": token,
             })
 
@@ -574,6 +576,7 @@ def load_commanders_csv():
                 "human_art": art_type in HUMAN_ART_TYPES,
                 "has_animation": row.get("HasAnimation", "").strip().lower() == "true",
                 "mentions": parse_mentioned_cards(row),
+                "artwork": row.get("Artwork", "").strip() or None,
             })
 
     print(f"  Loaded {len(commanders)} commanders from CSV")
