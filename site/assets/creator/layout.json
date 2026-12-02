@@ -1,0 +1,1122 @@
+{
+ "MinionCard": {
+  "ArtworkBack": {
+   "x": 30.892,
+   "y": 29.587,
+   "w": 137.215,
+   "h": 148.627,
+   "sprite": "white",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Artwork": {
+   "x": 32.962,
+   "y": 31.813,
+   "w": 134.078,
+   "h": 134.0
+  },
+  "Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "w": 200.0,
+   "h": 280.0,
+   "sprite": "NeutralBorder_1",
+   "preserve": true,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "NameText": {
+   "x": 24.062,
+   "y": 149.0,
+   "w": 151.938,
+   "h": 23.544,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 8.0,
+   "max": 18.0,
+   "color": [
+    0.984,
+    0.69,
+    0.247
+   ],
+   "align": "Center",
+   "style": "UpperCase",
+   "cs": -2.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "TextBoxText": {
+   "x": 36.634,
+   "y": 176.022,
+   "w": 126.87,
+   "h": 46.614,
+   "font": "TipoType - Amelia SDF",
+   "size": 14.0,
+   "auto": true,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.27,
+    0.39
+   ],
+   "wrap": true,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "SubtypeBackground": {
+   "x": 99.929,
+   "y": 227.369,
+   "w": 0.0,
+   "h": 0.0,
+   "sprite": "button_corner_rectangle3_1",
+   "preserve": false,
+   "color": [
+    0.943,
+    0.928,
+    0.903,
+    0.482
+   ],
+   "pad": [
+    2,
+    2,
+    0,
+    1
+   ]
+  },
+  "SubtypeText": {
+   "x": 101.929,
+   "y": 227.369,
+   "w": 27.67,
+   "h": 8.99,
+   "font": "TipoType - Amelia SDF",
+   "size": 8.0,
+   "auto": false,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.3,
+    0.08,
+    -0.29
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "ManaGem": {
+   "x": 76.195,
+   "y": 9.034,
+   "w": 47.61,
+   "h": 40.332,
+   "sprite": "gem-cost",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "CostText": {
+   "x": 88.652,
+   "y": 17.376,
+   "w": 21.348,
+   "h": 21.248,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    0.043,
+    0.365,
+    0.2
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Attack": {
+   "x": 16.14,
+   "y": 231.113,
+   "w": 63.919,
+   "h": 42.613,
+   "sprite": "stat-power",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "AttackText": {
+   "x": 47.331,
+   "y": 238.49,
+   "w": 11.268,
+   "h": 25.498,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Speed": {
+   "x": 70.082,
+   "y": 231.115,
+   "w": 59.897,
+   "h": 39.931,
+   "sprite": "stat-speed",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "SpeedText": {
+   "x": 87.856,
+   "y": 238.945,
+   "w": 27.439,
+   "h": 25.483,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Health": {
+   "x": 124.335,
+   "y": 231.227,
+   "w": 47.44,
+   "h": 40.04,
+   "sprite": "stat-health",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "HealthText": {
+   "x": 135.559,
+   "y": 240.565,
+   "w": 24.993,
+   "h": 21.366,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  }
+ },
+ "SpellCard": {
+  "ArtworkBack": {
+   "x": 30.892,
+   "y": 29.587,
+   "w": 137.215,
+   "h": 148.627,
+   "sprite": "white",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Artwork": {
+   "x": 32.962,
+   "y": 31.813,
+   "w": 134.078,
+   "h": 134.0
+  },
+  "Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "w": 200.0,
+   "h": 280.0,
+   "sprite": "NeutralBorder_1",
+   "preserve": true,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "NameText": {
+   "x": 24.062,
+   "y": 149.0,
+   "w": 151.938,
+   "h": 23.544,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 8.0,
+   "max": 18.0,
+   "color": [
+    0.984,
+    0.69,
+    0.247
+   ],
+   "align": "Center",
+   "style": "UpperCase",
+   "cs": -2.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "TextBoxText": {
+   "x": 36.634,
+   "y": 176.022,
+   "w": 126.87,
+   "h": 46.614,
+   "font": "TipoType - Amelia SDF",
+   "size": 14.0,
+   "auto": true,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.27,
+    0.39
+   ],
+   "wrap": true,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "SubtypeBackground": {
+   "x": 99.929,
+   "y": 227.369,
+   "w": 0.0,
+   "h": 0.0,
+   "sprite": "button_corner_rectangle3_1",
+   "preserve": false,
+   "color": [
+    0.943,
+    0.928,
+    0.903,
+    0.482
+   ],
+   "pad": [
+    2,
+    2,
+    0,
+    1
+   ]
+  },
+  "SubtypeText": {
+   "x": 115.764,
+   "y": 222.875,
+   "w": 0.0,
+   "h": 8.99,
+   "font": "TipoType - Amelia SDF",
+   "size": 8.0,
+   "auto": false,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.3,
+    0.08,
+    -0.29
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "ManaGem": {
+   "x": 76.195,
+   "y": 9.034,
+   "w": 47.61,
+   "h": 40.332,
+   "sprite": "gem-cost",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "CostText": {
+   "x": 88.652,
+   "y": 17.376,
+   "w": 21.348,
+   "h": 21.248,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    0.043,
+    0.365,
+    0.2
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Image": {
+   "x": 73.18,
+   "y": 226.36,
+   "w": 53.64,
+   "h": 53.64,
+   "sprite": "spell-icon",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "WeaponCard": {
+  "ArtworkBack": {
+   "x": 30.892,
+   "y": 29.587,
+   "w": 137.215,
+   "h": 148.627,
+   "sprite": "white",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Artwork": {
+   "x": 32.962,
+   "y": 31.813,
+   "w": 134.078,
+   "h": 134.0
+  },
+  "Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "w": 200.0,
+   "h": 280.0,
+   "sprite": "NeutralBorder_1",
+   "preserve": true,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "NameText": {
+   "x": 24.062,
+   "y": 149.0,
+   "w": 151.938,
+   "h": 23.544,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 8.0,
+   "max": 18.0,
+   "color": [
+    0.984,
+    0.69,
+    0.247
+   ],
+   "align": "Center",
+   "style": "UpperCase",
+   "cs": -2.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "TextBoxText": {
+   "x": 36.634,
+   "y": 176.022,
+   "w": 126.87,
+   "h": 46.614,
+   "font": "TipoType - Amelia SDF",
+   "size": 14.0,
+   "auto": true,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.27,
+    0.39
+   ],
+   "wrap": true,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "SubtypeBackground": {
+   "x": 99.929,
+   "y": 227.369,
+   "w": 0.0,
+   "h": 0.0,
+   "sprite": "button_corner_rectangle3_1",
+   "preserve": false,
+   "color": [
+    0.943,
+    0.928,
+    0.903,
+    0.482
+   ],
+   "pad": [
+    2,
+    2,
+    0,
+    1
+   ]
+  },
+  "SubtypeText": {
+   "x": 115.764,
+   "y": 222.875,
+   "w": 0.0,
+   "h": 8.99,
+   "font": "TipoType - Amelia SDF",
+   "size": 8.0,
+   "auto": false,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.3,
+    0.08,
+    -0.29
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "ManaGem": {
+   "x": 76.195,
+   "y": 9.034,
+   "w": 47.61,
+   "h": 40.332,
+   "sprite": "gem-cost",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "CostText": {
+   "x": 88.652,
+   "y": 17.376,
+   "w": 21.348,
+   "h": 21.248,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    0.043,
+    0.365,
+    0.2
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Power": {
+   "x": 16.14,
+   "y": 231.113,
+   "w": 63.919,
+   "h": 42.613,
+   "sprite": "stat-power",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "PowerText": {
+   "x": 47.331,
+   "y": 238.49,
+   "w": 11.268,
+   "h": 25.498,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Speed": {
+   "x": 70.082,
+   "y": 231.115,
+   "w": 59.897,
+   "h": 39.931,
+   "sprite": "stat-speed",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "SpeedText": {
+   "x": 87.856,
+   "y": 238.945,
+   "w": 27.439,
+   "h": 25.483,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Durability": {
+   "x": 124.335,
+   "y": 231.227,
+   "w": 47.44,
+   "h": 40.04,
+   "sprite": "stat-durability",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DurabilityText": {
+   "x": 135.559,
+   "y": 240.565,
+   "w": 24.993,
+   "h": 21.366,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 26.0,
+   "auto": false,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  }
+ },
+ "Commander": {
+  "ArtworkBack": {
+   "x": 30.892,
+   "y": 29.587,
+   "w": 137.215,
+   "h": 148.627,
+   "sprite": "white",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Artwork": {
+   "x": 33.03,
+   "y": 32.039,
+   "w": 134.078,
+   "h": 134.0
+  },
+  "Border": {
+   "x": 0.0,
+   "y": 0.0,
+   "w": 200.0,
+   "h": 280.0,
+   "sprite": "NeutralBorder_1",
+   "preserve": true,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "NameText": {
+   "x": 24.062,
+   "y": 149.0,
+   "w": 151.938,
+   "h": 23.544,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 8.0,
+   "max": 18.0,
+   "color": [
+    0.984,
+    0.69,
+    0.247
+   ],
+   "align": "Center",
+   "style": "UpperCase",
+   "cs": -2.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "TextBoxText": {
+   "x": 36.634,
+   "y": 176.022,
+   "w": 126.87,
+   "h": 46.614,
+   "font": "TipoType - Amelia SDF",
+   "size": 14.0,
+   "auto": true,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.27,
+    0.39
+   ],
+   "wrap": true,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "SubtypeBackground": {
+   "x": 99.929,
+   "y": 227.369,
+   "w": 0.0,
+   "h": 0.0,
+   "sprite": "button_corner_rectangle3_1",
+   "preserve": false,
+   "color": [
+    0.943,
+    0.928,
+    0.903,
+    0.482
+   ],
+   "pad": [
+    2,
+    2,
+    0,
+    1
+   ]
+  },
+  "SubtypeText": {
+   "x": 101.929,
+   "y": 227.369,
+   "w": 0.0,
+   "h": 8.99,
+   "font": "TipoType - Amelia SDF",
+   "size": 8.0,
+   "auto": false,
+   "min": 6.0,
+   "max": 14.0,
+   "color": [
+    0.137,
+    0.122,
+    0.125
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.3,
+    0.08,
+    -0.29
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Dominion": {
+   "x": 16.019,
+   "y": 227.09,
+   "w": 50.361,
+   "h": 41.826,
+   "sprite": "stat-dominion",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DominionText": {
+   "x": 31.966,
+   "y": 242.535,
+   "w": 18.135,
+   "h": 18.013,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Intellect": {
+   "x": 55.0,
+   "y": 233.06,
+   "w": 48.177,
+   "h": 40.023,
+   "sprite": "stat-intellect",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "IntellectText": {
+   "x": 69.575,
+   "y": 242.674,
+   "w": 18.647,
+   "h": 17.814,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Speed": {
+   "x": 90.827,
+   "y": 232.366,
+   "w": 54.946,
+   "h": 36.547,
+   "sprite": "stat-speed",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "SpeedText": {
+   "x": 111.416,
+   "y": 242.904,
+   "w": 16.922,
+   "h": 17.776,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  },
+  "Health": {
+   "x": 136.197,
+   "y": 233.06,
+   "w": 46.809,
+   "h": 38.884,
+   "sprite": "stat-health",
+   "preserve": false,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "HealthText": {
+   "x": 150.049,
+   "y": 242.405,
+   "w": 19.081,
+   "h": 18.111,
+   "font": "OptimusPrincepsSemiBold SDF",
+   "size": 18.0,
+   "auto": true,
+   "min": 18.0,
+   "max": 72.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "align": "Center",
+   "style": "Normal",
+   "cs": 0.0,
+   "margin": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "wrap": false,
+   "ls": 0.0,
+   "ps": 0.0
+  }
+ }
+}
