@@ -277,9 +277,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Beasts"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -419,9 +417,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Death"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -461,9 +457,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Mage"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -583,9 +577,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Beasts"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -815,13 +807,13 @@
   },
   {
     "name": "Crimson Flameblade",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon When you attack a minion, excess damage is dealt to the enemy commander.",
     "subtype": "",
     "cost": 2,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 3,
+    "speed": 2,
+    "health": 2,
     "legendary": false,
     "patron": "Skaal",
     "faction": "skaal",
@@ -855,13 +847,13 @@
   },
   {
     "name": "Cursed Deathspear",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon Lifelink. When your commander takes damage, give your Weapon +<sprite name=\"power_1\">.",
     "subtype": "",
     "cost": 3,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 1,
+    "speed": 1,
+    "health": 3,
     "legendary": false,
     "patron": "Shadis",
     "faction": "shadis",
@@ -931,9 +923,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Beasts"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -959,13 +949,13 @@
   },
   {
     "name": "Darkroot Shiv",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon When you attack, the defender gains 2 Poison.",
     "subtype": "",
     "cost": 1,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 1,
+    "speed": 1,
+    "health": 2,
     "legendary": false,
     "patron": "Grenalia",
     "faction": "grenalia",
@@ -1055,9 +1045,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Mage"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -1287,7 +1275,8 @@
     "has_animation": true,
     "starter_decks": [
       "Starter Death",
-      "Starter Deploy"
+      "Starter Deploy",
+      "Starter Mage"
     ],
     "mentions": [],
     "token": false
@@ -1452,9 +1441,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Beasts"
-    ],
+    "starter_decks": [],
     "mentions": [
       "Giant Eagle"
     ],
@@ -1477,8 +1464,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Beasts",
-      "Starter Military"
+      "Starter Beasts"
     ],
     "mentions": [],
     "token": false
@@ -1521,6 +1507,8 @@
     "has_animation": true,
     "starter_decks": [
       "Starter Beasts",
+      "Starter Death",
+      "Starter Deploy",
       "Starter Mage"
     ],
     "mentions": [
@@ -1545,7 +1533,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Deploy"
+      "Starter Mage"
     ],
     "mentions": [],
     "token": false
@@ -1586,7 +1574,9 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Beasts"
+    ],
     "mentions": [],
     "token": false
   },
@@ -1707,7 +1697,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Deploy"
+      "Starter Death"
     ],
     "mentions": [],
     "token": false
@@ -1850,7 +1840,9 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Deploy"
+    ],
     "mentions": [],
     "token": false
   },
@@ -2037,6 +2029,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
+      "Starter Beasts",
       "Starter Mage"
     ],
     "mentions": [],
@@ -2161,7 +2154,6 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Death",
       "Starter Deploy"
     ],
     "mentions": [],
@@ -2431,7 +2423,11 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Beasts",
+      "Starter Mage",
+      "Starter Military"
+    ],
     "mentions": [],
     "token": false
   },
@@ -2797,7 +2793,6 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Beasts",
       "Starter Deploy"
     ],
     "mentions": [],
@@ -2902,20 +2897,20 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Beasts"
+      "Starter Death"
     ],
     "mentions": [],
     "token": false
   },
   {
     "name": "Iron Dagger",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon Offensive.  (Only grants its Power during your own turn.)",
     "subtype": "",
     "cost": 2,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 2,
+    "speed": 1,
+    "health": 5,
     "legendary": false,
     "patron": "Neutral",
     "faction": "neutral",
@@ -2923,7 +2918,10 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Death",
+      "Starter Mage"
+    ],
     "mentions": [],
     "token": false
   },
@@ -3147,9 +3145,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Deploy"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -3355,7 +3351,9 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Beasts"
+    ],
     "mentions": [],
     "token": false
   },
@@ -3744,7 +3742,9 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Beasts"
+    ],
     "mentions": [],
     "token": false
   },
@@ -4002,13 +4002,13 @@
   },
   {
     "name": "Parrying Buckler",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon Defensive.  (Only grants its Power during other players' turns.)",
     "subtype": "",
     "cost": 4,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 1,
+    "speed": 0,
+    "health": 8,
     "legendary": false,
     "patron": "Neutral",
     "faction": "neutral",
@@ -4203,8 +4203,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Death",
-      "Starter Deploy",
+      "Starter Mage",
       "Starter Military"
     ],
     "mentions": [],
@@ -4518,9 +4517,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Mage"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -4603,6 +4600,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
+      "Starter Beasts",
       "Starter Death",
       "Starter Military"
     ],
@@ -4771,9 +4769,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Military"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -5077,9 +5073,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Deploy"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -5099,9 +5093,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Beasts"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -5245,7 +5237,9 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Death"
+    ],
     "mentions": [
       "Zombie"
     ],
@@ -5287,9 +5281,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Mage"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "token": false
   },
@@ -5310,7 +5302,6 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Death",
       "Starter Deploy"
     ],
     "mentions": [],
@@ -5598,7 +5589,9 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Deploy"
+    ],
     "mentions": [],
     "token": false
   },
@@ -5822,19 +5815,21 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Deploy"
+    ],
     "mentions": [],
     "token": false
   },
   {
     "name": "Warlord's Mace",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon Offensive. When you attack and kill a minion, gain <sprite name=\"dominion_1\"> Dominion.",
     "subtype": "",
     "cost": 3,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 3,
+    "speed": 1,
+    "health": 3,
     "legendary": false,
     "patron": "Neutral",
     "faction": "neutral",
@@ -5842,7 +5837,11 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Beasts",
+      "Starter Deploy",
+      "Starter Military"
+    ],
     "mentions": [],
     "token": false
   },
@@ -5932,13 +5931,13 @@
   },
   {
     "name": "Yorefell, Blade of Lusheim",
-    "type": "Spell",
+    "type": "Weapon",
     "text": "Weapon Lifelink. Does not lose Durability when you attack.",
     "subtype": "",
     "cost": 8,
-    "attack": null,
-    "speed": null,
-    "health": null,
+    "attack": 7,
+    "speed": 2,
+    "health": 1,
     "legendary": false,
     "patron": "Lucia",
     "faction": "lucia",

@@ -904,7 +904,7 @@ def aggregate_deck_composition(games, card_info, cmd_faction):
 
                 if card_type == "Minion":
                     minion_count += count
-                elif card_type == "Spell":
+                elif card_type in ("Spell", "Weapon"):  # weapons count as spells, as before they had a type
                     spell_count += count
 
                 if card_faction == commander_faction:

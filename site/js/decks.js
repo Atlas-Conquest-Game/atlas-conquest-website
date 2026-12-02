@@ -221,8 +221,8 @@ function renderManaCurve(deck) {
     const cost = parseInt((cardInfoMap[c.name] || {}).cost) || 0;
     const idx = Math.min(cost, 7);
     const t = ((cardInfoMap[c.name] || {}).type || '').toLowerCase();
-    if (t === 'spell') spellBuckets[idx] += c.count;
-    else               minionBuckets[idx] += c.count;
+    if (t === 'spell' || t === 'weapon') spellBuckets[idx] += c.count;
+    else                                 minionBuckets[idx] += c.count;
   });
   const totals = minionBuckets.map((m, i) => m + spellBuckets[i]);
   const max = Math.max(...totals, 1);
@@ -302,7 +302,7 @@ function renderTypeBreakdown(deck) {
     const info = cardInfoMap[c.name] || {};
     const t = (info.type || '').toLowerCase();
     if (t === 'minion') minions += c.count;
-    else if (t === 'spell') spells += c.count;
+    else if (t === 'spell' || t === 'weapon') spells += c.count;
     const f = (info.faction || 'neutral').toLowerCase();
     byFaction[f] = (byFaction[f] || 0) + c.count;
   });

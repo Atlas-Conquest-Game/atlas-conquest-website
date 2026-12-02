@@ -647,17 +647,22 @@
       return;
     }
     const str = (v) => (v == null ? '' : String(v));
+    // The export strips formatting the game adds back on the card face: the newline after a
+    // weapon's "Weapon" header, and the italics of a reminder ("  (...)" after a lone keyword).
+    let text = str(card.text).replace(/ {2}\(([^()]*)\)/g, '  <i>($1)</i>');
+    if (card.kind === 'Weapon') text = text.replace(/^Weapon\s+/, 'Weapon\n');
     Object.assign(state, {
       type: card.kind === 'Commander' ? 'Commander' : card.kind,
       patron: card.patron || 'Neutral',
       name: card.name,
-      text: str(card.text),
+      text,
       subtype: card.subtype && card.subtype !== 'None' ? card.subtype : '',
       cost: str(card.cost),
       mentions: card.mentions || [],
       zoom: 1, panx: 0, pany: 0,
     });
     if (card.kind === 'Commander') Object.assign(state, { dominion: str(card.dominion), intellect: str(card.intellect), speed: str(card.speed), health: str(card.health) });
+    else if (card.kind === 'Weapon') Object.assign(state, { power: str(card.attack), speed: str(card.speed), durability: str(card.health) });
     else Object.assign(state, { power: str(card.attack), speed: str(card.speed), health: str(card.health) });
     els.status.textContent = `Loaded ${card.name}.`;
     syncForm();
