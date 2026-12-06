@@ -9,7 +9,7 @@ import json
 import pytest
 from helpers import make_raw_item
 
-from pipeline.cleaning import clean_game, parse_datetime, parse_players_json, normalize_commander
+from pipeline.cleaning import clean_game, parse_datetime, parse_players_json, normalize_commander, to_eastern
 
 
 # ─── A1: firstPlayer="0" rejected ────────────────────────────────
@@ -407,6 +407,21 @@ class TestParseDatetime:
         assert parse_datetime("2025-01-15T14:30:00") is None
 
 
+class TestToEastern:
+    def test_untagged_rows_are_utc(self):
+        assert to_eastern(parse_datetime("01/15/2026 12:00:00"), None) == parse_datetime("01/15/2026 07:00:00")
+
+    def test_summer_is_four_hours_behind(self):
+        assert to_eastern(parse_datetime("07/04/2026 12:00:00"), None) == parse_datetime("07/04/2026 08:00:00")
+
+    def test_tagged_rows_are_already_eastern(self):
+        dt = parse_datetime("12/06/2026 23:59:00")
+        assert to_eastern(dt, "America/New_York") == dt
+
+    def test_none(self):
+        assert to_eastern(None, None) is None
+
+
 class TestParsePlayersJson:
     def test_normal_json(self):
         data = {"numPlayers": 2, "players": []}
@@ -499,7 +514,14 @@ class TestDurationFromDatetimeEnded:
                              datetimeEnded="10/14/2026 06:20:12")
         result = clean_game(item)
         assert result["duration_minutes"] == 17.4
-        assert result["datetime"] == "2026-10-14T06:20:12"
+        assert result["datetime"] == "2026-10-14T02:20:12"  # an untagged row is UTC, shown in Eastern
+
+    def test_eastern_row_is_kept_as_is(self):
+        item = make_raw_item(datetimeStarted="12/07/2026 22:02:48", datetime="12/07/2026 22:02:48",
+                             datetimeEnded="12/07/2026 22:20:12", timeZone="America/New_York")
+        result = clean_game(item)
+        assert result["duration_minutes"] == 17.4
+        assert result["datetime"] == "2026-12-07T22:20:12"
 
     def test_old_row_still_uses_datetime(self):
         item = make_raw_item(datetimeStarted="01/15/2025 14:00:00", datetime="01/15/2025 14:20:00")

@@ -1,7 +1,8 @@
 """Data validation & transformation — the gatekeeper for raw DynamoDB items."""
 
 import json
-from datetime import datetime
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 from pipeline.constants import COMMANDER_RENAMES, CARD_RENAMES, MIN_TURNS
 
@@ -14,6 +15,17 @@ def parse_datetime(dt_str):
         return datetime.strptime(dt_str.strip(), "%m/%d/%Y %H:%M:%S")
     except ValueError:
         return None
+
+
+EASTERN = ZoneInfo("America/New_York")
+
+
+def to_eastern(dt, zone):
+    """Games times are US Eastern. Rows written before 2026-12-06 have no `timeZone`
+    attribute and hold UTC, so those are converted; newer rows are already Eastern."""
+    if dt is None or zone:
+        return dt
+    return dt.replace(tzinfo=timezone.utc).astimezone(EASTERN).replace(tzinfo=None)
 
 
 def parse_players_json(raw):
@@ -117,8 +129,9 @@ def clean_game(raw_item, skip_log=None):
     # Parse datetimes. Rows written since 2026-09-18 carry the end time in
     # `datetimeEnded` and the START time in `datetime` (the table's range key,
     # now set when the match begins); older rows have the end time in `datetime`.
-    dt_start = parse_datetime(raw_item.get("datetimeStarted", ""))
-    dt_end = parse_datetime(raw_item.get("datetimeEnded", "")) or parse_datetime(raw_item.get("datetime", ""))
+    zone = raw_item.get("timeZone")
+    dt_start = to_eastern(parse_datetime(raw_item.get("datetimeStarted", "")), zone)
+    dt_end = to_eastern(parse_datetime(raw_item.get("datetimeEnded", "")) or parse_datetime(raw_item.get("datetime", "")), zone)
 
     # Parse players
     players_data = parse_players_json(raw_item.get("players", ""))
