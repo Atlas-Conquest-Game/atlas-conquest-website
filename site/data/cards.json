@@ -57,9 +57,7 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Deploy"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "artwork": "action-surge",
     "token": false
@@ -1337,8 +1335,7 @@
     "has_animation": true,
     "starter_decks": [
       "Starter Death",
-      "Starter Deploy",
-      "Starter Mage"
+      "Starter Deploy"
     ],
     "mentions": [],
     "artwork": "dread-knight",
@@ -1535,7 +1532,8 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Beasts"
+      "Starter Beasts",
+      "Starter Military"
     ],
     "mentions": [],
     "artwork": "elf-ranger",
@@ -1593,7 +1591,7 @@
   {
     "name": "Elven Spellblade",
     "type": "Minion",
-    "text": "Arrival: Deal 3 damage to the enemy commander.",
+    "text": "Spellcaster. Arrival: Deal 3 damage to the enemy commander.",
     "subtype": "Elf",
     "cost": 5,
     "attack": 5,
@@ -1819,7 +1817,7 @@
     "patron": "Archaeon",
     "faction": "archaeon",
     "art": null,
-    "art_type": "COMMISSIONED_PLACEHOLDER",
+    "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
     "starter_decks": [],
@@ -2115,7 +2113,7 @@
     "type": "Minion",
     "text": "Flying.  (Can occupy non-traversable tiles.)",
     "subtype": "Beast",
-    "cost": 4,
+    "cost": 3,
     "attack": 3,
     "speed": 4,
     "health": 4,
@@ -2127,8 +2125,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Beasts",
-      "Starter Mage"
+      "Starter Beasts"
     ],
     "mentions": [],
     "artwork": "giant-eagle",
@@ -2420,7 +2417,7 @@
   {
     "name": "Goblin Shaman",
     "type": "Minion",
-    "text": "Spellcaster. [Arrival, Range 4]: Deal 1 damage to target character.",
+    "text": "Spellcaster. [Arrival]: Deal 1 damage to target character.",
     "subtype": "Goblin",
     "cost": 1,
     "attack": 2,
@@ -2841,8 +2838,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Deploy",
-      "Starter Military"
+      "Starter Deploy"
     ],
     "mentions": [],
     "artwork": "heavy-cavalry",
@@ -3339,7 +3335,9 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Mage"
+    ],
     "mentions": [],
     "artwork": "local-trader",
     "token": false
@@ -4096,7 +4094,7 @@
     "patron": "Neutral",
     "faction": "neutral",
     "art": "CardScreenshots/Owl-Familiar.png",
-    "art_type": "COMMISSIONED_PLACEHOLDER",
+    "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
@@ -4166,7 +4164,9 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Military"
+    ],
     "mentions": [],
     "artwork": "paladin-of-eos",
     "token": false
@@ -4406,8 +4406,7 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Mage",
-      "Starter Military"
+      "Starter Mage"
     ],
     "mentions": [],
     "artwork": "power-potion",
@@ -4824,6 +4823,7 @@
     "starter_decks": [
       "Starter Beasts",
       "Starter Death",
+      "Starter Mage",
       "Starter Military"
     ],
     "mentions": [],
@@ -5273,7 +5273,7 @@
     "patron": "Skaal",
     "faction": "skaal",
     "art": "CardScreenshots/Spoils-of-War.png",
-    "art_type": "COMMISSIONED_PLACEHOLDER",
+    "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
     "starter_decks": [],
@@ -5405,7 +5405,8 @@
     "human_art": true,
     "has_animation": true,
     "starter_decks": [
-      "Starter Death"
+      "Starter Death",
+      "Starter Deploy"
     ],
     "mentions": [],
     "artwork": "steel-lancer",
@@ -5557,9 +5558,7 @@
     "art_type": "COMMISSIONED_PLACEHOLDER",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [
-      "Starter Deploy"
-    ],
+    "starter_decks": [],
     "mentions": [],
     "artwork": "swiftfoot-goblin",
     "token": false
@@ -6054,7 +6053,9 @@
     "art_type": "ARTIST_COMMISSIONED",
     "human_art": true,
     "has_animation": true,
-    "starter_decks": [],
+    "starter_decks": [
+      "Starter Deploy"
+    ],
     "mentions": [],
     "artwork": "war-banner",
     "token": false
