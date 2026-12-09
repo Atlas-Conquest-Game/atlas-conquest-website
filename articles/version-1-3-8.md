@@ -4,6 +4,7 @@ slug: version-1-3-8
 author: "Atlas Conquest Team"
 date: 2026-12-07
 summary: "Rebuilt starter decks, clearer ability buttons, a camera that follows the action, new artwork and eleven new card animations."
+hero_image: hero.jpg
 tags: [patch-notes, updates]
 draft: false
 ---
