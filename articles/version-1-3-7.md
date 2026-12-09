@@ -4,6 +4,7 @@ slug: version-1-3-7
 author: "Atlas Conquest Team"
 date: 2026-11-29
 summary: "We're officially playtesting on Steam! This update brings a new main menu, a slew of new card animations, new artwork and UX improvements across the game."
+hero_image: hero.jpg
 tags: [patch-notes, updates]
 draft: false
 ---
