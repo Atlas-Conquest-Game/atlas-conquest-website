@@ -3,7 +3,7 @@ title: "Version 1.4.9 - Collections"
 slug: version-1-4-9
 author: "Atlas Conquest Team"
 date: 2026-12-13
-summary: "You now unlock the cards you play with: level up across the Atlas, pick new cards, shop the new Store, and see your Steam friends in game."
+summary: "You now unlock the cards you play with: level up across the Atlas, pick new cards along the way, and see your Steam friends in game."
 hero_image: hero.jpg
 tags: [patch-notes, updates]
 draft: false
