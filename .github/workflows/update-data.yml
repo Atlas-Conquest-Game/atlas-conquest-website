@@ -148,15 +148,29 @@ jobs:
         if: success()
         run: python scripts/daily_summary.py
 
+      # One message per finished Eastern day not posted yet (none when the last
+      # finished day was already posted), then the posted day is committed so a
+      # day is never reported twice or skipped.
       - name: Notify Discord on success
         if: success()
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
-          payload=$(python -c "import json; print(json.dumps({'content': open('scripts/daily_summary.txt').read()}))")
-          curl -H "Content-Type: application/json" \
-            -d "$payload" \
-            "$DISCORD_WEBHOOK"
+          python -c "import json; [print(json.dumps({'content': m})) for m in json.load(open('scripts/daily_summary.json'))]" |
+          while IFS= read -r payload; do
+            curl --fail -sS -H "Content-Type: application/json" -d "$payload" "$DISCORD_WEBHOOK"
+            sleep 1
+          done
+
+      - name: Record the last posted day
+        if: success()
+        run: |
+          git add scripts/daily_summary_state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: daily summary posted through $(python -c "import json; print(json.load(open('scripts/daily_summary_state.json'))['last_posted'])")"
+            git pull --rebase
+            git push
+          fi
 
       - name: Notify Discord on failure
         if: failure()

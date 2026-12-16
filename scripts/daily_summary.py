@@ -1,58 +1,58 @@
-"""Generate a daily summary of yesterday's games for Discord notifications."""
+"""Daily summaries of finished US Eastern days for the Discord notification.
+
+Game times are US Eastern (pipeline.cleaning), so a day is an Eastern day and is only
+reported once it has ended. GitHub runs the schedule hours late or skips it, so every
+finished day since the last one posted is reported, and the last posted day is kept in
+STATE_PATH (committed by the workflow after the post).
+"""
 
 import json
-import sys
-from collections import Counter
-from datetime import datetime, timedelta, timezone
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "site" / "data"
+SCRIPT_DIR = Path(__file__).resolve().parent
+DATA_DIR = SCRIPT_DIR.parent / "site" / "data"
+STATE_PATH = SCRIPT_DIR / "daily_summary_state.json"
+OUTPUT_PATH = SCRIPT_DIR / "daily_summary.json"
+EASTERN = ZoneInfo("America/New_York")
+MAX_CATCH_UP_DAYS = 7
 
 
-def get_yesterday_games():
-    """Load all games and filter to yesterday (UTC)."""
-    raw_path = DATA_DIR / "raw_games.json"
-    if not raw_path.exists():
-        return []
+def last_finished_day(now=None):
+    now = now or datetime.now(EASTERN)
+    return now.astimezone(EASTERN).date() - timedelta(days=1)
 
-    with open(raw_path) as f:
-        games = json.load(f)
 
-    yesterday = (datetime.now(timezone.utc) - timedelta(days=1)).date()
+def days_to_report(last_posted, now=None):
+    end = last_finished_day(now)
+    first = max(last_posted + timedelta(days=1), end - timedelta(days=MAX_CATCH_UP_DAYS - 1))
+    return [first + timedelta(days=i) for i in range((end - first).days + 1)]
 
-    result = []
+
+def games_by_day(games):
+    by_day = defaultdict(list)
     for game in games:
-        dt_str = game.get("datetime")
-        if not dt_str:
-            continue
         try:
-            dt = datetime.fromisoformat(dt_str)
-            if dt.date() == yesterday:
-                result.append(game)
-        except ValueError:
+            day = datetime.fromisoformat(game["datetime"]).date()
+        except (KeyError, TypeError, ValueError):
             continue
-    return result
+        by_day[day].append(game)
+    return by_day
 
 
-def build_summary(games):
-    """Build a summary dict from yesterday's games."""
-    yesterday = (datetime.now(timezone.utc) - timedelta(days=1)).date()
-
+def build_summary(day, games):
     if not games:
-        return {
-            "date": yesterday.isoformat(),
-            "total_games": 0,
-        }
+        return {"date": day.isoformat(), "total_games": 0}
 
     players = set()
     commander_picks = Counter()
     commander_wins = Counter()
     durations = []
-
     for game in games:
-        dur = game.get("duration_minutes")
-        if dur:
-            durations.append(dur)
+        if game.get("duration_minutes"):
+            durations.append(game["duration_minutes"])
         for p in game.get("players", []):
             players.add(p["name"])
             cmd = p.get("commander", "")
@@ -61,59 +61,55 @@ def build_summary(games):
                 if p.get("winner"):
                     commander_wins[cmd] += 1
 
-    most_popular = commander_picks.most_common(1)[0] if commander_picks else None
-    avg_duration = round(sum(durations) / len(durations), 1) if durations else None
-
-    # Top 3 commanders by pick count
-    top_commanders = []
-    for cmd, picks in commander_picks.most_common(3):
-        wins = commander_wins.get(cmd, 0)
-        wr = round((wins / picks) * 100) if picks > 0 else 0
-        top_commanders.append({"name": cmd, "picks": picks, "winrate": wr})
-
+    top_commanders = [
+        {"name": cmd, "picks": picks, "winrate": round(commander_wins.get(cmd, 0) / picks * 100)}
+        for cmd, picks in commander_picks.most_common(3)
+    ]
     return {
-        "date": yesterday.isoformat(),
+        "date": day.isoformat(),
         "total_games": len(games),
         "unique_players": len(players),
-        "avg_duration_min": avg_duration,
+        "avg_duration_min": round(sum(durations) / len(durations), 1) if durations else None,
         "top_commanders": top_commanders,
-        "most_popular": most_popular[0] if most_popular else None,
-        "most_popular_picks": most_popular[1] if most_popular else 0,
     }
 
 
 def format_discord_message(summary):
-    """Format the summary as a Discord embed-style message."""
     if summary["total_games"] == 0:
-        return f"**Daily Update** ({summary['date']})\nNo games recorded yesterday. Data refreshed."
+        return f"**Daily Update** ({summary['date']})\nNo games recorded. Data refreshed."
 
     lines = [
         f"**Daily Update** — {summary['date']}",
         "",
         f"**{summary['total_games']}** games played by **{summary['unique_players']}** unique players",
     ]
-
     if summary.get("avg_duration_min"):
         lines.append(f"Avg game length: **{summary['avg_duration_min']} min**")
-
     if summary.get("top_commanders"):
-        lines.append("")
-        lines.append("**Top Commanders**")
+        lines += ["", "**Top Commanders**"]
         for i, cmd in enumerate(summary["top_commanders"], 1):
             lines.append(f"{i}. {cmd['name']} — {cmd['picks']} picks ({cmd['winrate']}% WR)")
-
     return "\n".join(lines)
 
 
-def main():
-    games = get_yesterday_games()
-    summary = build_summary(games)
-    message = format_discord_message(summary)
+def load_games():
+    raw_path = DATA_DIR / "raw_games.json"
+    if not raw_path.exists():
+        return []
+    with open(raw_path) as f:
+        return json.load(f)
 
-    # Write to file for the workflow to read
-    output_path = Path(__file__).resolve().parent / "daily_summary.txt"
-    output_path.write_text(message)
-    print(message)
+
+def main():
+    state = json.loads(STATE_PATH.read_text())
+    days = days_to_report(date.fromisoformat(state["last_posted"]))
+    by_day = games_by_day(load_games())
+    messages = [format_discord_message(build_summary(day, by_day.get(day, []))) for day in days]
+
+    OUTPUT_PATH.write_text(json.dumps(messages))
+    if days:
+        STATE_PATH.write_text(json.dumps({"last_posted": days[-1].isoformat()}, indent=2) + "\n")
+    print("\n\n".join(messages) if messages else "No finished day to report yet.")
 
 
 if __name__ == "__main__":

@@ -29,7 +29,7 @@ botc/
 site/data/raw_games.json
 
 # Generated artifacts
-scripts/daily_summary.txt
+scripts/daily_summary.json
 
 # Google OAuth — these normally live in ~/.atlas-conquest/, outside the repo.
 # Listed here as a backstop in case a downloaded client secret lands in the
