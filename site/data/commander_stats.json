@@ -4,10 +4,10 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 1552,
-        "wins": 897,
-        "winrate": 0.578,
-        "pilots": 113
+        "matches": 1561,
+        "wins": 901,
+        "winrate": 0.5772,
+        "pilots": 114
       },
       {
         "name": "Lazim, Thief of Gods",
@@ -28,17 +28,17 @@
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 898,
-        "wins": 455,
-        "winrate": 0.5067,
+        "matches": 902,
+        "wins": 458,
+        "winrate": 0.5078,
         "pilots": 87
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 849,
-        "wins": 448,
-        "winrate": 0.5277,
+        "matches": 852,
+        "wins": 451,
+        "winrate": 0.5293,
         "pilots": 78
       },
       {
@@ -52,10 +52,18 @@
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 790,
+        "matches": 792,
         "wins": 465,
-        "winrate": 0.5886,
+        "winrate": 0.5871,
         "pilots": 52
+      },
+      {
+        "name": "Elyse of the Order",
+        "faction": "lucia",
+        "matches": 640,
+        "wins": 372,
+        "winrate": 0.5813,
+        "pilots": 59
       },
       {
         "name": "Executor Ginn",
@@ -66,20 +74,12 @@
         "pilots": 52
       },
       {
-        "name": "Elyse of the Order",
-        "faction": "lucia",
-        "matches": 638,
-        "wins": 372,
-        "winrate": 0.5831,
-        "pilots": 58
-      },
-      {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 600,
-        "wins": 245,
-        "winrate": 0.4083,
-        "pilots": 50
+        "matches": 603,
+        "wins": 246,
+        "winrate": 0.408,
+        "pilots": 51
       },
       {
         "name": "Milo Sunstone",
@@ -116,10 +116,10 @@
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 400,
-        "wins": 179,
-        "winrate": 0.4475,
-        "pilots": 20
+        "matches": 405,
+        "wins": 181,
+        "winrate": 0.4469,
+        "pilots": 21
       },
       {
         "name": "It That Weaves",
@@ -132,20 +132,20 @@
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 177,
-        "wins": 99,
-        "winrate": 0.5593,
-        "pilots": 17
+        "matches": 181,
+        "wins": 102,
+        "winrate": 0.5635,
+        "pilots": 18
       }
     ],
     "Dunes": [
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 1173,
-        "wins": 682,
-        "winrate": 0.5814,
-        "pilots": 96
+        "matches": 1176,
+        "wins": 683,
+        "winrate": 0.5808,
+        "pilots": 97
       },
       {
         "name": "Lazim, Thief of Gods",
@@ -166,17 +166,17 @@
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 632,
-        "wins": 332,
-        "winrate": 0.5253,
+        "matches": 633,
+        "wins": 333,
+        "winrate": 0.5261,
         "pilots": 77
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 589,
-        "wins": 311,
-        "winrate": 0.528,
+        "matches": 590,
+        "wins": 312,
+        "winrate": 0.5288,
         "pilots": 64
       },
       {
@@ -262,18 +262,18 @@
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 162,
-        "wins": 72,
-        "winrate": 0.4444,
+        "matches": 164,
+        "wins": 73,
+        "winrate": 0.4451,
         "pilots": 19
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 86,
+        "matches": 87,
         "wins": 51,
-        "winrate": 0.593,
-        "pilots": 13
+        "winrate": 0.5862,
+        "pilots": 14
       }
     ],
     "Snowmelt": [
@@ -288,41 +288,41 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 193,
-        "wins": 111,
-        "winrate": 0.5751,
-        "pilots": 43
+        "matches": 195,
+        "wins": 112,
+        "winrate": 0.5744,
+        "pilots": 44
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 176,
+        "matches": 177,
         "wins": 110,
-        "winrate": 0.625,
+        "winrate": 0.6215,
         "pilots": 25
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 139,
+        "matches": 140,
         "wins": 83,
-        "winrate": 0.5971,
-        "pilots": 21
+        "winrate": 0.5929,
+        "pilots": 22
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 137,
-        "wins": 59,
-        "winrate": 0.4307,
+        "matches": 138,
+        "wins": 60,
+        "winrate": 0.4348,
         "pilots": 32
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 129,
-        "wins": 66,
-        "winrate": 0.5116,
+        "matches": 130,
+        "wins": 67,
+        "winrate": 0.5154,
         "pilots": 28
       },
       {
@@ -350,20 +350,20 @@
         "pilots": 23
       },
       {
+        "name": "Newhaven Township",
+        "faction": "neutral",
+        "matches": 95,
+        "wins": 36,
+        "winrate": 0.3789,
+        "pilots": 22
+      },
+      {
         "name": "Executor Ginn",
         "faction": "lucia",
         "matches": 94,
         "wins": 40,
         "winrate": 0.4255,
         "pilots": 17
-      },
-      {
-        "name": "Newhaven Township",
-        "faction": "neutral",
-        "matches": 94,
-        "wins": 36,
-        "winrate": 0.383,
-        "pilots": 21
       },
       {
         "name": "Milo Sunstone",
@@ -400,9 +400,9 @@
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 53,
-        "wins": 28,
-        "winrate": 0.5283,
+        "matches": 54,
+        "wins": 29,
+        "winrate": 0.537,
         "pilots": 11
       },
       {
@@ -426,50 +426,50 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 186,
-        "wins": 104,
-        "winrate": 0.5591,
-        "pilots": 36
+        "matches": 190,
+        "wins": 106,
+        "winrate": 0.5579,
+        "pilots": 37
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 167,
+        "matches": 168,
         "wins": 100,
-        "winrate": 0.5988,
+        "winrate": 0.5952,
         "pilots": 24
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 131,
-        "wins": 71,
-        "winrate": 0.542,
-        "pilots": 28
+        "matches": 132,
+        "wins": 72,
+        "winrate": 0.5455,
+        "pilots": 29
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 129,
-        "wins": 64,
-        "winrate": 0.4961,
+        "matches": 131,
+        "wins": 65,
+        "winrate": 0.4962,
         "pilots": 33
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 126,
+        "matches": 127,
         "wins": 69,
-        "winrate": 0.5476,
-        "pilots": 27
+        "winrate": 0.5433,
+        "pilots": 28
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 123,
-        "wins": 63,
-        "winrate": 0.5122,
-        "pilots": 15
+        "matches": 126,
+        "wins": 64,
+        "winrate": 0.5079,
+        "pilots": 16
       },
       {
         "name": "Kai, Longcount Shaman",
@@ -490,10 +490,10 @@
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 112,
-        "wins": 46,
-        "winrate": 0.4107,
-        "pilots": 19
+        "matches": 114,
+        "wins": 47,
+        "winrate": 0.4123,
+        "pilots": 20
       },
       {
         "name": "Executor Ginn",
@@ -536,20 +536,20 @@
         "pilots": 18
       },
       {
+        "name": "Yarrow, Blood Banker",
+        "faction": "shadis",
+        "matches": 40,
+        "wins": 22,
+        "winrate": 0.55,
+        "pilots": 11
+      },
+      {
         "name": "Elber, Jungle Emissary",
         "faction": "grenalia",
         "matches": 38,
         "wins": 20,
         "winrate": 0.5263,
         "pilots": 17
-      },
-      {
-        "name": "Yarrow, Blood Banker",
-        "faction": "shadis",
-        "matches": 38,
-        "wins": 20,
-        "winrate": 0.5263,
-        "pilots": 11
       }
     ]
   },
@@ -558,90 +558,90 @@
       {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 951,
+        "matches": 948,
         "wins": 381,
-        "winrate": 0.4006,
+        "winrate": 0.4019,
         "pilots": 47
       },
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 711,
-        "wins": 403,
-        "winrate": 0.5668,
-        "pilots": 73
+        "matches": 719,
+        "wins": 406,
+        "winrate": 0.5647,
+        "pilots": 74
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 539,
+        "matches": 540,
         "wins": 323,
-        "winrate": 0.5993,
+        "winrate": 0.5981,
         "pilots": 39
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 498,
-        "wins": 234,
-        "winrate": 0.4699,
+        "matches": 496,
+        "wins": 231,
+        "winrate": 0.4657,
         "pilots": 57
-      },
-      {
-        "name": "Soultaker Viessa",
-        "faction": "shadis",
-        "matches": 461,
-        "wins": 241,
-        "winrate": 0.5228,
-        "pilots": 50
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 461,
+        "matches": 463,
         "wins": 265,
-        "winrate": 0.5748,
-        "pilots": 41
+        "winrate": 0.5724,
+        "pilots": 42
+      },
+      {
+        "name": "Soultaker Viessa",
+        "faction": "shadis",
+        "matches": 462,
+        "wins": 242,
+        "winrate": 0.5238,
+        "pilots": 50
       },
       {
         "name": "Kai, Longcount Shaman",
         "faction": "skaal",
-        "matches": 425,
+        "matches": 424,
         "wins": 212,
-        "winrate": 0.4988,
+        "winrate": 0.5,
         "pilots": 46
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 400,
-        "wins": 179,
-        "winrate": 0.4475,
-        "pilots": 20
+        "matches": 405,
+        "wins": 181,
+        "winrate": 0.4469,
+        "pilots": 21
       },
       {
         "name": "Captain Greenbeard",
         "faction": "skaal",
-        "matches": 368,
+        "matches": 367,
         "wins": 178,
-        "winrate": 0.4837,
+        "winrate": 0.485,
         "pilots": 49
-      },
-      {
-        "name": "Executor Ginn",
-        "faction": "lucia",
-        "matches": 339,
-        "wins": 151,
-        "winrate": 0.4454,
-        "pilots": 37
       },
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 339,
-        "wins": 152,
-        "winrate": 0.4484,
-        "pilots": 31
+        "matches": 341,
+        "wins": 153,
+        "winrate": 0.4487,
+        "pilots": 32
+      },
+      {
+        "name": "Executor Ginn",
+        "faction": "lucia",
+        "matches": 337,
+        "wins": 150,
+        "winrate": 0.4451,
+        "pilots": 37
       },
       {
         "name": "Milo Sunstone",
@@ -654,34 +654,34 @@
       {
         "name": "It That Weaves",
         "faction": "archaeon",
-        "matches": 300,
+        "matches": 294,
         "wins": 162,
-        "winrate": 0.54,
+        "winrate": 0.551,
         "pilots": 25
       },
       {
         "name": "Fael Spiritwalker",
         "faction": "shadis",
-        "matches": 231,
-        "wins": 129,
-        "winrate": 0.5584,
-        "pilots": 36
+        "matches": 226,
+        "wins": 125,
+        "winrate": 0.5531,
+        "pilots": 35
       },
       {
         "name": "Elber, Jungle Emissary",
         "faction": "grenalia",
-        "matches": 188,
-        "wins": 91,
-        "winrate": 0.484,
+        "matches": 187,
+        "wins": 90,
+        "winrate": 0.4813,
         "pilots": 31
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 177,
-        "wins": 99,
-        "winrate": 0.5593,
-        "pilots": 17
+        "matches": 181,
+        "wins": 102,
+        "winrate": 0.5635,
+        "pilots": 18
       },
       {
         "name": "Lubela, Tender of the Wilds",
@@ -696,33 +696,33 @@
       {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 429,
+        "matches": 426,
         "wins": 168,
-        "winrate": 0.3916,
+        "winrate": 0.3944,
         "pilots": 42
       },
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 332,
+        "matches": 334,
         "wins": 188,
-        "winrate": 0.5663,
-        "pilots": 55
+        "winrate": 0.5629,
+        "pilots": 56
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 232,
-        "wins": 111,
-        "winrate": 0.4784,
+        "matches": 227,
+        "wins": 106,
+        "winrate": 0.467,
         "pilots": 46
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 201,
-        "wins": 104,
-        "winrate": 0.5174,
+        "matches": 200,
+        "wins": 103,
+        "winrate": 0.515,
         "pilots": 34
       },
       {
@@ -736,58 +736,58 @@
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 196,
+        "matches": 195,
         "wins": 113,
-        "winrate": 0.5765,
+        "winrate": 0.5795,
         "pilots": 33
       },
       {
         "name": "Kai, Longcount Shaman",
         "faction": "skaal",
-        "matches": 189,
+        "matches": 188,
         "wins": 89,
-        "winrate": 0.4709,
-        "pilots": 39
+        "winrate": 0.4734,
+        "pilots": 38
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 162,
-        "wins": 72,
-        "winrate": 0.4444,
+        "matches": 164,
+        "wins": 73,
+        "winrate": 0.4451,
         "pilots": 19
       },
       {
         "name": "Captain Greenbeard",
         "faction": "skaal",
-        "matches": 155,
+        "matches": 154,
         "wins": 75,
-        "winrate": 0.4839,
+        "winrate": 0.487,
         "pilots": 40
       },
       {
         "name": "Executor Ginn",
         "faction": "lucia",
-        "matches": 153,
-        "wins": 61,
-        "winrate": 0.3987,
+        "matches": 151,
+        "wins": 60,
+        "winrate": 0.3974,
         "pilots": 33
-      },
-      {
-        "name": "It That Weaves",
-        "faction": "archaeon",
-        "matches": 138,
-        "wins": 77,
-        "winrate": 0.558,
-        "pilots": 21
       },
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 133,
+        "matches": 132,
         "wins": 70,
-        "winrate": 0.5263,
-        "pilots": 22
+        "winrate": 0.5303,
+        "pilots": 21
+      },
+      {
+        "name": "It That Weaves",
+        "faction": "archaeon",
+        "matches": 132,
+        "wins": 77,
+        "winrate": 0.5833,
+        "pilots": 21
       },
       {
         "name": "Milo Sunstone",
@@ -800,26 +800,26 @@
       {
         "name": "Fael Spiritwalker",
         "faction": "shadis",
-        "matches": 113,
-        "wins": 65,
-        "winrate": 0.5752,
-        "pilots": 29
+        "matches": 108,
+        "wins": 61,
+        "winrate": 0.5648,
+        "pilots": 28
       },
       {
         "name": "Elber, Jungle Emissary",
         "faction": "grenalia",
-        "matches": 92,
-        "wins": 46,
-        "winrate": 0.5,
+        "matches": 91,
+        "wins": 45,
+        "winrate": 0.4945,
         "pilots": 28
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 86,
+        "matches": 87,
         "wins": 51,
-        "winrate": 0.593,
-        "pilots": 13
+        "winrate": 0.5862,
+        "pilots": 14
       },
       {
         "name": "Lubela, Tender of the Wilds",
@@ -842,41 +842,41 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 193,
-        "wins": 111,
-        "winrate": 0.5751,
-        "pilots": 43
+        "matches": 195,
+        "wins": 112,
+        "winrate": 0.5744,
+        "pilots": 44
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 176,
+        "matches": 177,
         "wins": 110,
-        "winrate": 0.625,
+        "winrate": 0.6215,
         "pilots": 25
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 139,
+        "matches": 140,
         "wins": 83,
-        "winrate": 0.5971,
-        "pilots": 21
+        "winrate": 0.5929,
+        "pilots": 22
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 137,
-        "wins": 59,
-        "winrate": 0.4307,
+        "matches": 138,
+        "wins": 60,
+        "winrate": 0.4348,
         "pilots": 32
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 129,
-        "wins": 66,
-        "winrate": 0.5116,
+        "matches": 130,
+        "wins": 67,
+        "winrate": 0.5154,
         "pilots": 28
       },
       {
@@ -904,20 +904,20 @@
         "pilots": 23
       },
       {
+        "name": "Newhaven Township",
+        "faction": "neutral",
+        "matches": 95,
+        "wins": 36,
+        "winrate": 0.3789,
+        "pilots": 22
+      },
+      {
         "name": "Executor Ginn",
         "faction": "lucia",
         "matches": 94,
         "wins": 40,
         "winrate": 0.4255,
         "pilots": 17
-      },
-      {
-        "name": "Newhaven Township",
-        "faction": "neutral",
-        "matches": 94,
-        "wins": 36,
-        "winrate": 0.383,
-        "pilots": 21
       },
       {
         "name": "Milo Sunstone",
@@ -954,9 +954,9 @@
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 53,
-        "wins": 28,
-        "winrate": 0.5283,
+        "matches": 54,
+        "wins": 29,
+        "winrate": 0.537,
         "pilots": 11
       },
       {
@@ -980,50 +980,50 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 186,
-        "wins": 104,
-        "winrate": 0.5591,
-        "pilots": 36
+        "matches": 190,
+        "wins": 106,
+        "winrate": 0.5579,
+        "pilots": 37
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 167,
+        "matches": 168,
         "wins": 100,
-        "winrate": 0.5988,
+        "winrate": 0.5952,
         "pilots": 24
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 131,
-        "wins": 71,
-        "winrate": 0.542,
-        "pilots": 28
+        "matches": 132,
+        "wins": 72,
+        "winrate": 0.5455,
+        "pilots": 29
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 129,
-        "wins": 64,
-        "winrate": 0.4961,
+        "matches": 131,
+        "wins": 65,
+        "winrate": 0.4962,
         "pilots": 33
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 126,
+        "matches": 127,
         "wins": 69,
-        "winrate": 0.5476,
-        "pilots": 27
+        "winrate": 0.5433,
+        "pilots": 28
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 123,
-        "wins": 63,
-        "winrate": 0.5122,
-        "pilots": 15
+        "matches": 126,
+        "wins": 64,
+        "winrate": 0.5079,
+        "pilots": 16
       },
       {
         "name": "Kai, Longcount Shaman",
@@ -1044,10 +1044,10 @@
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 112,
-        "wins": 46,
-        "winrate": 0.4107,
-        "pilots": 19
+        "matches": 114,
+        "wins": 47,
+        "winrate": 0.4123,
+        "pilots": 20
       },
       {
         "name": "Executor Ginn",
@@ -1090,20 +1090,20 @@
         "pilots": 18
       },
       {
+        "name": "Yarrow, Blood Banker",
+        "faction": "shadis",
+        "matches": 40,
+        "wins": 22,
+        "winrate": 0.55,
+        "pilots": 11
+      },
+      {
         "name": "Elber, Jungle Emissary",
         "faction": "grenalia",
         "matches": 38,
         "wins": 20,
         "winrate": 0.5263,
         "pilots": 17
-      },
-      {
-        "name": "Yarrow, Blood Banker",
-        "faction": "shadis",
-        "matches": 38,
-        "wins": 20,
-        "winrate": 0.5263,
-        "pilots": 11
       }
     ]
   },
@@ -1112,58 +1112,66 @@
       {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 419,
-        "wins": 175,
-        "winrate": 0.4177,
+        "matches": 411,
+        "wins": 173,
+        "winrate": 0.4209,
         "pilots": 20
       },
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 345,
-        "wins": 178,
-        "winrate": 0.5159,
-        "pilots": 40
+        "matches": 354,
+        "wins": 182,
+        "winrate": 0.5141,
+        "pilots": 41
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 310,
-        "wins": 182,
-        "winrate": 0.5871,
+        "matches": 305,
+        "wins": 179,
+        "winrate": 0.5869,
         "pilots": 25
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 255,
-        "wins": 124,
-        "winrate": 0.4863,
-        "pilots": 33
-      },
-      {
-        "name": "Captain Greenbeard",
-        "faction": "skaal",
-        "matches": 241,
-        "wins": 124,
-        "winrate": 0.5145,
-        "pilots": 31
+        "matches": 257,
+        "wins": 127,
+        "winrate": 0.4942,
+        "pilots": 32
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 241,
-        "wins": 112,
-        "winrate": 0.4647,
+        "matches": 245,
+        "wins": 115,
+        "winrate": 0.4694,
         "pilots": 28
+      },
+      {
+        "name": "Captain Greenbeard",
+        "faction": "skaal",
+        "matches": 240,
+        "wins": 123,
+        "winrate": 0.5125,
+        "pilots": 31
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 212,
-        "wins": 118,
-        "winrate": 0.5566,
-        "pilots": 27
+        "matches": 207,
+        "wins": 112,
+        "winrate": 0.5411,
+        "pilots": 28
+      },
+      {
+        "name": "Yarrow, Blood Banker",
+        "faction": "shadis",
+        "matches": 181,
+        "wins": 102,
+        "winrate": 0.5635,
+        "pilots": 18
       },
       {
         "name": "Kai, Longcount Shaman",
@@ -1174,12 +1182,12 @@
         "pilots": 21
       },
       {
-        "name": "Yarrow, Blood Banker",
-        "faction": "shadis",
-        "matches": 177,
-        "wins": 99,
-        "winrate": 0.5593,
-        "pilots": 17
+        "name": "Rosirix the Witch",
+        "faction": "archaeon",
+        "matches": 175,
+        "wins": 72,
+        "winrate": 0.4114,
+        "pilots": 13
       },
       {
         "name": "It That Weaves",
@@ -1190,20 +1198,12 @@
         "pilots": 15
       },
       {
-        "name": "Rosirix the Witch",
-        "faction": "archaeon",
-        "matches": 170,
-        "wins": 70,
-        "winrate": 0.4118,
-        "pilots": 12
-      },
-      {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 156,
-        "wins": 67,
-        "winrate": 0.4295,
-        "pilots": 13
+        "matches": 159,
+        "wins": 68,
+        "winrate": 0.4277,
+        "pilots": 14
       },
       {
         "name": "Milo Sunstone",
@@ -1216,9 +1216,9 @@
       {
         "name": "Executor Ginn",
         "faction": "lucia",
-        "matches": 130,
-        "wins": 63,
-        "winrate": 0.4846,
+        "matches": 124,
+        "wins": 60,
+        "winrate": 0.4839,
         "pilots": 18
       },
       {
@@ -1250,73 +1250,73 @@
       {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 182,
-        "wins": 73,
-        "winrate": 0.4011,
+        "matches": 180,
+        "wins": 72,
+        "winrate": 0.4,
         "pilots": 17
       },
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 134,
-        "wins": 68,
-        "winrate": 0.5075,
-        "pilots": 26
+        "matches": 137,
+        "wins": 69,
+        "winrate": 0.5036,
+        "pilots": 27
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 109,
-        "wins": 50,
-        "winrate": 0.4587,
-        "pilots": 21
+        "matches": 110,
+        "wins": 51,
+        "winrate": 0.4636,
+        "pilots": 22
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 102,
-        "wins": 61,
-        "winrate": 0.598,
+        "matches": 99,
+        "wins": 59,
+        "winrate": 0.596,
         "pilots": 18
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 93,
-        "wins": 42,
-        "winrate": 0.4516,
+        "matches": 94,
+        "wins": 43,
+        "winrate": 0.4574,
         "pilots": 24
-      },
-      {
-        "name": "Elyse of the Order",
-        "faction": "lucia",
-        "matches": 89,
-        "wins": 49,
-        "winrate": 0.5506,
-        "pilots": 21
       },
       {
         "name": "Captain Greenbeard",
         "faction": "skaal",
-        "matches": 89,
-        "wins": 47,
-        "winrate": 0.5281,
+        "matches": 88,
+        "wins": 46,
+        "winrate": 0.5227,
         "pilots": 22
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 86,
+        "matches": 87,
         "wins": 51,
-        "winrate": 0.593,
-        "pilots": 13
+        "winrate": 0.5862,
+        "pilots": 14
+      },
+      {
+        "name": "Elyse of the Order",
+        "faction": "lucia",
+        "matches": 86,
+        "wins": 47,
+        "winrate": 0.5465,
+        "pilots": 21
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 78,
-        "wins": 34,
-        "winrate": 0.4359,
+        "matches": 80,
+        "wins": 35,
+        "winrate": 0.4375,
         "pilots": 11
       },
       {
@@ -1362,9 +1362,9 @@
       {
         "name": "Executor Ginn",
         "faction": "lucia",
-        "matches": 51,
+        "matches": 48,
         "wins": 21,
-        "winrate": 0.4118,
+        "winrate": 0.4375,
         "pilots": 15
       },
       {
@@ -1386,28 +1386,28 @@
     ],
     "Snowmelt": [
       {
+        "name": "Jagris, the Huntsman",
+        "faction": "grenalia",
+        "matches": 108,
+        "wins": 55,
+        "winrate": 0.5093,
+        "pilots": 25
+      },
+      {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 110,
+        "matches": 107,
         "wins": 50,
-        "winrate": 0.4545,
-        "pilots": 14
+        "winrate": 0.4673,
+        "pilots": 13
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 107,
-        "wins": 67,
-        "winrate": 0.6262,
-        "pilots": 17
-      },
-      {
-        "name": "Jagris, the Huntsman",
-        "faction": "grenalia",
         "matches": 106,
-        "wins": 54,
-        "winrate": 0.5094,
-        "pilots": 24
+        "wins": 66,
+        "winrate": 0.6226,
+        "pilots": 17
       },
       {
         "name": "Captain Greenbeard",
@@ -1420,33 +1420,33 @@
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 72,
-        "wins": 30,
-        "winrate": 0.4167,
+        "matches": 73,
+        "wins": 31,
+        "winrate": 0.4247,
         "pilots": 18
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
         "matches": 71,
-        "wins": 30,
-        "winrate": 0.4225,
-        "pilots": 19
+        "wins": 31,
+        "winrate": 0.4366,
+        "pilots": 18
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 68,
-        "wins": 41,
-        "winrate": 0.6029,
-        "pilots": 16
+        "matches": 67,
+        "wins": 39,
+        "winrate": 0.5821,
+        "pilots": 17
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 53,
-        "wins": 28,
-        "winrate": 0.5283,
+        "matches": 54,
+        "wins": 29,
+        "winrate": 0.537,
         "pilots": 11
       },
       {
@@ -1460,10 +1460,10 @@
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 45,
+        "matches": 46,
         "wins": 18,
-        "winrate": 0.4,
-        "pilots": 11
+        "winrate": 0.3913,
+        "pilots": 12
       },
       {
         "name": "Milo Sunstone",
@@ -1500,9 +1500,9 @@
       {
         "name": "Executor Ginn",
         "faction": "lucia",
-        "matches": 37,
-        "wins": 19,
-        "winrate": 0.5135,
+        "matches": 35,
+        "wins": 17,
+        "winrate": 0.4857,
         "pilots": 14
       },
       {
@@ -1526,34 +1526,34 @@
       {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 127,
-        "wins": 52,
-        "winrate": 0.4094,
+        "matches": 124,
+        "wins": 51,
+        "winrate": 0.4113,
         "pilots": 17
       },
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 105,
-        "wins": 56,
-        "winrate": 0.5333,
-        "pilots": 23
+        "matches": 109,
+        "wins": 58,
+        "winrate": 0.5321,
+        "pilots": 24
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 101,
+        "matches": 100,
         "wins": 54,
-        "winrate": 0.5347,
+        "winrate": 0.54,
         "pilots": 18
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 91,
-        "wins": 52,
-        "winrate": 0.5714,
-        "pilots": 23
+        "matches": 92,
+        "wins": 53,
+        "winrate": 0.5761,
+        "pilots": 24
       },
       {
         "name": "Captain Greenbeard",
@@ -1574,9 +1574,9 @@
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 60,
-        "wins": 32,
-        "winrate": 0.5333,
+        "matches": 62,
+        "wins": 33,
+        "winrate": 0.5323,
         "pilots": 18
       },
       {
@@ -1590,26 +1590,26 @@
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 55,
-        "wins": 28,
-        "winrate": 0.5091,
-        "pilots": 19
+        "matches": 54,
+        "wins": 26,
+        "winrate": 0.4815,
+        "pilots": 20
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 49,
-        "wins": 24,
-        "winrate": 0.4898,
-        "pilots": 8
+        "matches": 52,
+        "wins": 25,
+        "winrate": 0.4808,
+        "pilots": 9
       },
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 47,
-        "wins": 14,
-        "winrate": 0.2979,
-        "pilots": 8
+        "matches": 49,
+        "wins": 15,
+        "winrate": 0.3061,
+        "pilots": 9
       },
       {
         "name": "Milo Sunstone",
@@ -1622,17 +1622,17 @@
       {
         "name": "Executor Ginn",
         "faction": "lucia",
-        "matches": 42,
-        "wins": 23,
-        "winrate": 0.5476,
+        "matches": 41,
+        "wins": 22,
+        "winrate": 0.5366,
         "pilots": 12
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 38,
-        "wins": 20,
-        "winrate": 0.5263,
+        "matches": 40,
+        "wins": 22,
+        "winrate": 0.55,
         "pilots": 11
       },
       {
@@ -1666,58 +1666,66 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 254,
-        "wins": 134,
-        "winrate": 0.5276,
-        "pilots": 31
-      },
-      {
-        "name": "Lazim, Thief of Gods",
-        "faction": "neutral",
-        "matches": 180,
-        "wins": 80,
-        "winrate": 0.4444,
-        "pilots": 10
+        "matches": 261,
+        "wins": 138,
+        "winrate": 0.5287,
+        "pilots": 32
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 177,
-        "wins": 99,
-        "winrate": 0.5593,
-        "pilots": 17
+        "matches": 181,
+        "wins": 102,
+        "winrate": 0.5635,
+        "pilots": 18
+      },
+      {
+        "name": "Lazim, Thief of Gods",
+        "faction": "neutral",
+        "matches": 167,
+        "wins": 73,
+        "winrate": 0.4371,
+        "pilots": 10
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 152,
-        "wins": 71,
-        "winrate": 0.4671,
+        "matches": 144,
+        "wins": 68,
+        "winrate": 0.4722,
         "pilots": 24
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 139,
-        "wins": 73,
-        "winrate": 0.5252,
+        "matches": 138,
+        "wins": 74,
+        "winrate": 0.5362,
         "pilots": 25
       },
       {
         "name": "Captain Greenbeard",
         "faction": "skaal",
-        "matches": 137,
-        "wins": 60,
-        "winrate": 0.438,
+        "matches": 132,
+        "wins": 57,
+        "winrate": 0.4318,
         "pilots": 27
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 124,
-        "wins": 76,
-        "winrate": 0.6129,
+        "matches": 125,
+        "wins": 75,
+        "winrate": 0.6,
         "pilots": 13
+      },
+      {
+        "name": "Newhaven Township",
+        "faction": "neutral",
+        "matches": 98,
+        "wins": 43,
+        "winrate": 0.4388,
+        "pilots": 11
       },
       {
         "name": "Elber, Jungle Emissary",
@@ -1730,58 +1738,42 @@
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 96,
-        "wins": 38,
-        "winrate": 0.3958,
-        "pilots": 8
-      },
-      {
-        "name": "Newhaven Township",
-        "faction": "neutral",
-        "matches": 95,
-        "wins": 42,
-        "winrate": 0.4421,
-        "pilots": 10
+        "matches": 94,
+        "wins": 39,
+        "winrate": 0.4149,
+        "pilots": 9
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
         "matches": 94,
-        "wins": 53,
-        "winrate": 0.5638,
-        "pilots": 18
+        "wins": 52,
+        "winrate": 0.5532,
+        "pilots": 19
       },
       {
         "name": "Kai, Longcount Shaman",
         "faction": "skaal",
-        "matches": 92,
-        "wins": 44,
-        "winrate": 0.4783,
+        "matches": 91,
+        "wins": 43,
+        "winrate": 0.4725,
         "pilots": 19
       },
       {
         "name": "Milo Sunstone",
         "faction": "lucia",
-        "matches": 89,
-        "wins": 39,
-        "winrate": 0.4382,
+        "matches": 85,
+        "wins": 37,
+        "winrate": 0.4353,
         "pilots": 24
       },
       {
         "name": "It That Weaves",
         "faction": "archaeon",
-        "matches": 80,
-        "wins": 43,
-        "winrate": 0.5375,
+        "matches": 76,
+        "wins": 40,
+        "winrate": 0.5263,
         "pilots": 11
-      },
-      {
-        "name": "Fael Spiritwalker",
-        "faction": "shadis",
-        "matches": 48,
-        "wins": 22,
-        "winrate": 0.4583,
-        "pilots": 13
       },
       {
         "name": "Executor Ginn",
@@ -1790,6 +1782,14 @@
         "wins": 20,
         "winrate": 0.4255,
         "pilots": 14
+      },
+      {
+        "name": "Fael Spiritwalker",
+        "faction": "shadis",
+        "matches": 41,
+        "wins": 18,
+        "winrate": 0.439,
+        "pilots": 13
       },
       {
         "name": "Lubela, Tender of the Wilds",
@@ -1804,57 +1804,57 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 109,
-        "wins": 58,
-        "winrate": 0.5321,
-        "pilots": 24
+        "matches": 112,
+        "wins": 59,
+        "winrate": 0.5268,
+        "pilots": 25
       },
       {
         "name": "Lazim, Thief of Gods",
         "faction": "neutral",
-        "matches": 95,
-        "wins": 38,
-        "winrate": 0.4,
+        "matches": 91,
+        "wins": 37,
+        "winrate": 0.4066,
         "pilots": 9
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 86,
+        "matches": 87,
         "wins": 51,
-        "winrate": 0.593,
-        "pilots": 13
+        "winrate": 0.5862,
+        "pilots": 14
       },
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 70,
-        "wins": 34,
-        "winrate": 0.4857,
+        "matches": 67,
+        "wins": 33,
+        "winrate": 0.4925,
         "pilots": 18
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 57,
-        "wins": 28,
-        "winrate": 0.4912,
+        "matches": 56,
+        "wins": 27,
+        "winrate": 0.4821,
         "pilots": 18
       },
       {
         "name": "Captain Greenbeard",
         "faction": "skaal",
-        "matches": 56,
-        "wins": 26,
-        "winrate": 0.4643,
-        "pilots": 20
+        "matches": 51,
+        "wins": 23,
+        "winrate": 0.451,
+        "pilots": 19
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 52,
-        "wins": 19,
-        "winrate": 0.3654,
+        "matches": 50,
+        "wins": 20,
+        "winrate": 0.4,
         "pilots": 8
       },
       {
@@ -1876,17 +1876,17 @@
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 43,
-        "wins": 28,
-        "winrate": 0.6512,
+        "matches": 42,
+        "wins": 27,
+        "winrate": 0.6429,
         "pilots": 10
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 42,
-        "wins": 22,
-        "winrate": 0.5238,
+        "matches": 41,
+        "wins": 21,
+        "winrate": 0.5122,
         "pilots": 14
       },
       {
@@ -1908,9 +1908,9 @@
       {
         "name": "It That Weaves",
         "faction": "archaeon",
-        "matches": 30,
-        "wins": 16,
-        "winrate": 0.5333,
+        "matches": 28,
+        "wins": 15,
+        "winrate": 0.5357,
         "pilots": 7
       },
       {
@@ -1924,9 +1924,9 @@
       {
         "name": "Fael Spiritwalker",
         "faction": "shadis",
-        "matches": 22,
-        "wins": 11,
-        "winrate": 0.5,
+        "matches": 19,
+        "wins": 9,
+        "winrate": 0.4737,
         "pilots": 7
       },
       {
@@ -1942,18 +1942,26 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 71,
-        "wins": 36,
-        "winrate": 0.507,
-        "pilots": 17
+        "matches": 73,
+        "wins": 37,
+        "winrate": 0.5068,
+        "pilots": 18
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 53,
-        "wins": 28,
-        "winrate": 0.5283,
+        "matches": 54,
+        "wins": 29,
+        "winrate": 0.537,
         "pilots": 11
+      },
+      {
+        "name": "Macks Speed",
+        "faction": "skaal",
+        "matches": 43,
+        "wins": 27,
+        "winrate": 0.6279,
+        "pilots": 9
       },
       {
         "name": "Captain Greenbeard",
@@ -1964,36 +1972,28 @@
         "pilots": 16
       },
       {
-        "name": "Macks Speed",
-        "faction": "skaal",
-        "matches": 42,
-        "wins": 27,
-        "winrate": 0.6429,
-        "pilots": 9
-      },
-      {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 42,
+        "matches": 40,
         "wins": 15,
-        "winrate": 0.3571,
+        "winrate": 0.375,
         "pilots": 17
-      },
-      {
-        "name": "Lazim, Thief of Gods",
-        "faction": "neutral",
-        "matches": 35,
-        "wins": 18,
-        "winrate": 0.5143,
-        "pilots": 6
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
         "matches": 32,
-        "wins": 16,
-        "winrate": 0.5,
+        "wins": 17,
+        "winrate": 0.5312,
         "pilots": 9
+      },
+      {
+        "name": "Lazim, Thief of Gods",
+        "faction": "neutral",
+        "matches": 31,
+        "wins": 14,
+        "winrate": 0.4516,
+        "pilots": 6
       },
       {
         "name": "Elyse of the Order",
@@ -2001,7 +2001,7 @@
         "matches": 30,
         "wins": 21,
         "winrate": 0.7,
-        "pilots": 10
+        "pilots": 11
       },
       {
         "name": "Elber, Jungle Emissary",
@@ -2014,34 +2014,34 @@
       {
         "name": "Milo Sunstone",
         "faction": "lucia",
-        "matches": 29,
+        "matches": 27,
         "wins": 12,
-        "winrate": 0.4138,
+        "winrate": 0.4444,
         "pilots": 13
       },
       {
         "name": "Kai, Longcount Shaman",
         "faction": "skaal",
-        "matches": 27,
-        "wins": 14,
-        "winrate": 0.5185,
+        "matches": 26,
+        "wins": 13,
+        "winrate": 0.5,
         "pilots": 12
       },
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 25,
+        "matches": 26,
         "wins": 9,
-        "winrate": 0.36,
-        "pilots": 7
+        "winrate": 0.3462,
+        "pilots": 8
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 20,
-        "wins": 6,
-        "winrate": 0.3,
-        "pilots": 5
+        "matches": 18,
+        "wins": 5,
+        "winrate": 0.2778,
+        "pilots": null
       },
       {
         "name": "It That Weaves",
@@ -2052,20 +2052,20 @@
         "pilots": 9
       },
       {
-        "name": "Fael Spiritwalker",
-        "faction": "shadis",
-        "matches": 10,
-        "wins": 4,
-        "winrate": 0.4,
-        "pilots": 6
-      },
-      {
         "name": "Executor Ginn",
         "faction": "lucia",
         "matches": 10,
         "wins": 4,
         "winrate": 0.4,
         "pilots": 8
+      },
+      {
+        "name": "Fael Spiritwalker",
+        "faction": "shadis",
+        "matches": 6,
+        "wins": 2,
+        "winrate": 0.3333,
+        "pilots": 5
       },
       {
         "name": "Lubela, Tender of the Wilds",
@@ -2080,49 +2080,41 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 74,
-        "wins": 40,
-        "winrate": 0.5405,
-        "pilots": 18
-      },
-      {
-        "name": "Lazim, Thief of Gods",
-        "faction": "neutral",
-        "matches": 50,
-        "wins": 24,
-        "winrate": 0.48,
-        "pilots": 7
+        "matches": 76,
+        "wins": 42,
+        "winrate": 0.5526,
+        "pilots": 19
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
         "matches": 50,
-        "wins": 29,
-        "winrate": 0.58,
-        "pilots": 17
+        "wins": 30,
+        "winrate": 0.6,
+        "pilots": 18
       },
       {
-        "name": "Starwise Luna",
-        "faction": "archaeon",
-        "matches": 40,
+        "name": "Lazim, Thief of Gods",
+        "faction": "neutral",
+        "matches": 45,
         "wins": 22,
-        "winrate": 0.55,
-        "pilots": 14
-      },
-      {
-        "name": "Macks Speed",
-        "faction": "skaal",
-        "matches": 39,
-        "wins": 21,
-        "winrate": 0.5385,
-        "pilots": 11
+        "winrate": 0.4889,
+        "pilots": 7
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 38,
-        "wins": 20,
-        "winrate": 0.5263,
+        "matches": 40,
+        "wins": 22,
+        "winrate": 0.55,
+        "pilots": 11
+      },
+      {
+        "name": "Macks Speed",
+        "faction": "skaal",
+        "matches": 40,
+        "wins": 21,
+        "winrate": 0.525,
         "pilots": 11
       },
       {
@@ -2134,12 +2126,12 @@
         "pilots": 16
       },
       {
-        "name": "It That Weaves",
+        "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 33,
-        "wins": 18,
-        "winrate": 0.5455,
-        "pilots": 10
+        "matches": 37,
+        "wins": 20,
+        "winrate": 0.5405,
+        "pilots": 14
       },
       {
         "name": "Kai, Longcount Shaman",
@@ -2150,36 +2142,44 @@
         "pilots": 11
       },
       {
+        "name": "It That Weaves",
+        "faction": "archaeon",
+        "matches": 31,
+        "wins": 16,
+        "winrate": 0.5161,
+        "pilots": 10
+      },
+      {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 26,
-        "wins": 9,
-        "winrate": 0.3462,
-        "pilots": null
+        "matches": 28,
+        "wins": 10,
+        "winrate": 0.3571,
+        "pilots": 5
       },
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 24,
-        "wins": 13,
-        "winrate": 0.5417,
-        "pilots": null
-      },
-      {
-        "name": "Milo Sunstone",
-        "faction": "lucia",
-        "matches": 23,
-        "wins": 11,
-        "winrate": 0.4783,
-        "pilots": 12
+        "matches": 26,
+        "wins": 14,
+        "winrate": 0.5385,
+        "pilots": 5
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 22,
+        "matches": 23,
         "wins": 10,
-        "winrate": 0.4545,
-        "pilots": 8
+        "winrate": 0.4348,
+        "pilots": 9
+      },
+      {
+        "name": "Milo Sunstone",
+        "faction": "lucia",
+        "matches": 21,
+        "wins": 9,
+        "winrate": 0.4286,
+        "pilots": 12
       },
       {
         "name": "Elber, Jungle Emissary",
@@ -2220,10 +2220,18 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 106,
-        "wins": 60,
-        "winrate": 0.566,
-        "pilots": 22
+        "matches": 115,
+        "wins": 64,
+        "winrate": 0.5565,
+        "pilots": 23
+      },
+      {
+        "name": "Soultaker Viessa",
+        "faction": "shadis",
+        "matches": 72,
+        "wins": 42,
+        "winrate": 0.5833,
+        "pilots": 12
       },
       {
         "name": "Captain Greenbeard",
@@ -2234,43 +2242,35 @@
         "pilots": 12
       },
       {
-        "name": "Soultaker Viessa",
-        "faction": "shadis",
-        "matches": 69,
-        "wins": 39,
-        "winrate": 0.5652,
-        "pilots": 12
-      },
-      {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 45,
-        "wins": 16,
-        "winrate": 0.3556,
+        "matches": 49,
+        "wins": 19,
+        "winrate": 0.3878,
         "pilots": 13
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 45,
-        "wins": 29,
-        "winrate": 0.6444,
-        "pilots": 9
+        "matches": 49,
+        "wins": 32,
+        "winrate": 0.6531,
+        "pilots": 10
       },
       {
         "name": "Newhaven Township",
         "faction": "neutral",
-        "matches": 45,
-        "wins": 20,
-        "winrate": 0.4444,
+        "matches": 48,
+        "wins": 21,
+        "winrate": 0.4375,
         "pilots": null
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 43,
+        "matches": 45,
         "wins": 25,
-        "winrate": 0.5814,
+        "winrate": 0.5556,
         "pilots": 8
       },
       {
@@ -2284,10 +2284,10 @@
       {
         "name": "Rosirix the Witch",
         "faction": "archaeon",
-        "matches": 36,
-        "wins": 12,
-        "winrate": 0.3333,
-        "pilots": 5
+        "matches": 41,
+        "wins": 14,
+        "winrate": 0.3415,
+        "pilots": 6
       },
       {
         "name": "Kai, Longcount Shaman",
@@ -2308,10 +2308,10 @@
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 32,
+        "matches": 34,
         "wins": 20,
-        "winrate": 0.625,
-        "pilots": 9
+        "winrate": 0.5882,
+        "pilots": 10
       },
       {
         "name": "Lazim, Thief of Gods",
@@ -2358,10 +2358,10 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 34,
-        "wins": 19,
-        "winrate": 0.5588,
-        "pilots": 16
+        "matches": 37,
+        "wins": 20,
+        "winrate": 0.5405,
+        "pilots": 17
       },
       {
         "name": "Captain Greenbeard",
@@ -2374,26 +2374,34 @@
       {
         "name": "Starwise Luna",
         "faction": "archaeon",
-        "matches": 22,
-        "wins": 8,
-        "winrate": 0.3636,
-        "pilots": 9
+        "matches": 23,
+        "wins": 9,
+        "winrate": 0.3913,
+        "pilots": 10
       },
       {
         "name": "Yarrow, Blood Banker",
         "faction": "shadis",
-        "matches": 19,
+        "matches": 20,
         "wins": 14,
-        "winrate": 0.7368,
-        "pilots": 5
+        "winrate": 0.7,
+        "pilots": 6
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 18,
-        "wins": 9,
-        "winrate": 0.5,
+        "matches": 19,
+        "wins": 10,
+        "winrate": 0.5263,
         "pilots": 9
+      },
+      {
+        "name": "Rosirix the Witch",
+        "faction": "archaeon",
+        "matches": 17,
+        "wins": 6,
+        "winrate": 0.3529,
+        "pilots": 5
       },
       {
         "name": "Newhaven Township",
@@ -2402,14 +2410,6 @@
         "wins": 10,
         "winrate": 0.5882,
         "pilots": null
-      },
-      {
-        "name": "Rosirix the Witch",
-        "faction": "archaeon",
-        "matches": 15,
-        "wins": 5,
-        "winrate": 0.3333,
-        "pilots": 5
       },
       {
         "name": "Milo Sunstone",
@@ -2496,10 +2496,10 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 35,
-        "wins": 20,
-        "winrate": 0.5714,
-        "pilots": 13
+        "matches": 37,
+        "wins": 21,
+        "winrate": 0.5676,
+        "pilots": 14
       },
       {
         "name": "Captain Greenbeard",
@@ -2512,26 +2512,34 @@
       {
         "name": "Macks Speed",
         "faction": "skaal",
-        "matches": 18,
+        "matches": 19,
         "wins": 11,
-        "winrate": 0.6111,
+        "winrate": 0.5789,
         "pilots": 7
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 18,
-        "wins": 11,
-        "winrate": 0.6111,
+        "matches": 19,
+        "wins": 12,
+        "winrate": 0.6316,
         "pilots": 5
       },
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 14,
+        "matches": 15,
         "wins": 11,
-        "winrate": 0.7857,
-        "pilots": 7
+        "winrate": 0.7333,
+        "pilots": 8
+      },
+      {
+        "name": "Yarrow, Blood Banker",
+        "faction": "shadis",
+        "matches": 15,
+        "wins": 11,
+        "winrate": 0.7333,
+        "pilots": 6
       },
       {
         "name": "Milo Sunstone",
@@ -2542,12 +2550,12 @@
         "pilots": 7
       },
       {
-        "name": "Yarrow, Blood Banker",
-        "faction": "shadis",
+        "name": "Starwise Luna",
+        "faction": "archaeon",
         "matches": 14,
-        "wins": 10,
-        "winrate": 0.7143,
-        "pilots": 6
+        "wins": 4,
+        "winrate": 0.2857,
+        "pilots": 8
       },
       {
         "name": "Elber, Jungle Emissary",
@@ -2558,12 +2566,12 @@
         "pilots": 6
       },
       {
-        "name": "Starwise Luna",
-        "faction": "archaeon",
-        "matches": 13,
-        "wins": 3,
-        "winrate": 0.2308,
-        "pilots": 8
+        "name": "Newhaven Township",
+        "faction": "neutral",
+        "matches": 12,
+        "wins": 4,
+        "winrate": 0.3333,
+        "pilots": null
       },
       {
         "name": "Kai, Longcount Shaman",
@@ -2572,14 +2580,6 @@
         "wins": 4,
         "winrate": 0.3636,
         "pilots": 8
-      },
-      {
-        "name": "Newhaven Township",
-        "faction": "neutral",
-        "matches": 11,
-        "wins": 4,
-        "winrate": 0.3636,
-        "pilots": null
       },
       {
         "name": "Rosirix the Witch",
@@ -2634,18 +2634,18 @@
       {
         "name": "Jagris, the Huntsman",
         "faction": "grenalia",
-        "matches": 37,
-        "wins": 21,
-        "winrate": 0.5676,
-        "pilots": 13
+        "matches": 41,
+        "wins": 23,
+        "winrate": 0.561,
+        "pilots": 14
       },
       {
         "name": "Soultaker Viessa",
         "faction": "shadis",
-        "matches": 33,
-        "wins": 19,
-        "winrate": 0.5758,
-        "pilots": 10
+        "matches": 34,
+        "wins": 20,
+        "winrate": 0.5882,
+        "pilots": 11
       },
       {
         "name": "Captain Greenbeard",
@@ -2656,6 +2656,14 @@
         "pilots": 9
       },
       {
+        "name": "Newhaven Township",
+        "faction": "neutral",
+        "matches": 19,
+        "wins": 7,
+        "winrate": 0.3684,
+        "pilots": null
+      },
+      {
         "name": "Kai, Longcount Shaman",
         "faction": "skaal",
         "matches": 17,
@@ -2664,20 +2672,28 @@
         "pilots": 6
       },
       {
-        "name": "Newhaven Township",
-        "faction": "neutral",
-        "matches": 17,
-        "wins": 6,
-        "winrate": 0.3529,
+        "name": "Rosirix the Witch",
+        "faction": "archaeon",
+        "matches": 15,
+        "wins": 7,
+        "winrate": 0.4667,
         "pilots": null
       },
       {
         "name": "Macks Speed",
         "faction": "skaal",
+        "matches": 15,
+        "wins": 7,
+        "winrate": 0.4667,
+        "pilots": 7
+      },
+      {
+        "name": "Yarrow, Blood Banker",
+        "faction": "shadis",
         "matches": 14,
         "wins": 7,
         "winrate": 0.5,
-        "pilots": 6
+        "pilots": 5
       },
       {
         "name": "It That Weaves",
@@ -2704,26 +2720,10 @@
         "pilots": 5
       },
       {
-        "name": "Rosirix the Witch",
+        "name": "Starwise Luna",
         "faction": "archaeon",
         "matches": 12,
         "wins": 6,
-        "winrate": 0.5,
-        "pilots": null
-      },
-      {
-        "name": "Yarrow, Blood Banker",
-        "faction": "shadis",
-        "matches": 12,
-        "wins": 5,
-        "winrate": 0.4167,
-        "pilots": 5
-      },
-      {
-        "name": "Starwise Luna",
-        "faction": "archaeon",
-        "matches": 10,
-        "wins": 5,
         "winrate": 0.5,
         "pilots": 6
       },
@@ -2746,10 +2746,10 @@
       {
         "name": "Elyse of the Order",
         "faction": "lucia",
-        "matches": 8,
+        "matches": 9,
         "wins": 4,
-        "winrate": 0.5,
-        "pilots": null
+        "winrate": 0.4444,
+        "pilots": 5
       },
       {
         "name": "Executor Ginn",
