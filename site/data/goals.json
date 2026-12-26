@@ -4,7 +4,7 @@
       "id": "art_count",
       "label": "100 Cards with Human Art",
       "kind": "count",
-      "current": 292,
+      "current": 293,
       "target": 100,
       "met": true
     },
@@ -81,8 +81,8 @@
       "id": "anim_all",
       "label": "20% of all Cards have an animation",
       "kind": "percent",
-      "numerator": 291,
-      "denominator": 292,
+      "numerator": 292,
+      "denominator": 293,
       "current": 0.9966,
       "target": 0.2,
       "met": true
@@ -157,23 +157,23 @@
   ],
   "overall": {
     "cards": {
-      "total": 292,
-      "human": 292,
+      "total": 293,
+      "human": 293,
       "human_rate": 1.0,
-      "animated": 291,
+      "animated": 292,
       "animated_rate": 0.9966,
       "art_types": {
         "commissioned": {
-          "count": 123,
-          "rate": 0.4212
+          "count": 129,
+          "rate": 0.4403
         },
         "purchased": {
           "count": 2,
           "rate": 0.0068
         },
         "placeholder": {
-          "count": 167,
-          "rate": 0.5719
+          "count": 162,
+          "rate": 0.5529
         },
         "ai": {
           "count": 0,
@@ -244,23 +244,23 @@
       }
     },
     "all": {
-      "total": 318,
-      "human": 318,
+      "total": 319,
+      "human": 319,
       "human_rate": 1.0,
-      "animated": 317,
+      "animated": 318,
       "animated_rate": 0.9969,
       "art_types": {
         "commissioned": {
-          "count": 143,
-          "rate": 0.4497
+          "count": 149,
+          "rate": 0.4671
         },
         "purchased": {
           "count": 2,
           "rate": 0.0063
         },
         "placeholder": {
-          "count": 173,
-          "rate": 0.544
+          "count": 168,
+          "rate": 0.5266
         },
         "ai": {
           "count": 0,
@@ -340,23 +340,23 @@
       "patron": "Archaeon",
       "faction": "archaeon",
       "cards": {
-        "total": 28,
-        "human": 28,
+        "total": 29,
+        "human": 29,
         "human_rate": 1.0,
-        "animated": 27,
-        "animated_rate": 0.9643,
+        "animated": 28,
+        "animated_rate": 0.9655,
         "art_types": {
           "commissioned": {
             "count": 18,
-            "rate": 0.6429
+            "rate": 0.6207
           },
           "purchased": {
             "count": 0,
             "rate": 0.0
           },
           "placeholder": {
-            "count": 10,
-            "rate": 0.3571
+            "count": 11,
+            "rate": 0.3793
           },
           "ai": {
             "count": 0,
@@ -409,16 +409,16 @@
         "animated_rate": 1.0,
         "art_types": {
           "commissioned": {
-            "count": 16,
-            "rate": 0.4706
+            "count": 18,
+            "rate": 0.5294
           },
           "purchased": {
             "count": 0,
             "rate": 0.0
           },
           "placeholder": {
-            "count": 18,
-            "rate": 0.5294
+            "count": 16,
+            "rate": 0.4706
           },
           "ai": {
             "count": 0,
@@ -471,16 +471,16 @@
         "animated_rate": 1.0,
         "art_types": {
           "commissioned": {
-            "count": 10,
-            "rate": 0.2778
+            "count": 11,
+            "rate": 0.3056
           },
           "purchased": {
             "count": 0,
             "rate": 0.0
           },
           "placeholder": {
-            "count": 26,
-            "rate": 0.7222
+            "count": 25,
+            "rate": 0.6944
           },
           "ai": {
             "count": 0,
@@ -595,16 +595,16 @@
         "animated_rate": 1.0,
         "art_types": {
           "commissioned": {
-            "count": 51,
-            "rate": 0.3953
+            "count": 52,
+            "rate": 0.4031
           },
           "purchased": {
             "count": 2,
             "rate": 0.0155
           },
           "placeholder": {
-            "count": 76,
-            "rate": 0.5891
+            "count": 75,
+            "rate": 0.5814
           },
           "ai": {
             "count": 0,
@@ -657,16 +657,16 @@
         "animated_rate": 1.0,
         "art_types": {
           "commissioned": {
-            "count": 13,
-            "rate": 0.52
+            "count": 14,
+            "rate": 0.56
           },
           "purchased": {
             "count": 0,
             "rate": 0.0
           },
           "placeholder": {
-            "count": 12,
-            "rate": 0.48
+            "count": 11,
+            "rate": 0.44
           },
           "ai": {
             "count": 0,
@@ -719,16 +719,16 @@
         "animated_rate": 1.0,
         "art_types": {
           "commissioned": {
-            "count": 14,
-            "rate": 0.3784
+            "count": 15,
+            "rate": 0.4054
           },
           "purchased": {
             "count": 0,
             "rate": 0.0
           },
           "placeholder": {
-            "count": 23,
-            "rate": 0.6216
+            "count": 22,
+            "rate": 0.5946
           },
           "ai": {
             "count": 0,

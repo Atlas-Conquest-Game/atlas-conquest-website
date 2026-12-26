@@ -4,8 +4,8 @@
  "zip": {
   "url": "https://github.com/Atlas-Conquest-Game/atlas-conquest-website/releases/download/press-kit/AtlasConquest-Cards.zip",
   "filename": "AtlasConquest-Cards.zip",
-  "size": "288 MB",
-  "count": 318
+  "size": "289 MB",
+  "count": 319
  },
  "cards": [
   {
@@ -1526,6 +1526,13 @@
    "kind": "Spell",
    "faction": "Archaeon",
    "file": "Peer.png"
+  },
+  {
+   "name": "Permafrost Greataxe",
+   "slug": "permafrost-greataxe",
+   "kind": "Weapon",
+   "faction": "Archaeon",
+   "file": "permafrost-greataxe.png"
   },
   {
    "name": "Pit Lord",
