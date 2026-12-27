@@ -3,14 +3,14 @@ title: "Five Things We Built for Streamers and Creators"
 slug: built-for-creators
 author: "Atlas Conquest Team"
 date: 2026-11-09
-summary: "A Twitch extension that makes every card readable on stream, public stats, chess-style arrows on the board, every card as a PNG, and the tool we film our own trailer with. All live now."
+summary: "How to use our Twitch extension, public stats, board arrows, card images and scenario tool in your streams and videos."
 hero_image: hero.jpg
 tags: [creators, streaming, features]
 ---
 
-This is for anyone who streams Atlas Conquest, makes videos about it, or writes guides.
+We've been making tools for people who stream Atlas Conquest or make videos about it. Some of them started as tools for filming our trailer, and the Twitch extension came from watching streams where viewers couldn't read the cards.
 
-Some of these started as tools for our own trailer. The rest came from watching streams where chat kept asking "what does that card do?"
+They're all free, and this is how to set each one up.
 
 ## 1. The Atlas Conquest Twitch Extension
 
@@ -57,7 +57,7 @@ Every card and commander has its own link you can put in a video description. `/
 
 We took this one from chess streams. Hold a modifier key and right-drag to draw an arrow, or right-click a tile to circle it. It helps when you're explaining a threat or planning your turn out loud.
 
-[[video:annotations.mp4|A cyan arrow runs from a Heavy Cavalry to an enemy Goblin Scamp, orange circles go around the enemy Mad Warlock and Lumbering Ogre, a violet arrow traces the Warlock's threat toward a Runic Knight, and then the Cavalry charges in and kills the Scamp]]
+[[video:annotations.mp4|A cyan arrow runs from a Warscarred Rhino to an enemy Styrian Infantry, orange circles go around the enemy Mad Warlock and Lumbering Ogre, a violet arrow traces the Warlock's threat toward a Runic Knight, and then the Rhino charges in and kills the Infantry]]
 
 The controls work like chess.com's:
 
@@ -98,22 +98,22 @@ You can use it to:
 
 A scenario can also wait for you: start your recorder, press Space, and it plays. We filmed the arrow clip above this way, along with every clip in our [rules article](/articles/detailed-rules/).
 
-This is a trimmed version of the scenario for the arrow clip. It puts a Heavy Cavalry two tiles from a Goblin Scamp, frames the camera, waits for you to hit record, then draws the arrow and sends the Cavalry in:
+This is a trimmed version of the scenario for the arrow clip. It puts a Warscarred Rhino two tiles from a Styrian Infantry, frames the camera, waits for you to hit record, then draws the arrow and sends the Rhino in:
 
 ```json
-{ "action": "spawn_character", "card": "Heavy Cavalry",
-  "position": "4,4,0", "as": "cav" },
+{ "action": "spawn_character", "card": "Warscarred Rhino",
+  "position": "4,4,0", "as": "rhino" },
 { "action": "spawn_character", "player": 50,
-  "card": "Goblin Scamp", "position": "5,5,0" },
+  "card": "Styrian Infantry", "position": "5,5,0" },
 { "action": "give_all_actions", "movement": 3 },
 { "action": "focus_camera", "target": "4,5,0", "zoom": 5.6 },
 { "action": "record_start" },
 { "action": "annotate", "from": "4,4,0", "to": "5,5,0",
   "path": ["4,5,0"], "color": "cyan" },
-{ "action": "ui_drag_start", "character": { "ref": "cav" } },
-{ "action": "ui_drag_to", "character": { "ref": "cav" }, "tile": "4,5,0" },
-{ "action": "ui_drag_to", "character": { "ref": "cav" }, "tile": "5,5,0" },
-{ "action": "ui_drag_drop", "character": { "ref": "cav" } },
+{ "action": "ui_drag_start", "character": { "ref": "rhino" } },
+{ "action": "ui_drag_to", "character": { "ref": "rhino" }, "tile": "4,5,0" },
+{ "action": "ui_drag_to", "character": { "ref": "rhino" }, "tile": "5,5,0" },
+{ "action": "ui_drag_drop", "character": { "ref": "rhino" } },
 { "action": "wait_for_animations" },
 { "action": "record_stop" }
 ```
