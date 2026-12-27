@@ -8,17 +8,15 @@ hero_image: hero.jpg
 tags: [creators, streaming, features]
 ---
 
-If you stream Atlas Conquest, make videos about it, or write guides, this one's for you.
+This is for anyone who streams Atlas Conquest, makes videos about it, or writes guides.
 
-Some of these started as tools for our own trailer and we couldn't justify keeping them to ourselves. The rest came from watching streams and wincing every time chat asked "what does that card do?" for the fifth time in one match.
-
-Five features. Here's what each one does and how to start using it.
+Some of these started as tools for our own trailer. The rest came from watching streams where chat kept asking "what does that card do?"
 
 ## 1. The Atlas Conquest Twitch Extension
 
-Card games on Twitch have one big problem. The stream is compressed, the card text is tiny, and nobody can read it. Chat asks what a unit does, you stop to explain, and the game stalls.
+Card games are hard to follow on Twitch. The stream is compressed and the card text is tiny, so chat asks what a unit does and you have to stop and explain.
 
-The extension fixes that. Viewers point at anything on your stream and the full card pops up, sharp no matter what your bitrate is doing. Units on the board, cards in your hand, rows in the action history. Click one and it stays pinned.
+With the extension, viewers can point at a unit on the board, a card in your hand or a row in the action history, and the full card pops up. It stays sharp even when your stream doesn't. Clicking a card pins it.
 
 ![A viewer points at an enemy Lumbering Ogre on the board and its full card appears at the edge of the stream, with a reminder of what Trample does](twitch-hover.webp){: .wide }
 
@@ -26,82 +24,81 @@ Keywords come with a reminder, so a new viewer doesn't have to ask what Trample 
 
 ![A viewer points at the Knife Sharpener in the streamer's hand and the card appears full size, with reminders for Weapon and Range](twitch-hand.webp){: .wide }
 
-Your deck is there too. One button copies the code, ready to paste into the game, or opens the full list on our site. Mobile viewers can't hover, so they get your decklist under the video.
+Viewers can also copy your deck code to paste into the game, or open the full list on our site. Mobile viewers can't hover, so they get your decklist under the video.
 
-What we sweated over:
+A few details:
 
-- **It stays in sync.** Viewers see the game a few seconds late, so the extension waits out your stream delay. What they point at is what's on their screen.
-- **It only shows your side.** Your opponent's hand never reaches your client, so there's nothing to leak.
-- **It only runs while you're live.** Not streaming? It sends nothing.
-- **It speaks all eleven of the game's languages.** It follows yours by default, and viewers can pick their own.
+- Viewers see the game a few seconds late, so the extension waits out your stream delay. What they point at is what's on their screen.
+- Viewers only see your side. Your opponent's hand never reaches your client, so it can't leak.
+- It only sends anything while you're live.
+- It works in all eleven of the game's languages. It follows yours by default, and viewers can pick their own.
 
-**Setup:** install *Atlas Conquest* from Twitch's extension directory and activate it as an overlay. In the game, go to **Settings → Account**, find *Twitch overlay*, press **Link account** and sign in with your streaming account. Done. Nothing extra to run.
+**Setup:** install *Atlas Conquest* from Twitch's extension directory and activate it as an overlay. In the game, go to **Settings → Account**, find *Twitch overlay*, press **Link account** and sign in with your streaming account. There's nothing else to run.
 
-If hovering feels a beat off, set *Stream delay* in the extension's config to match your broadcast delay. Playing a tournament? Turn off the deck link.
+If the cards don't line up with your stream, set *Stream delay* in the extension's config to match your broadcast delay. If you're playing in a tournament, you can turn off the deck link.
 
 ## 2. Public Analytics on the Website
 
-Every beta and playtest match feeds the [analytics pages](/analytics.html), and they refresh daily. Making a tier list? Writing a guide? Arguing on Discord? Skip the guessing.
+Every beta and playtest match feeds the [analytics pages](/analytics.html), and they refresh daily. Use them for a tier list, a guide, or an argument on Discord.
 
 ![The State of the Meta overview: matches, players, commanders in play and cards seen, filterable by time period and map](analytics-overview.webp){: .wide }
 
-You get the current meta at a glance, a page per commander, stats for every card, matchups, popularity trends, top decks, and how much going first matters. Filter any of it by time window or map.
+There's a page for each commander, stats for every card, matchups, popularity trends, top decks, and how much going first matters. You can filter it by time window or map.
 
 ![Commander standings, ranked by winrate, with commanders under 20 games set aside at the bottom](analytics-standings.webp){: .wide }
 
-We also made it hard to mislead with. Commanders under 20 games don't get ranked. They sit at the bottom, dimmed. Matchups under five games are greyed out. "Not enough data" beats a confident number that isn't real.
+Small samples are marked. Commanders under 20 games sit dimmed at the bottom without a rank, and matchups under five games are greyed out.
 
 ![The commander matchup grid: each cell is the row commander's winrate against the column commander, with the number of games underneath](analytics-matchups.webp){: .wide }
 
-Every card and commander has its own link, made for video descriptions. `/cards.html#fireball` opens [[card:Fireball]]. `/commanders.html#soultaker-viessa` opens [[card:Soultaker Viessa]].
+Every card and commander has its own link you can put in a video description. `/cards.html#fireball` opens [[card:Fireball]]. `/commanders.html#soultaker-viessa` opens [[card:Soultaker Viessa]].
 
 ## 3. Arrows and Circles on the Board
 
-Stolen, shamelessly, from chess streams. Hold a modifier and right-drag to draw an arrow. Right-click a tile to circle it. Point at the threat. Sketch the line. Mark the tile you have to hold.
+We took this one from chess streams. Hold a modifier key and right-drag to draw an arrow, or right-click a tile to circle it. It helps when you're explaining a threat or planning your turn out loud.
 
 [[video:annotations.mp4|A cyan arrow runs from a Heavy Cavalry to an enemy Goblin Scamp, orange circles go around the enemy Mad Warlock and Lumbering Ogre, a violet arrow traces the Warlock's threat toward a Runic Knight, and then the Cavalry charges in and kills the Scamp]]
-Plan it out loud, then make the play.
 
-If you've used chess.com, you already know the controls:
+The controls work like chess.com's:
 
-- **Ctrl + right-drag** draws cyan, **Alt** draws violet, **Ctrl + Alt** draws orange. Same modifiers plus a right-click circles a tile.
+- **Ctrl + right-drag** draws cyan, **Alt** draws violet, **Ctrl + Alt** draws orange. The same keys with a right-click circle a tile.
 - Draw the same shape again to erase it. Redraw it in another color to recolor it.
-- **Left-click anywhere on the board to clear everything.** No tidying up before your next move.
+- **Left-click** anywhere on the board to clear everything.
 
-None of the colors overlap with the game's own signals (targets, attacks, swaps, territory borders), so nobody will mistake your arrow for a game hint. Only you see them, which means you can think out loud without tipping off your opponent. The key is rebindable in **Settings → Controls**.
+The colors are different from the game's own signals (targets, attacks, swaps, territory borders), so viewers won't mistake your arrow for a game hint. Your opponent can't see them. You can rebind the key in **Settings → Controls**.
 
 ## 4. Card Art and Deck Codes
 
-Thumbnails, tier lists and deck techs all need card images. Screenshotting them out of the game is tedious and looks bad. So the [press kit](/press.html#cards) has every card as a clean 800 × 1120 PNG on a transparent background. No baked-in shadow. Drop it straight into your editor.
+Screenshotting cards for thumbnails and tier lists is tedious and looks bad. The [press kit](/press.html#cards) has every card as an 800 × 1120 PNG with a transparent background and no baked-in shadow.
 
 ![The press page's card images section: a Download all cards button and a searchable grid of cards, each with its own PNG download](press-card-images.webp){: .wide }
 
-Search for one card or grab the whole set as a ZIP. Files are named after their cards, and the ZIP rebuilds whenever art changes.
+You can search for one card or download the whole set as a ZIP. Files are named after their cards, and the ZIP is rebuilt whenever art changes.
 
 [[card-img:Darkwing]] [[card-img:Kai, Longcount Shaman]]
 
-Decks travel just as easily. Every deck has a short code. Put it in your video description or pin it in chat, and viewers can paste it into the game's deck builder and be playing your list a minute later. The [deck builder](/decks.html) on our site reads the same codes, so you can link the full list instead of typing it out.
+Every deck also has a short code. Put it in your video description or pin it in chat, and viewers can paste it into the game's deck builder. The [deck builder](/decks.html) on our site reads the same codes, so you can link the full list instead of typing it out.
 
-The rest of the press kit is yours to use too: key art, logos, map stills, screenshots, gameplay clips, and the trailer in every language.
+You can use the rest of the press kit too: key art, logos, map stills, screenshots, gameplay clips, and the trailer in every language.
 
 ## 5. The Scenario Tool
 
-We film our trailer with this. Now it ships in the game.
+This is the tool we film our trailer with, and it now ships in the game.
 
-A scenario is a small text file that sets up a game and plays it out, step by step. Pick the map, decks and opening hands. Place units anywhere. Set mana, play cards, move the camera, fire off spell effects, hide any part of the interface. Run it, and the game performs it the same way every time.
+A scenario is a small text file that sets up a game and plays it out step by step. You pick the map, decks and opening hands, and place units anywhere. It can also set mana, play cards, move the camera, trigger spell effects and hide any part of the interface. It runs the same way every time.
 
 ![The Scenarios page in the game's settings, listing the five example scenarios that ship with the game](film-scenarios.webp){: .wide }
 
-What that gets you:
+You can use it to:
 
-- **Recreate a moment from a match** and break it down, without waiting for it to come up again.
-- **Film one card cleanly.** No hand, no timer, camera exactly where you want it.
-- **Retake for free.** Every run is identical.
-- **Build a puzzle.** "What would you do here?" makes great content.
+- Recreate a moment from a match and break it down.
+- Film a single card with no hand or timer on screen, and the camera where you want it.
+- Redo a take as many times as you need, since every run is identical.
+- Build a puzzle and ask viewers what they'd play.
 
-A scenario can hold at a cue. Start your recorder, press Space, and the moment plays on camera. The arrows in the clip above came from a scenario. So did every clip in our [rules article](/articles/detailed-rules/).
+A scenario can also wait for you: start your recorder, press Space, and it plays. We filmed the arrow clip above this way, along with every clip in our [rules article](/articles/detailed-rules/).
 
-Here's a trimmed version of the one behind that clip. It puts a Heavy Cavalry two tiles from a Goblin Scamp, frames the camera, waits for you to hit record, then draws the arrow and sends the Cavalry in:
+This is a trimmed version of the scenario for the arrow clip. It puts a Heavy Cavalry two tiles from a Goblin Scamp, frames the camera, waits for you to hit record, then draws the arrow and sends the Cavalry in:
 
 ```json
 { "action": "spawn_character", "card": "Heavy Cavalry",
@@ -125,8 +122,8 @@ Here's a trimmed version of the one behind that clip. It puts a Heavy Cavalry tw
 
 ![The Dev tab with Creator tools switched on: the Scenarios browser, the scenario folder, test cards and the cheat key list](film-dev-tab.webp){: .wide }
 
-Creator tools only work offline: against the AI, in the tutorial, or against yourself. They can't touch an online match.
+Creator tools work against the AI, in the tutorial, or against yourself. They don't work in online matches.
 
 ## Tell Us What's Missing
 
-Every one of these exists because someone asked, or because we needed it and figured you would too. If something's getting in the way of your content, tell us in the [Discord](https://discord.gg/7QaEY4yJH5). We can't wait to see what you make.
+If something else would make it easier to stream or make videos, tell us in the [Discord](https://discord.gg/7QaEY4yJH5). We'd love to see what you make.
