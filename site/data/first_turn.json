@@ -1,9 +1,9 @@
 {
   "all": {
     "all": {
-      "total_games": 5040,
-      "first_player_wins": 2616,
-      "first_player_winrate": 0.519,
+      "total_games": 5051,
+      "first_player_wins": 2620,
+      "first_player_winrate": 0.5187,
       "per_commander": {
         "It That Weaves": {
           "first_games": 136,
@@ -14,20 +14,20 @@
           "second_winrate": 0.6053
         },
         "Milo Sunstone": {
-          "first_games": 270,
+          "first_games": 271,
           "first_wins": 142,
-          "first_winrate": 0.5259,
-          "second_games": 275,
+          "first_winrate": 0.524,
+          "second_games": 276,
           "second_wins": 131,
-          "second_winrate": 0.4764
+          "second_winrate": 0.4746
         },
         "Elber, Jungle Emissary": {
           "first_games": 276,
           "first_wins": 151,
           "first_winrate": 0.5471,
-          "second_games": 261,
-          "second_wins": 125,
-          "second_winrate": 0.4789
+          "second_games": 263,
+          "second_wins": 127,
+          "second_winrate": 0.4829
         },
         "Lazim, Thief of Gods": {
           "first_games": 584,
@@ -38,20 +38,20 @@
           "second_winrate": 0.3982
         },
         "Starwise Luna": {
-          "first_games": 350,
+          "first_games": 352,
           "first_wins": 178,
-          "first_winrate": 0.5086,
-          "second_games": 408,
+          "first_winrate": 0.5057,
+          "second_games": 409,
           "second_wins": 191,
-          "second_winrate": 0.4681
+          "second_winrate": 0.467
         },
         "Fael Spiritwalker": {
-          "first_games": 123,
-          "first_wins": 63,
-          "first_winrate": 0.5122,
-          "second_games": 123,
-          "second_wins": 71,
-          "second_winrate": 0.5772
+          "first_games": 124,
+          "first_wins": 64,
+          "first_winrate": 0.5161,
+          "second_games": 125,
+          "second_wins": 73,
+          "second_winrate": 0.584
         },
         "Executor Ginn": {
           "first_games": 270,
@@ -70,20 +70,20 @@
           "second_winrate": 0.525
         },
         "Macks Speed": {
-          "first_games": 340,
+          "first_games": 341,
           "first_wins": 204,
-          "first_winrate": 0.6,
-          "second_games": 375,
-          "second_wins": 222,
-          "second_winrate": 0.592
+          "first_winrate": 0.5982,
+          "second_games": 376,
+          "second_wins": 223,
+          "second_winrate": 0.5931
         },
         "Captain Greenbeard": {
-          "first_games": 448,
+          "first_games": 450,
           "first_wins": 228,
-          "first_winrate": 0.5089,
-          "second_games": 423,
+          "first_winrate": 0.5067,
+          "second_games": 424,
           "second_wins": 198,
-          "second_winrate": 0.4681
+          "second_winrate": 0.467
         },
         "Rosirix the Witch": {
           "first_games": 223,
@@ -102,20 +102,20 @@
           "second_winrate": 0.3926
         },
         "Soultaker Viessa": {
-          "first_games": 336,
-          "first_wins": 197,
-          "first_winrate": 0.5863,
-          "second_games": 328,
-          "second_wins": 163,
-          "second_winrate": 0.497
+          "first_games": 340,
+          "first_wins": 200,
+          "first_winrate": 0.5882,
+          "second_games": 330,
+          "second_wins": 165,
+          "second_winrate": 0.5
         },
         "Jagris, the Huntsman": {
           "first_games": 560,
           "first_wins": 317,
           "first_winrate": 0.5661,
-          "second_games": 507,
+          "second_games": 508,
           "second_wins": 276,
-          "second_winrate": 0.5444
+          "second_winrate": 0.5433
         },
         "Lubela, Tender of the Wilds": {
           "first_games": 160,
@@ -144,17 +144,17 @@
       }
     },
     "Dunes": {
-      "total_games": 3034,
-      "first_player_wins": 1572,
-      "first_player_winrate": 0.5181,
+      "total_games": 3039,
+      "first_player_wins": 1573,
+      "first_player_winrate": 0.5176,
       "per_commander": {
         "Elber, Jungle Emissary": {
           "first_games": 213,
           "first_wins": 121,
           "first_winrate": 0.5681,
-          "second_games": 214,
-          "second_wins": 102,
-          "second_winrate": 0.4766
+          "second_games": 215,
+          "second_wins": 103,
+          "second_winrate": 0.4791
         },
         "Lazim, Thief of Gods": {
           "first_games": 315,
@@ -176,9 +176,9 @@
           "first_games": 79,
           "first_wins": 38,
           "first_winrate": 0.481,
-          "second_games": 61,
-          "second_wins": 41,
-          "second_winrate": 0.6721
+          "second_games": 62,
+          "second_wins": 42,
+          "second_winrate": 0.6774
         },
         "Executor Ginn": {
           "first_games": 176,
@@ -197,12 +197,12 @@
           "second_winrate": 0.5806
         },
         "Macks Speed": {
-          "first_games": 168,
+          "first_games": 169,
           "first_wins": 101,
-          "first_winrate": 0.6012,
-          "second_games": 196,
-          "second_wins": 115,
-          "second_winrate": 0.5867
+          "first_winrate": 0.5976,
+          "second_games": 197,
+          "second_wins": 116,
+          "second_winrate": 0.5888
         },
         "Rosirix the Witch": {
           "first_games": 91,
@@ -213,12 +213,12 @@
           "second_winrate": 0.4684
         },
         "Captain Greenbeard": {
-          "first_games": 318,
+          "first_games": 319,
           "first_wins": 169,
-          "first_winrate": 0.5314,
-          "second_games": 308,
+          "first_winrate": 0.5298,
+          "second_games": 309,
           "second_wins": 142,
-          "second_winrate": 0.461
+          "second_winrate": 0.4595
         },
         "Newhaven Township": {
           "first_games": 139,
@@ -261,20 +261,20 @@
           "second_winrate": 0.4744
         },
         "Milo Sunstone": {
-          "first_games": 167,
+          "first_games": 168,
           "first_wins": 99,
-          "first_winrate": 0.5928,
+          "first_winrate": 0.5893,
           "second_games": 181,
           "second_wins": 79,
           "second_winrate": 0.4365
         },
         "Soultaker Viessa": {
-          "first_games": 183,
-          "first_wins": 110,
-          "first_winrate": 0.6011,
-          "second_games": 184,
-          "second_wins": 92,
-          "second_winrate": 0.5
+          "first_games": 185,
+          "first_wins": 111,
+          "first_winrate": 0.6,
+          "second_games": 185,
+          "second_wins": 93,
+          "second_winrate": 0.5027
         },
         "It That Weaves": {
           "first_games": 47,
@@ -287,9 +287,9 @@
       }
     },
     "Snowmelt": {
-      "total_games": 992,
+      "total_games": 994,
       "first_player_wins": 492,
-      "first_player_winrate": 0.496,
+      "first_player_winrate": 0.495,
       "per_commander": {
         "Jagris, the Huntsman": {
           "first_games": 103,
@@ -351,22 +351,22 @@
           "first_games": 34,
           "first_wins": 16,
           "first_winrate": 0.4706,
-          "second_games": 29,
-          "second_wins": 12,
-          "second_winrate": 0.4138
+          "second_games": 30,
+          "second_wins": 13,
+          "second_winrate": 0.4333
         },
         "Soultaker Viessa": {
           "first_games": 77,
           "first_wins": 43,
           "first_winrate": 0.5584,
-          "second_games": 72,
-          "second_wins": 35,
-          "second_winrate": 0.4861
+          "second_games": 73,
+          "second_wins": 36,
+          "second_winrate": 0.4932
         },
         "Starwise Luna": {
-          "first_games": 58,
+          "first_games": 59,
           "first_wins": 31,
-          "first_winrate": 0.5345,
+          "first_winrate": 0.5254,
           "second_games": 81,
           "second_wins": 33,
           "second_winrate": 0.4074
@@ -396,9 +396,9 @@
           "second_winrate": 0.4062
         },
         "Captain Greenbeard": {
-          "first_games": 59,
+          "first_games": 60,
           "first_wins": 25,
-          "first_winrate": 0.4237,
+          "first_winrate": 0.4167,
           "second_games": 52,
           "second_wins": 31,
           "second_winrate": 0.5962
@@ -430,9 +430,9 @@
       }
     },
     "Tropics": {
-      "total_games": 1014,
-      "first_player_wins": 552,
-      "first_player_winrate": 0.5444,
+      "total_games": 1018,
+      "first_player_wins": 555,
+      "first_player_winrate": 0.5452,
       "per_commander": {
         "It That Weaves": {
           "first_games": 50,
@@ -446,9 +446,9 @@
           "first_games": 49,
           "first_wins": 20,
           "first_winrate": 0.4082,
-          "second_games": 49,
+          "second_games": 50,
           "second_wins": 26,
-          "second_winrate": 0.5306
+          "second_winrate": 0.52
         },
         "Lazim, Thief of Gods": {
           "first_games": 133,
@@ -467,28 +467,28 @@
           "second_winrate": 0.3968
         },
         "Soultaker Viessa": {
-          "first_games": 76,
-          "first_wins": 44,
-          "first_winrate": 0.5789,
+          "first_games": 78,
+          "first_wins": 46,
+          "first_winrate": 0.5897,
           "second_games": 72,
           "second_wins": 36,
           "second_winrate": 0.5
         },
         "Fael Spiritwalker": {
-          "first_games": 26,
-          "first_wins": 12,
-          "first_winrate": 0.4615,
-          "second_games": 33,
-          "second_wins": 15,
-          "second_winrate": 0.4545
+          "first_games": 27,
+          "first_wins": 13,
+          "first_winrate": 0.4815,
+          "second_games": 34,
+          "second_wins": 16,
+          "second_winrate": 0.4706
         },
         "Jagris, the Huntsman": {
           "first_games": 101,
           "first_wins": 63,
           "first_winrate": 0.6238,
-          "second_games": 109,
+          "second_games": 110,
           "second_wins": 56,
-          "second_winrate": 0.5138
+          "second_winrate": 0.5091
         },
         "Yarrow, Blood Banker": {
           "first_games": 26,
@@ -515,12 +515,12 @@
           "second_winrate": 0.4237
         },
         "Starwise Luna": {
-          "first_games": 53,
+          "first_games": 54,
           "first_wins": 25,
-          "first_winrate": 0.4717,
-          "second_games": 75,
+          "first_winrate": 0.463,
+          "second_games": 76,
           "second_wins": 33,
-          "second_winrate": 0.44
+          "second_winrate": 0.4342
         },
         "Macks Speed": {
           "first_games": 86,
@@ -575,9 +575,9 @@
   },
   "1y": {
     "all": {
-      "total_games": 3275,
-      "first_player_wins": 1686,
-      "first_player_winrate": 0.5148,
+      "total_games": 3286,
+      "first_player_wins": 1690,
+      "first_player_winrate": 0.5143,
       "per_commander": {
         "It That Weaves": {
           "first_games": 136,
@@ -588,20 +588,20 @@
           "second_winrate": 0.6053
         },
         "Milo Sunstone": {
-          "first_games": 162,
+          "first_games": 163,
           "first_wins": 75,
-          "first_winrate": 0.463,
-          "second_games": 154,
+          "first_winrate": 0.4601,
+          "second_games": 155,
           "second_wins": 81,
-          "second_winrate": 0.526
+          "second_winrate": 0.5226
         },
         "Fael Spiritwalker": {
-          "first_games": 79,
-          "first_wins": 42,
-          "first_winrate": 0.5316,
-          "second_games": 100,
-          "second_wins": 59,
-          "second_winrate": 0.59
+          "first_games": 80,
+          "first_wins": 43,
+          "first_winrate": 0.5375,
+          "second_games": 102,
+          "second_wins": 61,
+          "second_winrate": 0.598
         },
         "Yarrow, Blood Banker": {
           "first_games": 104,
@@ -620,12 +620,12 @@
           "second_winrate": 0.3986
         },
         "Captain Greenbeard": {
-          "first_games": 198,
+          "first_games": 200,
           "first_wins": 94,
-          "first_winrate": 0.4747,
-          "second_games": 187,
+          "first_winrate": 0.47,
+          "second_games": 188,
           "second_wins": 86,
-          "second_winrate": 0.4599
+          "second_winrate": 0.4574
         },
         "Rosirix the Witch": {
           "first_games": 223,
@@ -636,20 +636,20 @@
           "second_winrate": 0.404
         },
         "Soultaker Viessa": {
-          "first_games": 241,
-          "first_wins": 139,
-          "first_winrate": 0.5768,
-          "second_games": 236,
-          "second_wins": 118,
-          "second_winrate": 0.5
+          "first_games": 245,
+          "first_wins": 142,
+          "first_winrate": 0.5796,
+          "second_games": 238,
+          "second_wins": 120,
+          "second_winrate": 0.5042
         },
         "Jagris, the Huntsman": {
           "first_games": 356,
           "first_wins": 203,
           "first_winrate": 0.5702,
-          "second_games": 312,
+          "second_games": 313,
           "second_wins": 164,
-          "second_winrate": 0.5256
+          "second_winrate": 0.524
         },
         "Executor Ginn": {
           "first_games": 152,
@@ -668,20 +668,20 @@
           "second_winrate": 0.5595
         },
         "Macks Speed": {
-          "first_games": 251,
+          "first_games": 252,
           "first_wins": 147,
-          "first_winrate": 0.5857,
-          "second_games": 279,
-          "second_wins": 167,
-          "second_winrate": 0.5986
+          "first_winrate": 0.5833,
+          "second_games": 280,
+          "second_wins": 168,
+          "second_winrate": 0.6
         },
         "Starwise Luna": {
-          "first_games": 192,
+          "first_games": 194,
           "first_wins": 92,
-          "first_winrate": 0.4792,
-          "second_games": 238,
+          "first_winrate": 0.4742,
+          "second_games": 239,
           "second_wins": 100,
-          "second_winrate": 0.4202
+          "second_winrate": 0.4184
         },
         "Newhaven Township": {
           "first_games": 166,
@@ -695,9 +695,9 @@
           "first_games": 107,
           "first_wins": 54,
           "first_winrate": 0.5047,
-          "second_games": 83,
-          "second_wins": 39,
-          "second_winrate": 0.4699
+          "second_games": 85,
+          "second_wins": 41,
+          "second_winrate": 0.4824
         },
         "Kai, Longcount Shaman": {
           "first_games": 178,
@@ -718,17 +718,17 @@
       }
     },
     "Dunes": {
-      "total_games": 1269,
-      "first_player_wins": 642,
-      "first_player_winrate": 0.5059,
+      "total_games": 1274,
+      "first_player_wins": 643,
+      "first_player_winrate": 0.5047,
       "per_commander": {
         "Fael Spiritwalker": {
           "first_games": 35,
           "first_wins": 17,
           "first_winrate": 0.4857,
-          "second_games": 38,
-          "second_wins": 29,
-          "second_winrate": 0.7632
+          "second_games": 39,
+          "second_wins": 30,
+          "second_winrate": 0.7692
         },
         "Yarrow, Blood Banker": {
           "first_games": 47,
@@ -755,12 +755,12 @@
           "second_winrate": 0.3956
         },
         "Macks Speed": {
-          "first_games": 79,
+          "first_games": 80,
           "first_wins": 44,
-          "first_winrate": 0.557,
-          "second_games": 100,
-          "second_wins": 60,
-          "second_winrate": 0.6
+          "first_winrate": 0.55,
+          "second_games": 101,
+          "second_wins": 61,
+          "second_winrate": 0.604
         },
         "Elyse of the Order": {
           "first_games": 94,
@@ -798,25 +798,25 @@
           "first_games": 44,
           "first_wins": 24,
           "first_winrate": 0.5455,
-          "second_games": 36,
-          "second_wins": 16,
-          "second_winrate": 0.4444
+          "second_games": 37,
+          "second_wins": 17,
+          "second_winrate": 0.4595
         },
         "Soultaker Viessa": {
-          "first_games": 88,
-          "first_wins": 52,
-          "first_winrate": 0.5909,
-          "second_games": 92,
-          "second_wins": 47,
-          "second_winrate": 0.5109
+          "first_games": 90,
+          "first_wins": 53,
+          "first_winrate": 0.5889,
+          "second_games": 93,
+          "second_wins": 48,
+          "second_winrate": 0.5161
         },
         "Captain Greenbeard": {
-          "first_games": 68,
+          "first_games": 69,
           "first_wins": 35,
-          "first_winrate": 0.5147,
-          "second_games": 72,
+          "first_winrate": 0.5072,
+          "second_games": 73,
           "second_wins": 30,
-          "second_winrate": 0.4167
+          "second_winrate": 0.411
         },
         "Kai, Longcount Shaman": {
           "first_games": 61,
@@ -835,9 +835,9 @@
           "second_winrate": 0.3226
         },
         "Milo Sunstone": {
-          "first_games": 59,
+          "first_games": 60,
           "first_wins": 32,
-          "first_winrate": 0.5424,
+          "first_winrate": 0.5333,
           "second_games": 60,
           "second_wins": 29,
           "second_winrate": 0.4833
@@ -861,9 +861,9 @@
       }
     },
     "Snowmelt": {
-      "total_games": 992,
+      "total_games": 994,
       "first_player_wins": 492,
-      "first_player_winrate": 0.496,
+      "first_player_winrate": 0.495,
       "per_commander": {
         "Jagris, the Huntsman": {
           "first_games": 103,
@@ -925,22 +925,22 @@
           "first_games": 34,
           "first_wins": 16,
           "first_winrate": 0.4706,
-          "second_games": 29,
-          "second_wins": 12,
-          "second_winrate": 0.4138
+          "second_games": 30,
+          "second_wins": 13,
+          "second_winrate": 0.4333
         },
         "Soultaker Viessa": {
           "first_games": 77,
           "first_wins": 43,
           "first_winrate": 0.5584,
-          "second_games": 72,
-          "second_wins": 35,
-          "second_winrate": 0.4861
+          "second_games": 73,
+          "second_wins": 36,
+          "second_winrate": 0.4932
         },
         "Starwise Luna": {
-          "first_games": 58,
+          "first_games": 59,
           "first_wins": 31,
-          "first_winrate": 0.5345,
+          "first_winrate": 0.5254,
           "second_games": 81,
           "second_wins": 33,
           "second_winrate": 0.4074
@@ -970,9 +970,9 @@
           "second_winrate": 0.4062
         },
         "Captain Greenbeard": {
-          "first_games": 59,
+          "first_games": 60,
           "first_wins": 25,
-          "first_winrate": 0.4237,
+          "first_winrate": 0.4167,
           "second_games": 52,
           "second_wins": 31,
           "second_winrate": 0.5962
@@ -1004,9 +1004,9 @@
       }
     },
     "Tropics": {
-      "total_games": 1014,
-      "first_player_wins": 552,
-      "first_player_winrate": 0.5444,
+      "total_games": 1018,
+      "first_player_wins": 555,
+      "first_player_winrate": 0.5452,
       "per_commander": {
         "It That Weaves": {
           "first_games": 50,
@@ -1020,9 +1020,9 @@
           "first_games": 49,
           "first_wins": 20,
           "first_winrate": 0.4082,
-          "second_games": 49,
+          "second_games": 50,
           "second_wins": 26,
-          "second_winrate": 0.5306
+          "second_winrate": 0.52
         },
         "Lazim, Thief of Gods": {
           "first_games": 133,
@@ -1041,28 +1041,28 @@
           "second_winrate": 0.3968
         },
         "Soultaker Viessa": {
-          "first_games": 76,
-          "first_wins": 44,
-          "first_winrate": 0.5789,
+          "first_games": 78,
+          "first_wins": 46,
+          "first_winrate": 0.5897,
           "second_games": 72,
           "second_wins": 36,
           "second_winrate": 0.5
         },
         "Fael Spiritwalker": {
-          "first_games": 26,
-          "first_wins": 12,
-          "first_winrate": 0.4615,
-          "second_games": 33,
-          "second_wins": 15,
-          "second_winrate": 0.4545
+          "first_games": 27,
+          "first_wins": 13,
+          "first_winrate": 0.4815,
+          "second_games": 34,
+          "second_wins": 16,
+          "second_winrate": 0.4706
         },
         "Jagris, the Huntsman": {
           "first_games": 101,
           "first_wins": 63,
           "first_winrate": 0.6238,
-          "second_games": 109,
+          "second_games": 110,
           "second_wins": 56,
-          "second_winrate": 0.5138
+          "second_winrate": 0.5091
         },
         "Yarrow, Blood Banker": {
           "first_games": 26,
@@ -1089,12 +1089,12 @@
           "second_winrate": 0.4237
         },
         "Starwise Luna": {
-          "first_games": 53,
+          "first_games": 54,
           "first_wins": 25,
-          "first_winrate": 0.4717,
-          "second_games": 75,
+          "first_winrate": 0.463,
+          "second_games": 76,
           "second_wins": 33,
-          "second_winrate": 0.44
+          "second_winrate": 0.4342
         },
         "Macks Speed": {
           "first_games": 86,
@@ -1149,9 +1149,9 @@
   },
   "6m": {
     "all": {
-      "total_games": 1801,
-      "first_player_wins": 905,
-      "first_player_winrate": 0.5025,
+      "total_games": 1808,
+      "first_player_wins": 908,
+      "first_player_winrate": 0.5022,
       "per_commander": {
         "It That Weaves": {
           "first_games": 88,
@@ -1162,20 +1162,20 @@
           "second_winrate": 0.5833
         },
         "Milo Sunstone": {
-          "first_games": 88,
+          "first_games": 89,
           "first_wins": 39,
-          "first_winrate": 0.4432,
-          "second_games": 93,
+          "first_winrate": 0.4382,
+          "second_games": 94,
           "second_wins": 48,
-          "second_winrate": 0.5161
+          "second_winrate": 0.5106
         },
         "Fael Spiritwalker": {
-          "first_games": 35,
-          "first_wins": 16,
-          "first_winrate": 0.4571,
-          "second_games": 46,
-          "second_wins": 26,
-          "second_winrate": 0.5652
+          "first_games": 36,
+          "first_wins": 17,
+          "first_winrate": 0.4722,
+          "second_games": 48,
+          "second_wins": 28,
+          "second_winrate": 0.5833
         },
         "Yarrow, Blood Banker": {
           "first_games": 104,
@@ -1194,17 +1194,17 @@
           "second_winrate": 0.4286
         },
         "Lazim, Thief of Gods": {
-          "first_games": 201,
+          "first_games": 199,
           "first_wins": 81,
-          "first_winrate": 0.403,
-          "second_games": 189,
+          "first_winrate": 0.407,
+          "second_games": 188,
           "second_wins": 82,
-          "second_winrate": 0.4339
+          "second_winrate": 0.4362
         },
         "Soultaker Viessa": {
-          "first_games": 148,
-          "first_wins": 80,
-          "first_winrate": 0.5405,
+          "first_games": 150,
+          "first_wins": 82,
+          "first_winrate": 0.5467,
           "second_games": 143,
           "second_wins": 77,
           "second_winrate": 0.5385
@@ -1213,33 +1213,33 @@
           "first_games": 211,
           "first_wins": 116,
           "first_winrate": 0.5498,
-          "second_games": 188,
+          "second_games": 189,
           "second_wins": 96,
-          "second_winrate": 0.5106
+          "second_winrate": 0.5079
         },
         "Elber, Jungle Emissary": {
           "first_games": 83,
           "first_wins": 44,
           "first_winrate": 0.5301,
-          "second_games": 57,
-          "second_wins": 28,
-          "second_winrate": 0.4912
+          "second_games": 59,
+          "second_wins": 30,
+          "second_winrate": 0.5085
         },
         "Elyse of the Order": {
           "first_games": 100,
           "first_wins": 62,
           "first_winrate": 0.62,
-          "second_games": 93,
-          "second_wins": 49,
-          "second_winrate": 0.5269
+          "second_games": 92,
+          "second_wins": 48,
+          "second_winrate": 0.5217
         },
         "Macks Speed": {
-          "first_games": 130,
+          "first_games": 131,
           "first_wins": 70,
-          "first_winrate": 0.5385,
-          "second_games": 154,
-          "second_wins": 85,
-          "second_winrate": 0.5519
+          "first_winrate": 0.5344,
+          "second_games": 155,
+          "second_wins": 86,
+          "second_winrate": 0.5548
         },
         "Kai, Longcount Shaman": {
           "first_games": 84,
@@ -1250,20 +1250,20 @@
           "second_winrate": 0.4828
         },
         "Captain Greenbeard": {
-          "first_games": 141,
+          "first_games": 143,
           "first_wins": 68,
-          "first_winrate": 0.4823,
-          "second_games": 139,
+          "first_winrate": 0.4755,
+          "second_games": 140,
           "second_wins": 69,
-          "second_winrate": 0.4964
+          "second_winrate": 0.4929
         },
         "Starwise Luna": {
-          "first_games": 118,
+          "first_games": 120,
           "first_wins": 54,
-          "first_winrate": 0.4576,
-          "second_games": 141,
+          "first_winrate": 0.45,
+          "second_games": 142,
           "second_wins": 62,
-          "second_winrate": 0.4397
+          "second_winrate": 0.4366
         },
         "Newhaven Township": {
           "first_games": 97,
@@ -1292,17 +1292,17 @@
       }
     },
     "Dunes": {
-      "total_games": 738,
+      "total_games": 742,
       "first_player_wins": 356,
-      "first_player_winrate": 0.4824,
+      "first_player_winrate": 0.4798,
       "per_commander": {
         "Fael Spiritwalker": {
           "first_games": 17,
           "first_wins": 7,
           "first_winrate": 0.4118,
-          "second_games": 19,
-          "second_wins": 14,
-          "second_winrate": 0.7368
+          "second_games": 20,
+          "second_wins": 15,
+          "second_winrate": 0.75
         },
         "Yarrow, Blood Banker": {
           "first_games": 47,
@@ -1324,17 +1324,17 @@
           "first_games": 88,
           "first_wins": 33,
           "first_winrate": 0.375,
-          "second_games": 88,
+          "second_games": 87,
           "second_wins": 35,
-          "second_winrate": 0.3977
+          "second_winrate": 0.4023
         },
         "Elber, Jungle Emissary": {
           "first_games": 35,
           "first_wins": 20,
           "first_winrate": 0.5714,
-          "second_games": 30,
-          "second_wins": 13,
-          "second_winrate": 0.4333
+          "second_games": 31,
+          "second_wins": 14,
+          "second_winrate": 0.4516
         },
         "Elyse of the Order": {
           "first_games": 48,
@@ -1361,12 +1361,12 @@
           "second_winrate": 0.5606
         },
         "Captain Greenbeard": {
-          "first_games": 51,
+          "first_games": 52,
           "first_wins": 27,
-          "first_winrate": 0.5294,
-          "second_games": 50,
+          "first_winrate": 0.5192,
+          "second_games": 51,
           "second_wins": 23,
-          "second_winrate": 0.46
+          "second_winrate": 0.451
         },
         "Starwise Luna": {
           "first_games": 54,
@@ -1377,20 +1377,20 @@
           "second_winrate": 0.4545
         },
         "Milo Sunstone": {
-          "first_games": 32,
+          "first_games": 33,
           "first_wins": 15,
-          "first_winrate": 0.4688,
+          "first_winrate": 0.4545,
           "second_games": 39,
           "second_wins": 20,
           "second_winrate": 0.5128
         },
         "Macks Speed": {
-          "first_games": 39,
+          "first_games": 40,
           "first_wins": 17,
-          "first_winrate": 0.4359,
-          "second_games": 54,
-          "second_wins": 33,
-          "second_winrate": 0.6111
+          "first_winrate": 0.425,
+          "second_games": 55,
+          "second_wins": 34,
+          "second_winrate": 0.6182
         },
         "It That Weaves": {
           "first_games": 30,
@@ -1409,12 +1409,12 @@
           "second_winrate": 0.5938
         },
         "Soultaker Viessa": {
-          "first_games": 54,
+          "first_games": 55,
           "first_wins": 29,
-          "first_winrate": 0.537,
-          "second_games": 56,
-          "second_wins": 34,
-          "second_winrate": 0.6071
+          "first_winrate": 0.5273,
+          "second_games": 57,
+          "second_wins": 35,
+          "second_winrate": 0.614
         },
         "Executor Ginn": {
           "first_games": 18,
@@ -1435,9 +1435,9 @@
       }
     },
     "Snowmelt": {
-      "total_games": 521,
+      "total_games": 522,
       "first_player_wins": 269,
-      "first_player_winrate": 0.5163,
+      "first_player_winrate": 0.5153,
       "per_commander": {
         "Jagris, the Huntsman": {
           "first_games": 58,
@@ -1475,9 +1475,9 @@
           "first_games": 25,
           "first_wins": 14,
           "first_winrate": 0.56,
-          "second_games": 16,
-          "second_wins": 6,
-          "second_winrate": 0.375
+          "second_games": 17,
+          "second_wins": 7,
+          "second_winrate": 0.4118
         },
         "Soultaker Viessa": {
           "first_games": 45,
@@ -1488,9 +1488,9 @@
           "second_winrate": 0.439
         },
         "Lazim, Thief of Gods": {
-          "first_games": 54,
+          "first_games": 53,
           "first_wins": 23,
-          "first_winrate": 0.4259,
+          "first_winrate": 0.434,
           "second_games": 43,
           "second_wins": 23,
           "second_winrate": 0.5349
@@ -1504,9 +1504,9 @@
           "second_winrate": 0.4062
         },
         "Captain Greenbeard": {
-          "first_games": 43,
+          "first_games": 44,
           "first_wins": 22,
-          "first_winrate": 0.5116,
+          "first_winrate": 0.5,
           "second_games": 43,
           "second_wins": 26,
           "second_winrate": 0.6047
@@ -1536,9 +1536,9 @@
           "second_winrate": 0.5926
         },
         "Starwise Luna": {
-          "first_games": 39,
+          "first_games": 40,
           "first_wins": 20,
-          "first_winrate": 0.5128,
+          "first_winrate": 0.5,
           "second_games": 41,
           "second_wins": 15,
           "second_winrate": 0.3659
@@ -1578,9 +1578,9 @@
       }
     },
     "Tropics": {
-      "total_games": 542,
-      "first_player_wins": 280,
-      "first_player_winrate": 0.5166,
+      "total_games": 544,
+      "first_player_wins": 283,
+      "first_player_winrate": 0.5202,
       "per_commander": {
         "It That Weaves": {
           "first_games": 36,
@@ -1594,30 +1594,30 @@
           "first_games": 26,
           "first_wins": 13,
           "first_winrate": 0.5,
-          "second_games": 27,
+          "second_games": 28,
           "second_wins": 12,
-          "second_winrate": 0.4444
+          "second_winrate": 0.4286
         },
         "Soultaker Viessa": {
-          "first_games": 49,
-          "first_wins": 28,
-          "first_winrate": 0.5714,
-          "second_games": 46,
-          "second_wins": 25,
-          "second_winrate": 0.5435
+          "first_games": 50,
+          "first_wins": 30,
+          "first_winrate": 0.6,
+          "second_games": 45,
+          "second_wins": 24,
+          "second_winrate": 0.5333
         },
         "Fael Spiritwalker": {
-          "first_games": 11,
-          "first_wins": 4,
-          "first_winrate": 0.3636,
-          "second_games": 14,
-          "second_wins": 7,
-          "second_winrate": 0.5
+          "first_games": 12,
+          "first_wins": 5,
+          "first_winrate": 0.4167,
+          "second_games": 15,
+          "second_wins": 8,
+          "second_winrate": 0.5333
         },
         "Lazim, Thief of Gods": {
-          "first_games": 59,
+          "first_games": 58,
           "first_wins": 25,
-          "first_winrate": 0.4237,
+          "first_winrate": 0.431,
           "second_games": 58,
           "second_wins": 24,
           "second_winrate": 0.4138
@@ -1626,9 +1626,9 @@
           "first_games": 59,
           "first_wins": 35,
           "first_winrate": 0.5932,
-          "second_games": 63,
+          "second_games": 64,
           "second_wins": 32,
-          "second_winrate": 0.5079
+          "second_winrate": 0.5
         },
         "Yarrow, Blood Banker": {
           "first_games": 26,
@@ -1647,12 +1647,12 @@
           "second_winrate": 0.8182
         },
         "Starwise Luna": {
-          "first_games": 25,
+          "first_games": 26,
           "first_wins": 11,
-          "first_winrate": 0.44,
-          "second_games": 45,
+          "first_winrate": 0.4231,
+          "second_games": 46,
           "second_wins": 22,
-          "second_winrate": 0.4889
+          "second_winrate": 0.4783
         },
         "Kai, Longcount Shaman": {
           "first_games": 28,
@@ -1682,9 +1682,9 @@
           "first_games": 23,
           "first_wins": 13,
           "first_winrate": 0.5652,
-          "second_games": 27,
-          "second_wins": 15,
-          "second_winrate": 0.5556
+          "second_games": 26,
+          "second_wins": 14,
+          "second_winrate": 0.5385
         },
         "Rosirix the Witch": {
           "first_games": 29,
@@ -1723,9 +1723,9 @@
   },
   "3m": {
     "all": {
-      "total_games": 1050,
-      "first_player_wins": 538,
-      "first_player_winrate": 0.5124,
+      "total_games": 1061,
+      "first_player_wins": 542,
+      "first_player_winrate": 0.5108,
       "per_commander": {
         "It That Weaves": {
           "first_games": 43,
@@ -1736,20 +1736,20 @@
           "second_winrate": 0.4571
         },
         "Milo Sunstone": {
-          "first_games": 63,
+          "first_games": 64,
           "first_wins": 25,
-          "first_winrate": 0.3968,
-          "second_games": 64,
+          "first_winrate": 0.3906,
+          "second_games": 65,
           "second_wins": 36,
-          "second_winrate": 0.5625
+          "second_winrate": 0.5538
         },
         "Fael Spiritwalker": {
-          "first_games": 16,
-          "first_wins": 5,
-          "first_winrate": 0.3125,
-          "second_games": 18,
-          "second_wins": 11,
-          "second_winrate": 0.6111
+          "first_games": 17,
+          "first_wins": 6,
+          "first_winrate": 0.3529,
+          "second_games": 20,
+          "second_wins": 13,
+          "second_winrate": 0.65
         },
         "Yarrow, Blood Banker": {
           "first_games": 104,
@@ -1763,9 +1763,9 @@
           "first_games": 154,
           "first_wins": 90,
           "first_winrate": 0.5844,
-          "second_games": 144,
+          "second_games": 145,
           "second_wins": 75,
-          "second_winrate": 0.5208
+          "second_winrate": 0.5172
         },
         "Rosirix the Witch": {
           "first_games": 52,
@@ -1787,9 +1787,9 @@
           "first_games": 66,
           "first_wins": 40,
           "first_winrate": 0.6061,
-          "second_games": 44,
-          "second_wins": 23,
-          "second_winrate": 0.5227
+          "second_games": 46,
+          "second_wins": 25,
+          "second_winrate": 0.5435
         },
         "Kai, Longcount Shaman": {
           "first_games": 43,
@@ -1800,36 +1800,36 @@
           "second_winrate": 0.4
         },
         "Captain Greenbeard": {
-          "first_games": 83,
+          "first_games": 85,
           "first_wins": 34,
-          "first_winrate": 0.4096,
-          "second_games": 78,
+          "first_winrate": 0.4,
+          "second_games": 79,
           "second_wins": 30,
-          "second_winrate": 0.3846
+          "second_winrate": 0.3797
         },
         "Soultaker Viessa": {
-          "first_games": 91,
-          "first_wins": 54,
-          "first_winrate": 0.5934,
-          "second_games": 88,
-          "second_wins": 49,
-          "second_winrate": 0.5568
+          "first_games": 95,
+          "first_wins": 57,
+          "first_winrate": 0.6,
+          "second_games": 90,
+          "second_wins": 51,
+          "second_winrate": 0.5667
         },
         "Starwise Luna": {
-          "first_games": 62,
+          "first_games": 64,
           "first_wins": 26,
-          "first_winrate": 0.4194,
-          "second_games": 83,
+          "first_winrate": 0.4062,
+          "second_games": 84,
           "second_wins": 38,
-          "second_winrate": 0.4578
+          "second_winrate": 0.4524
         },
         "Macks Speed": {
-          "first_games": 59,
+          "first_games": 60,
           "first_wins": 34,
-          "first_winrate": 0.5763,
-          "second_games": 75,
-          "second_wins": 37,
-          "second_winrate": 0.4933
+          "first_winrate": 0.5667,
+          "second_games": 76,
+          "second_wins": 38,
+          "second_winrate": 0.5
         },
         "Elyse of the Order": {
           "first_games": 56,
@@ -1866,17 +1866,17 @@
       }
     },
     "Dunes": {
-      "total_games": 449,
-      "first_player_wins": 218,
-      "first_player_winrate": 0.4855,
+      "total_games": 454,
+      "first_player_wins": 219,
+      "first_player_winrate": 0.4824,
       "per_commander": {
         "Fael Spiritwalker": {
           "first_games": 10,
           "first_wins": 3,
           "first_winrate": 0.3,
-          "second_games": 9,
-          "second_wins": 6,
-          "second_winrate": 0.6667
+          "second_games": 10,
+          "second_wins": 7,
+          "second_winrate": 0.7
         },
         "Yarrow, Blood Banker": {
           "first_games": 47,
@@ -1890,9 +1890,9 @@
           "first_games": 29,
           "first_wins": 20,
           "first_winrate": 0.6897,
-          "second_games": 21,
-          "second_wins": 11,
-          "second_winrate": 0.5238
+          "second_games": 22,
+          "second_wins": 12,
+          "second_winrate": 0.5455
         },
         "Lazim, Thief of Gods": {
           "first_games": 34,
@@ -1919,12 +1919,12 @@
           "second_winrate": 0.5918
         },
         "Captain Greenbeard": {
-          "first_games": 28,
+          "first_games": 29,
           "first_wins": 12,
-          "first_winrate": 0.4286,
-          "second_games": 29,
+          "first_winrate": 0.4138,
+          "second_games": 30,
           "second_wins": 11,
-          "second_winrate": 0.3793
+          "second_winrate": 0.3667
         },
         "Rosirix the Witch": {
           "first_games": 28,
@@ -1935,20 +1935,20 @@
           "second_winrate": 0.4583
         },
         "Milo Sunstone": {
-          "first_games": 23,
+          "first_games": 24,
           "first_wins": 10,
-          "first_winrate": 0.4348,
+          "first_winrate": 0.4167,
           "second_games": 31,
           "second_wins": 16,
           "second_winrate": 0.5161
         },
         "Macks Speed": {
-          "first_games": 18,
+          "first_games": 19,
           "first_wins": 8,
-          "first_winrate": 0.4444,
-          "second_games": 30,
-          "second_wins": 17,
-          "second_winrate": 0.5667
+          "first_winrate": 0.4211,
+          "second_games": 31,
+          "second_wins": 18,
+          "second_winrate": 0.5806
         },
         "Elyse of the Order": {
           "first_games": 28,
@@ -1975,12 +1975,12 @@
           "second_winrate": 0.56
         },
         "Soultaker Viessa": {
-          "first_games": 35,
-          "first_wins": 21,
-          "first_winrate": 0.6,
-          "second_games": 35,
-          "second_wins": 23,
-          "second_winrate": 0.6571
+          "first_games": 37,
+          "first_wins": 22,
+          "first_winrate": 0.5946,
+          "second_games": 36,
+          "second_wins": 24,
+          "second_winrate": 0.6667
         },
         "Lubela, Tender of the Wilds": {
           "first_games": 4,
@@ -2009,9 +2009,9 @@
       }
     },
     "Snowmelt": {
-      "total_games": 288,
+      "total_games": 290,
       "first_player_wins": 165,
-      "first_player_winrate": 0.5729,
+      "first_player_winrate": 0.569,
       "per_commander": {
         "Jagris, the Huntsman": {
           "first_games": 41,
@@ -2049,9 +2049,9 @@
           "first_games": 19,
           "first_wins": 12,
           "first_winrate": 0.6316,
-          "second_games": 13,
-          "second_wins": 4,
-          "second_winrate": 0.3077
+          "second_games": 14,
+          "second_wins": 5,
+          "second_winrate": 0.3571
         },
         "Macks Speed": {
           "first_games": 19,
@@ -2070,9 +2070,9 @@
           "second_winrate": 0.4062
         },
         "Captain Greenbeard": {
-          "first_games": 26,
+          "first_games": 27,
           "first_wins": 13,
-          "first_winrate": 0.5,
+          "first_winrate": 0.4815,
           "second_games": 23,
           "second_wins": 11,
           "second_winrate": 0.4783
@@ -2089,9 +2089,9 @@
           "first_games": 25,
           "first_wins": 16,
           "first_winrate": 0.64,
-          "second_games": 25,
-          "second_wins": 10,
-          "second_winrate": 0.4
+          "second_games": 26,
+          "second_wins": 11,
+          "second_winrate": 0.4231
         },
         "Kai, Longcount Shaman": {
           "first_games": 13,
@@ -2102,9 +2102,9 @@
           "second_winrate": 0.3636
         },
         "Starwise Luna": {
-          "first_games": 20,
+          "first_games": 21,
           "first_wins": 10,
-          "first_winrate": 0.5,
+          "first_winrate": 0.4762,
           "second_games": 21,
           "second_wins": 9,
           "second_winrate": 0.4286
@@ -2152,9 +2152,9 @@
       }
     },
     "Tropics": {
-      "total_games": 313,
-      "first_player_wins": 155,
-      "first_player_winrate": 0.4952,
+      "total_games": 317,
+      "first_player_wins": 158,
+      "first_player_winrate": 0.4984,
       "per_commander": {
         "It That Weaves": {
           "first_games": 21,
@@ -2168,9 +2168,9 @@
           "first_games": 19,
           "first_wins": 8,
           "first_winrate": 0.4211,
-          "second_games": 14,
+          "second_games": 15,
           "second_wins": 9,
-          "second_winrate": 0.6429
+          "second_winrate": 0.6
         },
         "Lazim, Thief of Gods": {
           "first_games": 18,
@@ -2184,9 +2184,9 @@
           "first_games": 41,
           "first_wins": 26,
           "first_winrate": 0.6341,
-          "second_games": 51,
+          "second_games": 52,
           "second_wins": 28,
-          "second_winrate": 0.549
+          "second_winrate": 0.5385
         },
         "Yarrow, Blood Banker": {
           "first_games": 26,
@@ -2205,20 +2205,20 @@
           "second_winrate": 0.8
         },
         "Soultaker Viessa": {
-          "first_games": 31,
-          "first_wins": 17,
-          "first_winrate": 0.5484,
+          "first_games": 33,
+          "first_wins": 19,
+          "first_winrate": 0.5758,
           "second_games": 28,
           "second_wins": 16,
           "second_winrate": 0.5714
         },
         "Starwise Luna": {
-          "first_games": 12,
+          "first_games": 13,
           "first_wins": 5,
-          "first_winrate": 0.4167,
-          "second_games": 25,
+          "first_winrate": 0.3846,
+          "second_games": 26,
           "second_wins": 11,
-          "second_winrate": 0.44
+          "second_winrate": 0.4231
         },
         "Kai, Longcount Shaman": {
           "first_games": 17,
@@ -2253,12 +2253,12 @@
           "second_winrate": 0.3333
         },
         "Fael Spiritwalker": {
-          "first_games": 6,
-          "first_wins": 2,
-          "first_winrate": 0.3333,
-          "second_games": 5,
-          "second_wins": 4,
-          "second_winrate": 0.8
+          "first_games": 7,
+          "first_wins": 3,
+          "first_winrate": 0.4286,
+          "second_games": 6,
+          "second_wins": 5,
+          "second_winrate": 0.8333
         },
         "Macks Speed": {
           "first_games": 22,
@@ -2297,9 +2297,9 @@
   },
   "1m": {
     "all": {
-      "total_games": 478,
-      "first_player_wins": 252,
-      "first_player_winrate": 0.5272,
+      "total_games": 488,
+      "first_player_wins": 256,
+      "first_player_winrate": 0.5246,
       "per_commander": {
         "Lazim, Thief of Gods": {
           "first_games": 7,
@@ -2313,17 +2313,17 @@
           "first_games": 82,
           "first_wins": 55,
           "first_winrate": 0.6707,
-          "second_games": 85,
+          "second_games": 86,
           "second_wins": 42,
-          "second_winrate": 0.4941
+          "second_winrate": 0.4884
         },
         "Elber, Jungle Emissary": {
           "first_games": 34,
           "first_wins": 21,
           "first_winrate": 0.6176,
-          "second_games": 19,
-          "second_wins": 10,
-          "second_winrate": 0.5263
+          "second_games": 21,
+          "second_wins": 12,
+          "second_winrate": 0.5714
         },
         "Kai, Longcount Shaman": {
           "first_games": 14,
@@ -2342,12 +2342,12 @@
           "second_winrate": 0.4865
         },
         "Captain Greenbeard": {
-          "first_games": 60,
+          "first_games": 62,
           "first_wins": 23,
-          "first_winrate": 0.3833,
-          "second_games": 57,
+          "first_winrate": 0.371,
+          "second_games": 58,
           "second_wins": 20,
-          "second_winrate": 0.3509
+          "second_winrate": 0.3448
         },
         "Rosirix the Witch": {
           "first_games": 18,
@@ -2358,28 +2358,28 @@
           "second_winrate": 0.3333
         },
         "Soultaker Viessa": {
-          "first_games": 58,
-          "first_wins": 40,
-          "first_winrate": 0.6897,
-          "second_games": 64,
-          "second_wins": 36,
-          "second_winrate": 0.5625
+          "first_games": 61,
+          "first_wins": 43,
+          "first_winrate": 0.7049,
+          "second_games": 66,
+          "second_wins": 38,
+          "second_winrate": 0.5758
         },
         "Starwise Luna": {
-          "first_games": 27,
+          "first_games": 29,
           "first_wins": 13,
-          "first_winrate": 0.4815,
-          "second_games": 40,
+          "first_winrate": 0.4483,
+          "second_games": 41,
           "second_wins": 12,
-          "second_winrate": 0.3
+          "second_winrate": 0.2927
         },
         "Milo Sunstone": {
-          "first_games": 50,
+          "first_games": 51,
           "first_wins": 18,
-          "first_winrate": 0.36,
-          "second_games": 42,
+          "first_winrate": 0.3529,
+          "second_games": 43,
           "second_wins": 27,
-          "second_winrate": 0.6429
+          "second_winrate": 0.6279
         },
         "Elyse of the Order": {
           "first_games": 27,
@@ -2398,12 +2398,12 @@
           "second_winrate": 0.5
         },
         "Macks Speed": {
-          "first_games": 22,
+          "first_games": 23,
           "first_wins": 9,
-          "first_winrate": 0.4091,
-          "second_games": 23,
-          "second_wins": 10,
-          "second_winrate": 0.4348
+          "first_winrate": 0.3913,
+          "second_games": 24,
+          "second_wins": 11,
+          "second_winrate": 0.4583
         },
         "Newhaven Township": {
           "first_games": 26,
@@ -2417,16 +2417,16 @@
           "first_games": 3,
           "first_wins": 1,
           "first_winrate": 0.3333,
-          "second_games": 6,
-          "second_wins": 3,
-          "second_winrate": 0.5
+          "second_games": 5,
+          "second_wins": 2,
+          "second_winrate": 0.4
         },
         "Fael Spiritwalker": {
-          "first_games": 1,
-          "first_wins": 0,
-          "first_winrate": 0.0,
-          "second_games": 3,
-          "second_wins": 3,
+          "first_games": 2,
+          "first_wins": 1,
+          "first_winrate": 0.5,
+          "second_games": 5,
+          "second_wins": 5,
           "second_winrate": 1.0
         },
         "It That Weaves": {
@@ -2440,17 +2440,17 @@
       }
     },
     "Dunes": {
-      "total_games": 172,
-      "first_player_wins": 89,
-      "first_player_winrate": 0.5174,
+      "total_games": 177,
+      "first_player_wins": 90,
+      "first_player_winrate": 0.5085,
       "per_commander": {
         "Elber, Jungle Emissary": {
           "first_games": 12,
           "first_wins": 7,
           "first_winrate": 0.5833,
-          "second_games": 7,
-          "second_wins": 5,
-          "second_winrate": 0.7143
+          "second_games": 8,
+          "second_wins": 6,
+          "second_winrate": 0.75
         },
         "Kai, Longcount Shaman": {
           "first_games": 5,
@@ -2477,12 +2477,12 @@
           "second_winrate": 0.5
         },
         "Captain Greenbeard": {
-          "first_games": 22,
+          "first_games": 23,
           "first_wins": 8,
-          "first_winrate": 0.3636,
-          "second_games": 19,
+          "first_winrate": 0.3478,
+          "second_games": 20,
           "second_wins": 6,
-          "second_winrate": 0.3158
+          "second_winrate": 0.3
         },
         "Rosirix the Witch": {
           "first_games": 9,
@@ -2493,9 +2493,9 @@
           "second_winrate": 0.3333
         },
         "Milo Sunstone": {
-          "first_games": 19,
+          "first_games": 20,
           "first_wins": 7,
-          "first_winrate": 0.3684,
+          "first_winrate": 0.35,
           "second_games": 17,
           "second_wins": 11,
           "second_winrate": 0.6471
@@ -2517,12 +2517,12 @@
           "second_winrate": 0.6667
         },
         "Soultaker Viessa": {
-          "first_games": 14,
-          "first_wins": 12,
-          "first_winrate": 0.8571,
-          "second_games": 23,
-          "second_wins": 17,
-          "second_winrate": 0.7391
+          "first_games": 16,
+          "first_wins": 13,
+          "first_winrate": 0.8125,
+          "second_games": 24,
+          "second_wins": 18,
+          "second_winrate": 0.75
         },
         "Lazim, Thief of Gods": {
           "first_games": 3,
@@ -2540,12 +2540,20 @@
           "second_wins": 3,
           "second_winrate": 0.2727
         },
+        "Macks Speed": {
+          "first_games": 7,
+          "first_wins": 1,
+          "first_winrate": 0.1429,
+          "second_games": 10,
+          "second_wins": 4,
+          "second_winrate": 0.4
+        },
         "Fael Spiritwalker": {
           "first_games": 1,
           "first_wins": 0,
           "first_winrate": 0.0,
-          "second_games": 2,
-          "second_wins": 2,
+          "second_games": 3,
+          "second_wins": 3,
           "second_winrate": 1.0
         },
         "Lubela, Tender of the Wilds": {
@@ -2563,26 +2571,18 @@
           "second_games": 1,
           "second_wins": 1,
           "second_winrate": 1.0
-        },
-        "Macks Speed": {
-          "first_games": 6,
-          "first_wins": 1,
-          "first_winrate": 0.1667,
-          "second_games": 9,
-          "second_wins": 3,
-          "second_winrate": 0.3333
         }
       }
     },
     "Snowmelt": {
-      "total_games": 141,
+      "total_games": 143,
       "first_player_wins": 84,
-      "first_player_winrate": 0.5957,
+      "first_player_winrate": 0.5874,
       "per_commander": {
         "Captain Greenbeard": {
-          "first_games": 16,
+          "first_games": 17,
           "first_wins": 8,
-          "first_winrate": 0.5,
+          "first_winrate": 0.4706,
           "second_games": 17,
           "second_wins": 7,
           "second_winrate": 0.4118
@@ -2599,9 +2599,9 @@
           "first_games": 9,
           "first_wins": 7,
           "first_winrate": 0.7778,
-          "second_games": 6,
-          "second_wins": 1,
-          "second_winrate": 0.1667
+          "second_games": 7,
+          "second_wins": 2,
+          "second_winrate": 0.2857
         },
         "Kai, Longcount Shaman": {
           "first_games": 2,
@@ -2644,9 +2644,9 @@
           "second_winrate": 0.1429
         },
         "Starwise Luna": {
-          "first_games": 14,
+          "first_games": 15,
           "first_wins": 8,
-          "first_winrate": 0.5714,
+          "first_winrate": 0.5333,
           "second_games": 9,
           "second_wins": 2,
           "second_winrate": 0.2222
@@ -2655,9 +2655,9 @@
           "first_games": 21,
           "first_wins": 15,
           "first_winrate": 0.7143,
-          "second_games": 19,
-          "second_wins": 8,
-          "second_winrate": 0.4211
+          "second_games": 20,
+          "second_wins": 9,
+          "second_winrate": 0.45
         },
         "Macks Speed": {
           "first_games": 9,
@@ -2710,9 +2710,9 @@
       }
     },
     "Tropics": {
-      "total_games": 165,
-      "first_player_wins": 79,
-      "first_player_winrate": 0.4788,
+      "total_games": 168,
+      "first_player_wins": 82,
+      "first_player_winrate": 0.4881,
       "per_commander": {
         "Lazim, Thief of Gods": {
           "first_games": 4,
@@ -2726,33 +2726,33 @@
           "first_games": 27,
           "first_wins": 19,
           "first_winrate": 0.7037,
-          "second_games": 32,
+          "second_games": 33,
           "second_wins": 18,
-          "second_winrate": 0.5625
+          "second_winrate": 0.5455
         },
         "Soultaker Viessa": {
-          "first_games": 23,
-          "first_wins": 13,
-          "first_winrate": 0.5652,
+          "first_games": 24,
+          "first_wins": 15,
+          "first_winrate": 0.625,
           "second_games": 22,
           "second_wins": 11,
           "second_winrate": 0.5
         },
         "Starwise Luna": {
-          "first_games": 4,
+          "first_games": 5,
           "first_wins": 1,
-          "first_winrate": 0.25,
-          "second_games": 15,
+          "first_winrate": 0.2,
+          "second_games": 16,
           "second_wins": 5,
-          "second_winrate": 0.3333
+          "second_winrate": 0.3125
         },
         "Milo Sunstone": {
           "first_games": 15,
           "first_wins": 7,
           "first_winrate": 0.4667,
-          "second_games": 11,
+          "second_games": 12,
           "second_wins": 7,
-          "second_winrate": 0.6364
+          "second_winrate": 0.5833
         },
         "Captain Greenbeard": {
           "first_games": 22,
@@ -2826,6 +2826,14 @@
           "second_wins": 4,
           "second_winrate": 0.6667
         },
+        "Fael Spiritwalker": {
+          "first_games": 1,
+          "first_wins": 1,
+          "first_winrate": 1.0,
+          "second_games": 2,
+          "second_wins": 2,
+          "second_winrate": 1.0
+        },
         "It That Weaves": {
           "first_games": 6,
           "first_wins": 4,
@@ -2834,20 +2842,12 @@
           "second_wins": 2,
           "second_winrate": 0.6667
         },
-        "Fael Spiritwalker": {
-          "first_games": 0,
-          "first_wins": 0,
-          "first_winrate": null,
-          "second_games": 1,
-          "second_wins": 1,
-          "second_winrate": 1.0
-        },
         "Lubela, Tender of the Wilds": {
           "first_games": 0,
           "first_wins": 0,
           "first_winrate": null,
-          "second_games": 3,
-          "second_wins": 3,
+          "second_games": 2,
+          "second_wins": 2,
           "second_winrate": 1.0
         }
       }
